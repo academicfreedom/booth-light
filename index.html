@@ -6,7 +6,7 @@
 <meta name="referrer" content="no-referrer">
 <meta name="sovereign-tools-signature" content="v1; signer=ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAILiYKUU4iJibHxck0hW2UvgIlGBuVbew6boumX7DGiW3 sovereign-tools; namespace=sovereign-tools; sig=U1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAguJgpRTiImJsfFyTSFbZS+AiUYG5Vt7Dpui6ZfsMaJbcAAAAPc292ZXJlaWduLXRvb2xzAAAAAAAAAAZzaGE1MTIAAABTAAAAC3NzaC1lZDI1NTE5AAAAQCMmieQpLPCbizvN/4t919Lv9S/Hq1ZV40sWPySFnai/z0BdWiF0yI7D1oqYurwGA2befxaGyT7okIUulaI/QQE=">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' data: blob:; font-src 'self' data:; connect-src 'self' data: blob: https://academicfreedom.github.io http://127.0.0.1:* http://localhost:* http://*:8971 http://*:8972; worker-src 'self'; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
-<title>Booth Light · BUILD 188</title>
+<title>Booth Light · BUILD 190</title>
 <script id="bl133-tabs">(function(){
  /* BUILD 135: one working tab per device, and the person chooses which. A second tab pauses itself; "Use this tab instead"
     hands Booth Light to that tab, and the tab that had it pauses itself (it first stops and saves a recording in progress).
@@ -41,7 +41,7 @@
 })();
 </script>
 <script id="bl-phone">window.BL_PHONE_URL="https://academicfreedom.github.io/booth-light/";</script>
-<!-- BOOTH LIGHT BUILD 188 · 2026-11-28 · one file · network: asks GitHub for the withdrawn list only when this device holds a class episode; the New Season archive buttons contact the archive address typed there · sound is written to this browser's storage on disk as it arrives · nonce: booth-light-02-2026-10-22-a -->
+<!-- BOOTH LIGHT BUILD 190 · 2026-11-28 · one file · network: asks GitHub for the withdrawn list only when this device holds a class episode; the New Season archive buttons contact the archive address typed there · sound is written to this browser's storage on disk as it arrives · nonce: booth-light-02-2026-10-22-a -->
 <style>
 :root{--cream:#F6F0E2;--paper:#FFFFFF;--ink:#14110E;--grey:#5E5951;--rule:#CFC6B2;--verm:#C4402E;--verm2:#F7DED8;--amber:#E8A33D;--amber2:#FBEBCE;--teal:#1F6F63;--teal2:#D6EAE6;--violet:#6A4C93;--violet2:#E7DFF1;--green:#3B7A4B;--green2:#DDEBDF;--blue:#2B4A7A;--blue2:#DEE5F0;--yellow:#F6C76A}
 *{box-sizing:border-box}
@@ -1741,11 +1741,11 @@ html.night:not(.ez) body .bl128-ttl .bl128-tag .bl154-c{color:#FF4DDB}
 <rect x="238.7" y="422.9" width="220.5" height="7.3" rx="3.7" style="fill: #F6F0E2; opacity: 0.35"></rect>
 <rect x="0" y="0" width="1200" height="600" style="fill: url(#bl-vig)"></rect>
 <text x="568.0" y="243.6" textLength="430" lengthAdjust="spacing" style="font-family: Georgia, 'Times New Roman', serif; font-size: 114.4px; fill: #E8362A">BOOTH</text>
-<text x="568.0" y="342.8" textLength="430" lengthAdjust="spacing" style="font-family: Georgia, 'Times New Roman', serif; font-size: 114.4px; fill: #F5A742">LIGHT</text>
+<text x="568.0" y="342.8" textLength="430" lengthAdjust="spacing" style="font-family: Georgia, 'Times New Roman', serif; font-size: 114.4px; fill: #FFD27A">LIGHT</text>
 <text x="568.0" y="387.6" textLength="430" lengthAdjust="spacing" style="font-family: Helvetica, Arial, sans-serif; font-size: 24px; fill: #E8362A">RECORDER · ROOM · ARCHIVE</text>
 </svg><div class="f75"><!-- FACTS v75 --><span class="f75-i"><b class="f75-r">Records</b> up to 2 hours, saved to this device every 5 seconds</span><span class="f75-i"><b class="f75-c">Cuts</b> you edit a copy; your original file never changes</span><span class="f75-i"><b class="f75-k">Keeps</b> on this device, only if Keep my work is ON</span><span class="f75-i"><b class="f75-s">Sends</b> nothing over the internet</span></div></div><div class="bl-facts"><!-- FACTS v34 -->
 
-<div class="mono topline tl-chips"><!-- TOPLINE CHIPS v41 --><span class="tl-c c1">BOOTH LIGHT</span><span class="tl-c c2">BUILD 188</span><span class="tl-c c3">FOR THE LISTENING ROOM</span><span id="hostline"></span></div>
+<div class="mono topline tl-chips"><!-- TOPLINE CHIPS v41 --><span class="tl-c c1">BOOTH LIGHT</span><span class="tl-c c2">BUILD 190</span><span class="tl-c c3">FOR THE LISTENING ROOM</span><span id="hostline"></span></div>
 </div><!-- EYES v6 -->
   <div class="perf"></div>
   <div class="band" style="padding-top:14px;padding-bottom:22px">
@@ -2957,7 +2957,7 @@ VM.prototype.run=function(d,mode){var R={deeper:0.78,higher:1.26,synthetic:0.7};
   this.ph+=(1-r)/W;if(this.ph>=1)this.ph-=1;if(this.ph<0)this.ph+=1;
   if(mode==='synthetic'){this.rp+=2*Math.PI*50/this.sr;if(this.rp>2*Math.PI)this.rp-=2*Math.PI;y=y*Math.sin(this.rp)*2;y=Math.round(y*128)/128;y=y<-1?-1:y>1?1:y;}
   out[i]=y;this.w=(this.w+1)%N;}return out;};
-/* nonce: bl102-ui-2026-11-02-v3t8 · BOOTH LIGHT BUILD 188 voices UI */
+/* nonce: bl102-ui-2026-11-02-v3t8 · BOOTH LIGHT BUILD 190 voices UI */
 (function(){
 var vmLive=null;
 window.blMaskReset=function(){vmLive=null;};
@@ -14342,12 +14342,12 @@ function lnNow(){if(window.blLnSrc){var v=window.blLnSrc();if(typeof v==='number
 function lnFmt(s){s=Math.floor(s);var h=Math.floor(s/3600),m=Math.floor(s%3600/60),x=s%60;return (h?h+':':'')+(m<10?'0':'')+m+':'+(x<10?'0':'')+x;}
 var ln=document.createElement('div');ln.className='pt-lnbox';ln.hidden=true;ln.setAttribute('role','dialog');ln.setAttribute('aria-modal','true');ln.setAttribute('aria-label','Listening notes');ln.innerHTML='<div class="bls"></div>';el.appendChild(ln);
 function lnGoText(){return LN.run?'Pause the clock':(lnNow()>=1?'Go on from '+lnFmt(lnNow()):'Start the clock when the audio or the recording starts');}
-function lnLabel(){var t=ln.querySelector('.ln-time'),a=ln.querySelector('.ln-add'),g=ln.querySelector('.ln-go');if(t)t.textContent=lnFmt(lnNow());if(a)a.textContent='Add note at '+lnFmt(lnAt===null?lnNow():lnAt);if(g&&g.textContent!==lnGoText())g.textContent=lnGoText();}
+function lnLabel(){var t=ln.querySelector('.ln-time'),a=ln.querySelector('.ln-add'),g=ln.querySelector('.ln-go');if(t)t.textContent=lnFmt(lnNow());if(a)a.textContent='Add note at '+lnFmt(lnAt===null?lnNow():lnAt)+' · the clock keeps running';if(g&&g.textContent!==lnGoText())g.textContent=lnGoText();}
 function lnDraw(keep){var old=ln.querySelector('.ln-text'),typed=keep&&old?old.value:'';
  var h='<h1 class="bls-h" tabindex="-1">Listening notes</h1><div class="bls-note">Feedback for the episode producer. Use it while you listen to a recording, or while an interview is recorded in front of you. Each note gets the time on the clock.</div>'+(ROOM.on?'<div class="bls-note ln-room">Room chalkboard is on. Each note you add shows on the class screen.</div>':'')
  +'<label class="bls-lab">Which episode? <input type="text" class="ln-in ln-ep" autocomplete="off" placeholder="Episode number or codename" value="'+esc(LN.ep)+'"></label>'
  +'<div class="ln-clock"><div class="ln-time" role="timer" aria-label="Clock">'+lnFmt(lnNow())+'</div>'+(ROOM.on?'<div class="bls-note">'+(ROOM.screen?'This is the room clock. Its buttons are on the class notes screen.':'The class screen runs this clock.')+'</div>':'<button type="button" class="bls-go ln-go" style="--k:#B6F23C">'+lnGoText()+'</button><div class="ln-adj"><button type="button" class="bls-a" data-lnj="-5">\u2212 5 s</button><button type="button" class="bls-a" data-lnj="5">+ 5 s</button><button type="button" class="bls-a ln-zero">Back to 00:00</button><button type="button" class="bls-a ln-set">Set the clock</button></div>')+'</div>'
- +'<textarea class="ln-text" rows="2" placeholder="Type a note, then press Enter." aria-label="Your note"></textarea><button type="button" class="bls-go ln-add" style="--k:#FFD60A">Add note at '+lnFmt(lnAt===null?lnNow():lnAt)+'</button>'+(ROOM.on?'<div class="bls-note ln-roomst" role="status"></div>':'')+'<div class="bls-rows ln-list">';
+ +'<textarea class="ln-text" rows="2" placeholder="Type a note, then press Enter." aria-label="Your note"></textarea><button type="button" class="bls-go ln-add" style="--k:#FFD60A">Add note at '+lnFmt(lnAt===null?lnNow():lnAt)+' · the clock keeps running</button>'+(ROOM.on?'<div class="bls-note ln-roomst" role="status"></div>':'')+'<div class="bls-rows ln-list">';
  if(!LN.notes.length)h+='<div class="bls-note">No notes yet.</div>';
  LN.notes.forEach(function(n,i){h+='<div class="bls-row fill todo ln-row" style="--k:'+COL[i%8]+'"><div class="bls-top"><span class="ln-t">'+lnFmt(n.t)+'</span><span class="bls-w"><span class="ln-s">'+esc(n.s)+'</span>'+(roomOld(n)?'<span class="bls-s">An earlier note. It is not sent to the class screen again.</span>':'')+'</span><button type="button" class="ln-x" data-lnx="'+i+'" aria-label="Remove the note at '+lnFmt(n.t)+'">\u00d7</button></div></div>';});
  h+='</div><div class="bls-acts"><label class="bls-lab">From (your codename, optional) <input type="text" class="ln-in ln-from" autocomplete="off" placeholder="Codename, not a real name" value="'+esc(LN.from)+'"></label><button type="button" class="bls-go ln-code" style="--k:#FF4DDB">Show my notes as a code</button><div class="bls-note">For the class screen. The class camera reads the code.</div><button type="button" class="bls-out ln-copy">Copy my notes</button><button type="button" class="bls-out ln-save">Save my notes as a text file</button><button type="button" class="bls-out ln-share">Share my notes</button><button type="button" class="bls-out ln-erase">Erase these notes</button><div class="bls-note ln-msg" role="status"></div></div>'
@@ -14889,7 +14889,7 @@ function saveRecord(){var e=epn(),now=new Date(),rows='',who='',tech='',S=B.S;
   +'<h2>The 8 steps</h2><table><tr><th>Step</th><th>What was asked</th><th>Answer, date and time</th></tr>'+rows+'</table>'
   +'<h2>Who may hear it</h2>'+(who?'<ul>'+who+'</ul>':'<p>No one is listed yet.</p>')
   +'<h2>Technical record</h2><pre>Recording fingerprint (SHA-256): '+esc(S.fp||'no recording on this device')+'\n'+(S.editedFp?'Edited interview fingerprint (SHA-256): '+esc(S.editedFp)+'\n':'')+tech+esc(st)+'</pre>'
-  +'<p class="k">BOOTH LIGHT BUILD 188 \u00b7 Process Consent record</p></body></html>';
+  +'<p class="k">BOOTH LIGHT BUILD 190 \u00b7 Process Consent record</p></body></html>';
  var name='process-consent-record-'+(e?'episode-'+e.replace(/[^0-9A-Za-z-]/g,'')+'-':'')+today()+'.html';
  var a=document.createElement('a'),u=URL.createObjectURL(new Blob([h],{type:'text/html'}));a.href=u;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(function(){URL.revokeObjectURL(u);},4000);
  say2('Saved '+name+' to this device\u2019s Downloads. It holds codenames, answers, dates and fingerprints; no audio and no real names.');tick();}
@@ -15787,7 +15787,7 @@ var B=window.__BL;
 function esc(s){return String(s==null?'':s).replace(/[&\x3c\x3e"']/g,function(c){return '&#'+c.charCodeAt(0)+';';});}
 function topic(){try{return String((B&&B.S&&B.S.topic)||'').trim();}catch(e){return '';}}
 function body(st){var t=topic(),tp=t?'\x3cb\x3e'+esc(t)+'\x3c/b\x3e':(st?'the topic the episode producer told you about':'\x3cspan class="bl172-blank"\x3e[say your topic in one sentence]\x3c/span\x3e');
- return '\x3cp\x3eThis interview is for The Listening Room, a podcast for a course at WWU. It is about '+tp+'. The interview takes about 45 minutes to 1 hour.\x3c/p\x3e'
+ return '\x3cp\x3eThis interview is for The Listening Room, a podcast for a course at WWU. It is about \x3cspan class="bl172-tp"\x3e'+tp+'\x3c/span\x3e. The interview takes about 45 minutes to 1 hour.\x3c/p\x3e'
  +'\x3cp\x3eSome questions may touch on things that are personal or sensitive for you. In this class that can mean sex, gender or sexuality — but not necessarily, depending on the topic we agreed to explore together.\x3c/p\x3e'
  +'\x3cp\x3eTaking part in this interview is voluntary. You can skip any question. You can stop answering at any time. You can tell me now, or at any point, which topics are off limits. You can withdraw your consent to this interview at any time, now or later, even after we finish.\x3c/p\x3e'
  +'\x3cp\x3eAs an episode co-producer, I will ask for your consent throughout all stages of developing the podcast episode: editing, sharing scope, as well as the timing of withdrawing the interview altogether. In addition, at the end of the quarter, you will get your episode back, and if any copy had been temporarily kept for the class (by the podcast producer, the instructor, or by the episode co-producers, the interviewers), it will be erased.\x3c/p\x3e'
@@ -15796,11 +15796,12 @@ function body(st){var t=topic(),tp=t?'\x3cb\x3e'+esc(t)+'\x3c/b\x3e':(st?'the to
 function block(kind){var d=document.createElement('div');d.className='bl172 bl172-'+kind;
  var h='';
  if(kind==='path')h+='\x3cp class="bl172-age"\x3e\x3cb\x3eCheck first:\x3c/b\x3e Is the storyteller 18 or older? If not, don’t record this quarter.\x3c/p\x3e'
-  +'\x3clabel class="bl172-tl"\x3eYour topic, in one sentence\x3cinput type="text" class="bl172-topic" autocomplete="off" placeholder="e.g. how my grandmother found work after moving to Bellingham" value="'+esc(topic())+'"\x3e\x3c/label\x3e'
+  
   +'\x3cp class="bl172-note"\x3eRead the text below aloud before you ask. If your podcast is not about sex, gender or sexuality, read it anyway: the rights are the same for every topic.\x3c/p\x3e';
  h+='\x3cdetails class="bl172-d"'+(kind==='cs'?'':' open')+'\x3e\x3csummary\x3e'+(kind==='st'?'Before we start: what the episode producer promises you':'Before we start: read this to the storyteller')+'\x3c/summary\x3e\x3cdiv class="bl172-b"\x3e'+body(kind==='st')+'\x3c/div\x3e\x3c/details\x3e';
  d.innerHTML=h;return d;}
-function refresh(){document.querySelectorAll('.bl172 .bl172-b').forEach(function(b){var st=!!b.closest('.bl172-st'),h=body(st);if(b.innerHTML!==h)b.innerHTML=h;});}
+function tpH(st){var t=topic();return t?'\x3cb\x3e'+esc(t)+'\x3c/b\x3e':(st?'the topic the episode producer told you about':'\x3cspan class="bl172-blank"\x3e[say your topic in one sentence]\x3c/span\x3e');}
+function refresh(){document.querySelectorAll('.bl172 .bl172-b').forEach(function(b){var st=!!b.closest('.bl172-st');if(!b.querySelector('.bl172-tp')){b.innerHTML=body(st);return;}var h=tpH(st);[].forEach.call(b.querySelectorAll('.bl172-tp'),function(x){if(x.innerHTML!==h)x.innerHTML=h;});});}
 function inject(){
  var P=window.blPath,ask=document.querySelector('#bl-path .pt-ask');
  if(ask&&P&&P.cur&&P.cur()===1&&!ask.querySelector('.bl172-path')){var say=ask.querySelector('.pt-say');var bk=block('path');if(say)say.parentNode.insertBefore(bk,say);else ask.insertBefore(bk,ask.firstChild);}
@@ -16774,6 +16775,26 @@ html body .bls .bls-row.todo .bls-s{color:#F6F0E2 !important;font-weight:600 !im
 html body #bl126-lv .b6-s,html body #bl-path .b6-s{color:#F6F0E2 !important;font-weight:600 !important}
 html body #bl126-lv .b6-cp,html body #bl-path .b6-cp{color:#F6F0E2 !important}
 html body #bl126-lv .b6-cp b,html body #bl-path .b6-cp b{color:var(--k) !important}
+</style>
+<script id="bl-189">/* BUILD 189: "Say your topic in one sentence" sits in card 1 of Before we start (What is this interview?), in step 1 and in box 1 of Process Consent. */
+(function(){
+var B=window.__BL;
+function topic(){try{return String((B&&B.S&&B.S.topic)||'');}catch(e){return '';}}
+function tick(){[].forEach.call(document.querySelectorAll('.bl172-path .bl172-b, .bl173-bws .bl172-b, .bl172-cs .bl172-b'),function(b){
+  var c1=b.querySelector('p[data-c182="1"]')||[].filter.call(b.children,function(c){return c.tagName==='P';})[0];if(!c1)return;
+  var lab=c1.querySelector('.bl189-tl');
+  if(!lab){lab=document.createElement('label');lab.className='bl172-tl bl189-tl';lab.appendChild(document.createTextNode('Say your topic in one sentence'));
+   var i=document.createElement('input');i.type='text';i.className='bl172-topic';i.autocomplete='off';i.placeholder='e.g. how my grandmother found work after moving to Bellingham';i.value=topic();lab.appendChild(i);c1.appendChild(lab);}
+  var inp=lab.querySelector('input');if(inp&&document.activeElement!==inp&&inp.value!==topic())inp.value=topic();});}
+setInterval(tick,300);tick();
+})();</script>
+<style id="bl-189-css">/* BUILD 189 */
+.bl172 .bl172-b .bl189-tl{display:block;margin:12px 0 0;font:800 .95em/1.3 Helvetica,Arial,sans-serif;color:#0B1030}
+.bl172 .bl172-b .bl189-tl input{display:block;box-sizing:border-box;width:100%;margin-top:6px;padding:.6em .8em;border:3px solid #0B1030;border-radius:14px;background:#FFFDF5;color:#0B1030;font:600 1em/1.3 Helvetica,Arial,sans-serif}
+.bl172 .bl172-b .bl189-tl input:focus{outline:4px solid #FFD60A;outline-offset:2px}
+</style>
+<style id="bl-190-css">/* BUILD 190: the word LIGHT in the title is honey gold */
+.bl128-t1 span:last-child,.bh-title .t2,.bo-title .t2,.titlerow h1 span{color:#FFD27A !important}
 </style>
 </body>
 </html>
