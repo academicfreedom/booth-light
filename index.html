@@ -6,7 +6,7 @@
 <meta name="referrer" content="no-referrer">
 <meta name="sovereign-tools-signature" content="v1; signer=ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAILiYKUU4iJibHxck0hW2UvgIlGBuVbew6boumX7DGiW3 sovereign-tools; namespace=sovereign-tools; sig=U1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAguJgpRTiImJsfFyTSFbZS+AiUYG5Vt7Dpui6ZfsMaJbcAAAAPc292ZXJlaWduLXRvb2xzAAAAAAAAAAZzaGE1MTIAAABTAAAAC3NzaC1lZDI1NTE5AAAAQCMmieQpLPCbizvN/4t919Lv9S/Hq1ZV40sWPySFnai/z0BdWiF0yI7D1oqYurwGA2befxaGyT7okIUulaI/QQE=">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' data: blob:; font-src 'self' data:; connect-src 'self' data: blob: https://academicfreedom.github.io http://127.0.0.1:* http://localhost:* http://*:8971 http://*:8972; worker-src 'self'; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
-<title>Booth Light · BUILD 190</title>
+<title>Booth Light · BUILD 191</title>
 <script id="bl133-tabs">(function(){
  /* BUILD 135: one working tab per device, and the person chooses which. A second tab pauses itself; "Use this tab instead"
     hands Booth Light to that tab, and the tab that had it pauses itself (it first stops and saves a recording in progress).
@@ -41,7 +41,7 @@
 })();
 </script>
 <script id="bl-phone">window.BL_PHONE_URL="https://academicfreedom.github.io/booth-light/";</script>
-<!-- BOOTH LIGHT BUILD 190 · 2026-11-28 · one file · network: asks GitHub for the withdrawn list only when this device holds a class episode; the New Season archive buttons contact the archive address typed there · sound is written to this browser's storage on disk as it arrives · nonce: booth-light-02-2026-10-22-a -->
+<!-- BOOTH LIGHT BUILD 191 · 2026-11-28 · one file · network: asks GitHub for the withdrawn list only when this device holds a class episode; the New Season archive buttons contact the archive address typed there · sound is written to this browser's storage on disk as it arrives · nonce: booth-light-02-2026-10-22-a -->
 <style>
 :root{--cream:#F6F0E2;--paper:#FFFFFF;--ink:#14110E;--grey:#5E5951;--rule:#CFC6B2;--verm:#C4402E;--verm2:#F7DED8;--amber:#E8A33D;--amber2:#FBEBCE;--teal:#1F6F63;--teal2:#D6EAE6;--violet:#6A4C93;--violet2:#E7DFF1;--green:#3B7A4B;--green2:#DDEBDF;--blue:#2B4A7A;--blue2:#DEE5F0;--yellow:#F6C76A}
 *{box-sizing:border-box}
@@ -1745,7 +1745,7 @@ html.night:not(.ez) body .bl128-ttl .bl128-tag .bl154-c{color:#FF4DDB}
 <text x="568.0" y="387.6" textLength="430" lengthAdjust="spacing" style="font-family: Helvetica, Arial, sans-serif; font-size: 24px; fill: #E8362A">RECORDER · ROOM · ARCHIVE</text>
 </svg><div class="f75"><!-- FACTS v75 --><span class="f75-i"><b class="f75-r">Records</b> up to 2 hours, saved to this device every 5 seconds</span><span class="f75-i"><b class="f75-c">Cuts</b> you edit a copy; your original file never changes</span><span class="f75-i"><b class="f75-k">Keeps</b> on this device, only if Keep my work is ON</span><span class="f75-i"><b class="f75-s">Sends</b> nothing over the internet</span></div></div><div class="bl-facts"><!-- FACTS v34 -->
 
-<div class="mono topline tl-chips"><!-- TOPLINE CHIPS v41 --><span class="tl-c c1">BOOTH LIGHT</span><span class="tl-c c2">BUILD 190</span><span class="tl-c c3">FOR THE LISTENING ROOM</span><span id="hostline"></span></div>
+<div class="mono topline tl-chips"><!-- TOPLINE CHIPS v41 --><span class="tl-c c1">BOOTH LIGHT</span><span class="tl-c c2">BUILD 191</span><span class="tl-c c3">FOR THE LISTENING ROOM</span><span id="hostline"></span></div>
 </div><!-- EYES v6 -->
   <div class="perf"></div>
   <div class="band" style="padding-top:14px;padding-bottom:22px">
@@ -2957,7 +2957,7 @@ VM.prototype.run=function(d,mode){var R={deeper:0.78,higher:1.26,synthetic:0.7};
   this.ph+=(1-r)/W;if(this.ph>=1)this.ph-=1;if(this.ph<0)this.ph+=1;
   if(mode==='synthetic'){this.rp+=2*Math.PI*50/this.sr;if(this.rp>2*Math.PI)this.rp-=2*Math.PI;y=y*Math.sin(this.rp)*2;y=Math.round(y*128)/128;y=y<-1?-1:y>1?1:y;}
   out[i]=y;this.w=(this.w+1)%N;}return out;};
-/* nonce: bl102-ui-2026-11-02-v3t8 · BOOTH LIGHT BUILD 190 voices UI */
+/* nonce: bl102-ui-2026-11-02-v3t8 · BOOTH LIGHT BUILD 191 voices UI */
 (function(){
 var vmLive=null;
 window.blMaskReset=function(){vmLive=null;};
@@ -14889,7 +14889,7 @@ function saveRecord(){var e=epn(),now=new Date(),rows='',who='',tech='',S=B.S;
   +'<h2>The 8 steps</h2><table><tr><th>Step</th><th>What was asked</th><th>Answer, date and time</th></tr>'+rows+'</table>'
   +'<h2>Who may hear it</h2>'+(who?'<ul>'+who+'</ul>':'<p>No one is listed yet.</p>')
   +'<h2>Technical record</h2><pre>Recording fingerprint (SHA-256): '+esc(S.fp||'no recording on this device')+'\n'+(S.editedFp?'Edited interview fingerprint (SHA-256): '+esc(S.editedFp)+'\n':'')+tech+esc(st)+'</pre>'
-  +'<p class="k">BOOTH LIGHT BUILD 190 \u00b7 Process Consent record</p></body></html>';
+  +'<p class="k">BOOTH LIGHT BUILD 191 \u00b7 Process Consent record</p></body></html>';
  var name='process-consent-record-'+(e?'episode-'+e.replace(/[^0-9A-Za-z-]/g,'')+'-':'')+today()+'.html';
  var a=document.createElement('a'),u=URL.createObjectURL(new Blob([h],{type:'text/html'}));a.href=u;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(function(){URL.revokeObjectURL(u);},4000);
  say2('Saved '+name+' to this device\u2019s Downloads. It holds codenames, answers, dates and fingerprints; no audio and no real names.');tick();}
@@ -16795,6 +16795,32 @@ setInterval(tick,300);tick();
 </style>
 <style id="bl-190-css">/* BUILD 190: the word LIGHT in the title is honey gold */
 .bl128-t1 span:last-child,.bh-title .t2,.bo-title .t2,.titlerow h1 span{color:#FFD27A !important}
+</style>
+<script id="bl-191">/* BUILD 191: section colour and the summary and note classes */
+(function(){function t(){[].forEach.call(document.querySelectorAll('#st-page section.st-sec'),function(sec){var h=sec.querySelector(':scope > h3');if(h&&h.style.color&&sec.style.getPropertyValue('--sc')!==h.style.color)sec.style.setProperty('--sc',h.style.color);
+ var l=sec.querySelector('.c191-lede');if(!l){l=sec.querySelector('.st-sub')||sec.querySelector(':scope > p:not(.bl131-lnk)')||sec.querySelector(':scope > .st-night > p');if(l)l.classList.add('c191-lede');}
+ [].forEach.call(sec.querySelectorAll('.bl131-lnk'),function(n){n.classList.add('c191-note');});});}
+setInterval(t,700);t();})();</script>
+<style id="bl-191-css">/* BUILD 191: every Sovereign Tech section opens with its summary in a white band with the section colour on the left; notes become coloured info boxes */
+html body #st-page section.st-sec .c191-lede{display:block;background:#FFFFFF !important;border-left:12px solid var(--sc,#0B1030) !important;border-radius:18px !important;padding:16px 24px !important;margin:0 0 18px !important;max-width:58em !important;font:600 22px/1.5 Helvetica,Arial,sans-serif !important;color:#0B1030 !important;box-shadow:0 3px 14px rgba(11,16,48,.10) !important;opacity:1 !important}
+html body #st-page section.st-sec .c191-lede strong{color:#0B1030 !important;font-weight:800;background:linear-gradient(transparent 56%,color-mix(in srgb,var(--sc,#FFD60A) 35%,transparent) 56%) !important}
+html body #st-page section.st-sec .c191-note{display:flex !important;align-items:center;gap:12px;background:color-mix(in srgb,var(--sc,#0B1030) 12%,#FFFFFF) !important;border:2px solid color-mix(in srgb,var(--sc,#0B1030) 45%,#FFFFFF) !important;border-radius:16px !important;padding:12px 18px !important;margin:0 0 20px !important;max-width:58em !important;font:600 19px/1.4 Helvetica,Arial,sans-serif !important;color:#0B1030 !important;opacity:1 !important}
+html body #st-page section.st-sec .c191-note::before{content:"i";flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;width:32px;height:32px;border-radius:50%;background:var(--sc,#0B1030);color:#FFFFFF;font:900 italic 19px/1 Georgia,serif}
+/* BUILD 191: Sovereign Tech header and section openings: larger title, tagline, pills, Close, Read aloud and summary line */
+@media (min-width:701px){
+html body #st-page .st-head{padding-top:24px !important;padding-bottom:22px !important}
+html body #st-page .st-head h2{font-size:clamp(36px,3.6vw,88px) !important;line-height:1.02 !important;margin:0 0 10px !important}
+html body #st-page .st-tag{font-size:clamp(18px,1.25vw,30px) !important;font-weight:700 !important;line-height:1.35 !important;margin:0 0 18px !important}
+html body #st-page .st-pills{gap:12px !important;padding:14px !important;border-radius:24px !important}
+html body #st-page .st-pill,html body #st-page .bl178-sth,html.bl188-stz body #st-page .st-pill,html.bl188-stz body #st-page .bl178-sth{font:800 clamp(17px,1.1vw,27px)/1.15 Helvetica,Arial,sans-serif !important;padding:.65em 1.2em !important;min-height:54px !important;border-width:3px !important;border-radius:999px !important}
+html body #st-page .st-close,html.bl188-stz body #st-page .st-close{font:800 clamp(17px,1.05vw,26px)/1 Helvetica,Arial,sans-serif !important;padding:.7em 1.2em !important;border-radius:999px !important}
+html body #st-page section.st-sec > h3{font-size:clamp(36px,3vw,52px) !important;font-weight:900 !important;line-height:1.1 !important;margin:0 0 14px !important}
+html body #st-page section.st-sec .bl-say{font:800 19px/1 Helvetica,Arial,sans-serif !important;padding:13px 22px !important;border-radius:999px !important;margin:2px 0 16px !important}
+}
+@media (max-width:700px){
+html body #st-page .st-pill,html body #st-page .bl178-sth{font-size:16px !important;padding:10px 16px !important;min-height:46px !important}
+html body #st-page section.st-sec .c191-lede{font-size:19px !important;padding:12px 16px !important}
+}
 </style>
 </body>
 </html>
