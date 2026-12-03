@@ -6,7 +6,7 @@
 <meta name="referrer" content="no-referrer">
 <meta name="sovereign-tools-signature" content="v1; signer=ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAILiYKUU4iJibHxck0hW2UvgIlGBuVbew6boumX7DGiW3 sovereign-tools; namespace=sovereign-tools; sig=U1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAguJgpRTiImJsfFyTSFbZS+AiUYG5Vt7Dpui6ZfsMaJbcAAAAPc292ZXJlaWduLXRvb2xzAAAAAAAAAAZzaGE1MTIAAABTAAAAC3NzaC1lZDI1NTE5AAAAQCMmieQpLPCbizvN/4t919Lv9S/Hq1ZV40sWPySFnai/z0BdWiF0yI7D1oqYurwGA2befxaGyT7okIUulaI/QQE=">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' data: blob:; font-src 'self' data:; connect-src 'self' data: blob: https://academicfreedom.github.io http://127.0.0.1:* http://localhost:* http://*:8971 http://*:8972; worker-src 'self'; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
-<title>Booth Light · BUILD 197</title>
+<title>Booth Light · BUILD 198</title>
 <script id="bl133-tabs">(function(){
  /* BUILD 135: one working tab per device, and the person chooses which. A second tab pauses itself; "Use this tab instead"
     hands Booth Light to that tab, and the tab that had it pauses itself (it first stops and saves a recording in progress).
@@ -41,7 +41,7 @@
 })();
 </script>
 <script id="bl-phone">window.BL_PHONE_URL="https://academicfreedom.github.io/booth-light/";</script>
-<!-- BOOTH LIGHT BUILD 197 · 2026-11-30 · one file · network: asks GitHub for the withdrawn list only when this device holds a class episode; the New Season archive buttons contact the archive address typed there · sound is written to this browser's storage on disk as it arrives · nonce: booth-light-02-2026-10-22-a -->
+<!-- BOOTH LIGHT BUILD 198 · 2026-12-02 · one file · network: asks GitHub for the withdrawn list only when this device holds a class episode; the New Season archive buttons contact the archive address typed there · sound is written to this browser's storage on disk as it arrives · nonce: booth-light-02-2026-10-22-a -->
 <style>
 :root{--cream:#F6F0E2;--paper:#FFFFFF;--ink:#14110E;--grey:#5E5951;--rule:#CFC6B2;--verm:#C4402E;--verm2:#F7DED8;--amber:#E8A33D;--amber2:#FBEBCE;--teal:#1F6F63;--teal2:#D6EAE6;--violet:#6A4C93;--violet2:#E7DFF1;--green:#3B7A4B;--green2:#DDEBDF;--blue:#2B4A7A;--blue2:#DEE5F0;--yellow:#F6C76A}
 *{box-sizing:border-box}
@@ -1745,7 +1745,7 @@ html.night:not(.ez) body .bl128-ttl .bl128-tag .bl154-c{color:#FF4DDB}
 <text x="568.0" y="387.6" textLength="430" lengthAdjust="spacing" style="font-family: Helvetica, Arial, sans-serif; font-size: 24px; fill: #E8362A">RECORDER · ROOM · ARCHIVE</text>
 </svg><div class="f75"><!-- FACTS v75 --><span class="f75-i"><b class="f75-r">Records</b> up to 2 hours, saved to this device every 5 seconds</span><span class="f75-i"><b class="f75-c">Cuts</b> you edit a copy; your original file never changes</span><span class="f75-i"><b class="f75-k">Keeps</b> on this device, only if Keep my work is ON</span><span class="f75-i"><b class="f75-s">Sends</b> nothing over the internet</span></div></div><div class="bl-facts"><!-- FACTS v34 -->
 
-<div class="mono topline tl-chips"><!-- TOPLINE CHIPS v41 --><span class="tl-c c1">BOOTH LIGHT</span><span class="tl-c c2">BUILD 197</span><span class="tl-c c3">FOR THE LISTENING ROOM</span><span id="hostline"></span></div>
+<div class="mono topline tl-chips"><!-- TOPLINE CHIPS v41 --><span class="tl-c c1">BOOTH LIGHT</span><span class="tl-c c2">BUILD 198</span><span class="tl-c c3">FOR THE LISTENING ROOM</span><span id="hostline"></span></div>
 </div><!-- EYES v6 -->
   <div class="perf"></div>
   <div class="band" style="padding-top:14px;padding-bottom:22px">
@@ -2648,7 +2648,7 @@ paint();})();</script><!--/sw:lr-other-->
   +'<div class="lr-card"><h3>Episodes on this device</h3><p class="lr-note" id="lr-count">Nothing here yet.</p><div id="lr-list"></div></div>'
   +'<div class="lr-card"><h3>Add an episode</h3><p class="lr-note">From the archive while it is running, or from an episode file (.episode) someone handed you. Each episode is kept on this device only.</p>'
   +'<label class="lr-note">Archive address</label><input type="text" id="lr-addr" value="http://127.0.0.1:8972"><button class="btn" id="lr-fetch">See what the archive offers</button><div id="lr-offer"></div>'
-  +'<label class="btn light" for="lr-file" style="display:inline-block">Add from a file</label><input type="file" id="lr-file" accept=".episode,.json" class="hide"><div class="lr-msg" id="lr-addmsg"></div></div>'
+  +'<label class="btn light" for="lr-file" style="display:inline-block">Add from a file</label><input type="file" id="lr-file" class="hide"><div class="lr-msg" id="lr-addmsg"></div></div>'
   +'<div class="lr-card"><h3>Erase my story</h3><p class="lr-note">Type one of your two erase codes. The code is checked here, on this device, against the fingerprint in the episode; on a match the episode is deleted from this device at once. If the archive is reachable, the same code is sent to it too.</p>'
   +'<input type="password" id="lr-code" placeholder="e.g. LANTERN-HARBOUR-4821-WILLOW" autocomplete="off"><button class="btn lr-red" id="lr-erase">Erase it now</button><div class="lr-msg" id="lr-emsg"></div></div>'
   +'<div class="lr-limits"><b>What this room cannot do.</b> An erase reaches this device now, the archive when it is next running, and other devices the next time they are online and read the list of erased episodes. A device that never goes online again keeps its copy until the listen-until date, when it deletes it by itself. Someone who records the speaker while an episode plays has a file no code can reach.</div>'
@@ -2677,7 +2677,7 @@ paint();})();</script><!--/sw:lr-other-->
   await put({id:j.id,title:j.title||'Episode',voices:j.voices||[],fp:j.fp||'',liner:j.liner||'',audio:blob,added:new Date().toISOString(),from:src||''});}
  async function enforce(){const eps=await all();let n=0;for(const e of eps){const u=minUntil(e);if(u&&u<today()){await del(e.id);n++;}}if(n)notes.push(n+' past its listen-until date, deleted.');if(eps.length===n)return;
   try{const r=await fetch(REV,{cache:'no-store'});if(r.ok){const j=await r.json();const ids=new Set((j.revoked||[]).map(x=>x.id||x));let m=0;for(const e of eps){if(ids.has(e.id)){await del(e.id);m++;}}if(m)notes.push(m+' erased by its storyteller, deleted.');}}catch(e){}}
- $('lr-file').onchange=async e=>{const f=e.target.files[0];if(!f)return;try{await addBundle(JSON.parse(await f.text()),'file');await enforce();$('lr-addmsg').className='lr-msg ok';$('lr-addmsg').textContent='Added: '+f.name;render();}catch(err){$('lr-addmsg').className='lr-msg no';$('lr-addmsg').textContent=err.message;}e.target.value='';};
+ $('lr-file').onchange=async e=>{const f=e.target.files[0];if(!f)return;try{let j0;try{j0=JSON.parse(await f.text());}catch(_){throw new Error(f.name+' is not an episode file. Episode files end in .episode; they come from the archive, or from AirDrop or USB.');}await addBundle(j0,'file');await enforce();$('lr-addmsg').className='lr-msg ok';$('lr-addmsg').textContent='Added: '+f.name;render();}catch(err){$('lr-addmsg').className='lr-msg no';$('lr-addmsg').textContent=err.message;}e.target.value='';};
  $('lr-fetch').onclick=async()=>{const addr=$('lr-addr').value.trim().replace(/\/$/,'');$('lr-offer').innerHTML='<p class="lr-note">Asking the archive\u2026</p>';
   try{const r=await fetch(addr+'/api/episodes',{cache:'no-store'});const eps=await r.json();
    $('lr-offer').innerHTML=eps.length?eps.map(e=>'<div class="lr-ep"><div class="t">'+esc(e.title)+'</div><div class="m">'+(e.until?'plays until '+esc(e.until)+' \u00b7 ':'')+'lowest line '+esc(e.line)+'</div><button class="btn small lr-get" data-id="'+esc(e.id)+'">Add to this device</button></div>').join(''):'<p class="lr-note">The archive has nothing playable right now.</p>';
@@ -2957,7 +2957,7 @@ VM.prototype.run=function(d,mode){var R={deeper:0.78,higher:1.26,synthetic:0.7};
   this.ph+=(1-r)/W;if(this.ph>=1)this.ph-=1;if(this.ph<0)this.ph+=1;
   if(mode==='synthetic'){this.rp+=2*Math.PI*50/this.sr;if(this.rp>2*Math.PI)this.rp-=2*Math.PI;y=y*Math.sin(this.rp)*2;y=Math.round(y*128)/128;y=y<-1?-1:y>1?1:y;}
   out[i]=y;this.w=(this.w+1)%N;}return out;};
-/* nonce: bl102-ui-2026-11-02-v3t8 · BOOTH LIGHT BUILD 197 voices UI */
+/* nonce: bl102-ui-2026-11-02-v3t8 · BOOTH LIGHT BUILD 198 voices UI */
 (function(){
 var vmLive=null;
 window.blMaskReset=function(){vmLive=null;};
@@ -14889,7 +14889,7 @@ function saveRecord(){var e=epn(),now=new Date(),rows='',who='',tech='',S=B.S;
   +'<h2>The 8 steps</h2><table><tr><th>Step</th><th>What was asked</th><th>Answer, date and time</th></tr>'+rows+'</table>'
   +'<h2>Who may hear it</h2>'+(who?'<ul>'+who+'</ul>':'<p>No one is listed yet.</p>')
   +'<h2>Technical record</h2><pre>Recording fingerprint (SHA-256): '+esc(S.fp||'no recording on this device')+'\n'+(S.editedFp?'Edited interview fingerprint (SHA-256): '+esc(S.editedFp)+'\n':'')+tech+esc(st)+'</pre>'
-  +'<p class="k">BOOTH LIGHT BUILD 197 \u00b7 Process Consent record</p></body></html>';
+  +'<p class="k">BOOTH LIGHT BUILD 198 \u00b7 Process Consent record</p></body></html>';
  var name='process-consent-record-'+(e?'episode-'+e.replace(/[^0-9A-Za-z-]/g,'')+'-':'')+today()+'.html';
  var a=document.createElement('a'),u=URL.createObjectURL(new Blob([h],{type:'text/html'}));a.href=u;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(function(){URL.revokeObjectURL(u);},4000);
  say2('Saved '+name+' to this device\u2019s Downloads. It holds codenames, answers, dates and fingerprints; no audio and no real names.');tick();}
