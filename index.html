@@ -6,7 +6,7 @@
 <meta name="referrer" content="no-referrer">
 <meta name="sovereign-tools-signature" content="v1; signer=ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAILiYKUU4iJibHxck0hW2UvgIlGBuVbew6boumX7DGiW3 sovereign-tools; namespace=sovereign-tools; sig=U1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAguJgpRTiImJsfFyTSFbZS+AiUYG5Vt7Dpui6ZfsMaJbcAAAAPc292ZXJlaWduLXRvb2xzAAAAAAAAAAZzaGE1MTIAAABTAAAAC3NzaC1lZDI1NTE5AAAAQCMmieQpLPCbizvN/4t919Lv9S/Hq1ZV40sWPySFnai/z0BdWiF0yI7D1oqYurwGA2befxaGyT7okIUulaI/QQE=">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' data: blob:; font-src 'self' data:; connect-src 'self' data: blob: https://academicfreedom.github.io http://127.0.0.1:* http://localhost:* http://*:8971 http://*:8972; worker-src 'self'; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
-<title>Booth Light · BUILD 199</title>
+<title>Booth Light · BUILD 200</title>
 <script id="bl133-tabs">(function(){
  /* BUILD 135: one working tab per device, and the person chooses which. A second tab pauses itself; "Use this tab instead"
     hands Booth Light to that tab, and the tab that had it pauses itself (it first stops and saves a recording in progress).
@@ -41,7 +41,7 @@
 })();
 </script>
 <script id="bl-phone">window.BL_PHONE_URL="https://academicfreedom.github.io/booth-light/";</script>
-<!-- BOOTH LIGHT BUILD 199 · 2026-12-02 · one file · network: asks GitHub for the withdrawn list only when this device holds a class episode; the New Season archive buttons contact the archive address typed there · sound is written to this browser's storage on disk as it arrives · nonce: booth-light-02-2026-10-22-a -->
+<!-- BOOTH LIGHT BUILD 200 · 2026-12-03 · one file · network: asks GitHub for the withdrawn list only when this device holds a class episode; the New Season archive buttons contact the archive address typed there · sound is written to this browser's storage on disk as it arrives · nonce: booth-light-02-2026-10-22-a -->
 <style>
 :root{--cream:#F6F0E2;--paper:#FFFFFF;--ink:#14110E;--grey:#5E5951;--rule:#CFC6B2;--verm:#C4402E;--verm2:#F7DED8;--amber:#E8A33D;--amber2:#FBEBCE;--teal:#1F6F63;--teal2:#D6EAE6;--violet:#6A4C93;--violet2:#E7DFF1;--green:#3B7A4B;--green2:#DDEBDF;--blue:#2B4A7A;--blue2:#DEE5F0;--yellow:#F6C76A}
 *{box-sizing:border-box}
@@ -1745,7 +1745,7 @@ html.night:not(.ez) body .bl128-ttl .bl128-tag .bl154-c{color:#FF4DDB}
 <text x="568.0" y="387.6" textLength="430" lengthAdjust="spacing" style="font-family: Helvetica, Arial, sans-serif; font-size: 24px; fill: #E8362A">RECORDER · ROOM · ARCHIVE</text>
 </svg><div class="f75"><!-- FACTS v75 --><span class="f75-i"><b class="f75-r">Records</b> up to 2 hours, saved to this device every 5 seconds</span><span class="f75-i"><b class="f75-c">Cuts</b> you edit a copy; your original file never changes</span><span class="f75-i"><b class="f75-k">Keeps</b> on this device, only if Keep my work is ON</span><span class="f75-i"><b class="f75-s">Sends</b> nothing over the internet</span></div></div><div class="bl-facts"><!-- FACTS v34 -->
 
-<div class="mono topline tl-chips"><!-- TOPLINE CHIPS v41 --><span class="tl-c c1">BOOTH LIGHT</span><span class="tl-c c2">BUILD 199</span><span class="tl-c c3">FOR THE LISTENING ROOM</span><span id="hostline"></span></div>
+<div class="mono topline tl-chips"><!-- TOPLINE CHIPS v41 --><span class="tl-c c1">BOOTH LIGHT</span><span class="tl-c c2">BUILD 200</span><span class="tl-c c3">FOR THE LISTENING ROOM</span><span id="hostline"></span></div>
 </div><!-- EYES v6 -->
   <div class="perf"></div>
   <div class="band" style="padding-top:14px;padding-bottom:22px">
@@ -2957,7 +2957,7 @@ VM.prototype.run=function(d,mode){var R={deeper:0.78,higher:1.26,synthetic:0.7};
   this.ph+=(1-r)/W;if(this.ph>=1)this.ph-=1;if(this.ph<0)this.ph+=1;
   if(mode==='synthetic'){this.rp+=2*Math.PI*50/this.sr;if(this.rp>2*Math.PI)this.rp-=2*Math.PI;y=y*Math.sin(this.rp)*2;y=Math.round(y*128)/128;y=y<-1?-1:y>1?1:y;}
   out[i]=y;this.w=(this.w+1)%N;}return out;};
-/* nonce: bl102-ui-2026-11-02-v3t8 · BOOTH LIGHT BUILD 199 voices UI */
+/* nonce: bl102-ui-2026-11-02-v3t8 · BOOTH LIGHT BUILD 200 voices UI */
 (function(){
 var vmLive=null;
 window.blMaskReset=function(){vmLive=null;};
@@ -14889,7 +14889,7 @@ function saveRecord(){var e=epn(),now=new Date(),rows='',who='',tech='',S=B.S;
   +'<h2>The 8 steps</h2><table><tr><th>Step</th><th>What was asked</th><th>Answer, date and time</th></tr>'+rows+'</table>'
   +'<h2>Who may hear it</h2>'+(who?'<ul>'+who+'</ul>':'<p>No one is listed yet.</p>')
   +'<h2>Technical record</h2><pre>Recording fingerprint (SHA-256): '+esc(S.fp||'no recording on this device')+'\n'+(S.editedFp?'Edited interview fingerprint (SHA-256): '+esc(S.editedFp)+'\n':'')+tech+esc(st)+'</pre>'
-  +'<p class="k">BOOTH LIGHT BUILD 199 \u00b7 Process Consent record</p></body></html>';
+  +'<p class="k">BOOTH LIGHT BUILD 200 \u00b7 Process Consent record</p></body></html>';
  var name='process-consent-record-'+(e?'episode-'+e.replace(/[^0-9A-Za-z-]/g,'')+'-':'')+today()+'.html';
  var a=document.createElement('a'),u=URL.createObjectURL(new Blob([h],{type:'text/html'}));a.href=u;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(function(){URL.revokeObjectURL(u);},4000);
  say2('Saved '+name+' to this device\u2019s Downloads. It holds codenames, answers, dates and fingerprints; no audio and no real names.');tick();}
@@ -16929,7 +16929,8 @@ setInterval(t,500);t();})();</script>
 #bl192-fsw .b197-cn::before{content:"!";display:inline-flex;margin-right:10px;vertical-align:middle;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;background:#FF6B5E;color:#070C22;font:900 19px/1 Helvetica,Arial,sans-serif}
 #bl192-fsw .b197-cn b{color:#FF6B5E;font-weight:800;margin-right:.25em}
 </style>
-<script id="bl-199">/* BUILD 199: "I recorded outside Booth Light". A student picks a recording made with another app, marks each of the 8 steps as done in Booth Light or outside it (all at once or one by one), and makes a hand-in file. Erase codes are made for every storyteller, always. Nothing blocks the hand-in. Nothing is sent: files are saved on this device. Its own switch: outside. */
+<script id="bl-199">/* BUILD 199: "I recorded outside Booth Light". A student picks a recording made with another app, marks each of the 8 steps as done in Booth Light or outside it (all at once or one by one), and makes a hand-in file. Erase codes are made for every storyteller, always. Nothing blocks the hand-in. Nothing is sent: files are saved on this device. Its own switch: outside.
+   BUILD 200: "I play it to my instructor (no file)": no recording is picked; the hand-in file is a small record (steps + erase-code fingerprints, no audio). */
 (function(){
 var SW={};try{SW=JSON.parse((document.getElementById('bl-switches')||{}).textContent||'{}');}catch(e){}
 function mine(){return document.documentElement.classList.contains('bl-mine');}
@@ -16952,7 +16953,7 @@ var STEPS=[['Invite','✉','#FFD60A','“May I interview you? Here is the purpos
  ['Audience','☺','#3392FF','“Here is the final cut. Who may hear it?”'],
  ['Listen','♪','#FFBE5C','“Before we play your episode: is it still OK to play it where you chose?”'],
  ['Close','■','#FF4DDB','“The quarter has ended. Do you want your recording, or should I erase it?”']];
-var st={file:null,url:'',dur:0,plays:null,steps:STEPS.map(function(){return {where:'',how:''};}),people:[{code:''}],made:null};
+var st={mode:'file',file:null,url:'',dur:0,plays:null,steps:STEPS.map(function(){return {where:'',how:''};}),people:[{code:''}],made:null};
 var ov=null;
 function stepRows(){return STEPS.map(function(s,i){var v=st.steps[i];
  return '\x3cdiv class="o199-st" style="--k:'+s[2]+'">\x3cdiv class="o199-sn">\x3cspan class="o199-num">'+(i+1)+'\x3c/span>\x3cspan class="o199-sg" aria-hidden="true">'+s[1]+'\x3c/span>\x3cb>'+s[0]+'\x3c/b>\x3c/div>'
@@ -16969,17 +16970,20 @@ function fileBox(){if(!st.file)return '\x3cp class="o199-info">No recording pick
 function draw(){if(!ov)return;
  ov.innerHTML='\x3cdiv class="o199-in">\x3cdiv class="o199-top">\x3cbutton type="button" class="o199-b o199-back" data-o199="close">← Back\x3c/button>\x3c/div>'
  +'\x3ch2 class="o199-h">I recorded outside Booth Light\x3c/h2>'
- +'\x3cp class="o199-lede">Hand in a recording you made with another app. Mark which consent steps you did in Booth Light and which you did another way. Nothing on this page stops you from handing in.\x3c/p>'
+ +'\x3cp class="o199-lede">Hand in a recording you made with another app, or, if you play it to your instructor instead, a record of it. Mark which consent steps you did in Booth Light and which you did another way. Nothing on this page stops you from handing in.\x3c/p>'
  +'\x3cdiv class="o199-note">ⓘ Nothing is sent from this page. The hand-in file and the code pages are saved on this device (in Downloads). You then hand the file to the podcast producer by AirDrop or a USB stick.\x3c/div>'
- +'\x3csection class="o199-sec o199-s1">\x3ch3>1 · Your recording\x3c/h3>\x3cp class="o199-sum">Any audio file: .m4a, .mp3, .wav, or a voice memo.\x3c/p>'
+ +'\x3csection class="o199-sec o199-s1">\x3ch3>1 · Your recording\x3c/h3>'
+ +'\x3cdiv class="o199-wh o199-mode" role="group" aria-label="How will your instructor hear the recording?">\x3cbutton type="button" class="o199-w'+(st.mode==='file'?' on':'')+'" data-o199m="file" aria-pressed="'+(st.mode==='file')+'">I hand in the recording file\x3c/button>\x3cbutton type="button" class="o199-w o199-wo'+(st.mode==='played'?' on':'')+'" data-o199m="played" aria-pressed="'+(st.mode==='played')+'">I play it to my instructor (no file)\x3c/button>\x3c/div>'
+ +(st.mode==='played'?'\x3cp class="o199-sum">No recording is picked or handed in. You play it to your instructor yourself, and it stays on your device. The hand-in file below is a small record: the steps and a fingerprint of each erase code, no audio.\x3c/p>\x3cinput type="file" id="o199-file" class="o199-hide" disabled>\x3cdiv id="o199-fbox" hidden>\x3c/div>'
+ :'\x3cp class="o199-sum">Any audio file: .m4a, .mp3, .wav, or a voice memo.\x3c/p>'
  +'\x3clabel class="o199-b o199-pick" for="o199-file">Pick the recording\x3c/label>\x3cinput type="file" id="o199-file" class="o199-hide">'
- +'\x3cdiv id="o199-fbox">'+fileBox()+'\x3c/div>'
+ +'\x3cdiv id="o199-fbox">'+fileBox()+'\x3c/div>')
  +'\x3cdiv class="o199-two">\x3clabel>Interview number (optional) \x3cinput type="text" id="o199-int" maxlength="12" placeholder="e.g. 03">\x3c/label>\x3clabel>Your codename as episode producer (optional) \x3cinput type="text" id="o199-prod" maxlength="40" placeholder="e.g. KESTREL">\x3c/label>\x3c/div>\x3c/section>'
  +'\x3csection class="o199-sec o199-s2">\x3ch3>2 · Storytellers\x3c/h3>\x3cp class="o199-sum">Each storyteller gets an erase code. Use codenames, not real names.\x3c/p>\x3cdiv id="o199-ppl">'+peopleRows()+'\x3c/div>\x3cbutton type="button" class="o199-b o199-add" data-o199="add">+ Add a storyteller\x3c/button>\x3c/section>'
  +'\x3csection class="o199-sec o199-s3">\x3ch3>3 · The 8 steps: where did you do each one?\x3c/h3>\x3cp class="o199-sum">Pick In Booth Light or Outside Booth Light for each step. Mix them if you did some here and some another way. A step you leave blank is written as “not given”.\x3c/p>'
  +'\x3cdiv class="o199-all">\x3cbutton type="button" class="o199-b o199-ba" data-o199="allb">All in Booth Light\x3c/button>\x3cbutton type="button" class="o199-b o199-bo" data-o199="allo">All outside Booth Light\x3c/button>\x3cbutton type="button" class="o199-b o199-bc" data-o199="clear">Clear all\x3c/button>\x3c/div>'
  +'\x3cdiv id="o199-steps">'+stepRows()+'\x3c/div>\x3c/section>'
- +'\x3csection class="o199-sec o199-s4">\x3ch3>4 · Hand it in\x3c/h3>\x3cp class="o199-sum">One file holds the recording, the steps and a fingerprint of each erase code. The codes themselves go only to the storytellers.\x3c/p>'
+ +'\x3csection class="o199-sec o199-s4">\x3ch3>4 · Hand it in\x3c/h3>\x3cp class="o199-sum">'+(st.mode==='played'?'One small file holds the steps':'One file holds the recording, the steps')+' and a fingerprint of each erase code. The codes themselves go only to the storytellers.\x3c/p>'
  +'\x3cbutton type="button" class="o199-b o199-make" data-o199="make">Make the hand-in file\x3c/button>\x3cdiv id="o199-out" aria-live="polite">\x3c/div>\x3c/section>'
  +'\x3cp class="o199-stamp">'+stamp()+'\x3c/p>\x3c/div>';
  var ii=ov.querySelector('#o199-int'),pp=ov.querySelector('#o199-prod');ii.value=st.int||'';pp.value=st.prod||'';
@@ -16996,31 +17000,32 @@ function close(){if(ov)ov.hidden=true;document.documentElement.classList.remove(
 function input(e){var t=e.target;if(t.dataset.o199h)st.steps[+t.dataset.o199h].how=t.value;if(t.dataset.o199p)st.people[+t.dataset.o199p].code=t.value;}
 function click(e){var b=e.target.closest('button');if(!b)return;
  if(b.dataset.o199w){var i=+b.dataset.o199w,v=b.dataset.v;st.steps[i].where=st.steps[i].where===v?'':v;var r=b.closest('.o199-wh');[].forEach.call(r.querySelectorAll('.o199-w'),function(x){var on=x.dataset.v===st.steps[i].where;x.classList.toggle('on',on);x.setAttribute('aria-pressed',String(on));});return;}
+ if(b.dataset.o199m){st.mode=b.dataset.o199m==='played'?'played':'file';st.made=null;draw();var s1=ov.querySelector('.o199-s1');if(s1)s1.scrollIntoView({block:'start'});return;}
  if(b.dataset.o199x){st.people.splice(+b.dataset.o199x,1);ov.querySelector('#o199-ppl').innerHTML=peopleRows();return;}
  var a=b.dataset.o199;if(a==='close')close();else if(a==='add'){st.people.push({code:''});ov.querySelector('#o199-ppl').innerHTML=peopleRows();}
  else if(a==='allb')setAll('booth');else if(a==='allo')setAll('outside');else if(a==='clear')setAll('');
  else if(a==='make')make(b);else if(a&&a.indexOf('page')===0)page(+a.slice(4));}
 function out(h){var o=ov.querySelector('#o199-out');if(o)o.innerHTML=h;}
 var busy=false;
-function make(btn){if(busy)return;if(!st.file){out('\x3cp class="o199-bad">Pick the recording first (section 1). · '+stamp()+'\x3c/p>');ov.querySelector('.o199-s1').scrollIntoView({block:'start'});return;}
+function make(btn){if(busy)return;var played=st.mode==='played';if(!played&&!st.file){out('\x3cp class="o199-bad">Pick the recording first (section 1). · '+stamp()+'\x3c/p>');ov.querySelector('.o199-s1').scrollIntoView({block:'start'});return;}
  busy=true;btn.disabled=true;out('\x3cp class="o199-info">Making the erase codes and the hand-in file…\x3c/p>');
- var now=new Date(),n=String(st.int||'').trim()||'outside',f=st.file;
+ var now=new Date(),n=String(st.int||'').trim()||'outside',f=played?null:st.file;
  var ppl=st.people.map(function(p,i){return {code:String(p.code||'').trim()||('Storyteller '+(i+1)),c1:ecode(),c2:ecode(),rq:rq()};});
- f.arrayBuffer().then(function(ab){return sha(ab).then(function(fp){
+ (played?Promise.resolve(new ArrayBuffer(0)):f.arrayBuffer()).then(function(ab){return (played?Promise.resolve(''):sha(ab)).then(function(fp){
   return Promise.all(ppl.map(function(p){return Promise.all([chash(p.c1),chash(p.c2)]).then(function(h){p.h1=h[0];p.h2=h[1];});})).then(function(){
-   var head={kind:'booth-light-hand-in',v:2,build:Number((/BUILD (\d+)/.exec(document.title)||[0,0])[1]),source:'outside',made:now.toISOString(),interview:n,
-    title:'Listening Room interview '+n+' (recorded outside Booth Light)',producer:String(st.prod||'').trim(),
-    audio:{name:f.name,type:f.type||'',size:f.size,sha256:fp,seconds:Math.round(st.dur||0)},
+   var head={kind:'booth-light-hand-in',v:2,build:Number((/BUILD (\d+)/.exec(document.title)||[0,0])[1]),source:'outside',played:played,made:now.toISOString(),interview:n,
+    title:'Listening Room interview '+n+(played?' (recorded outside Booth Light, played to the instructor)':' (recorded outside Booth Light)'),producer:String(st.prod||'').trim(),
+    audio:played?null:{name:f.name,type:f.type||'',size:f.size,sha256:fp,seconds:Math.round(st.dur||0)},
     steps:STEPS.map(function(s,i){var v=st.steps[i];return {n:i+1,name:s[0],where:v.where||'not given',how:String(v.how||'').trim()};}),
     voices:ppl.map(function(p){return {role:'Storyteller',code:p.code,codeHash:p.h1,backupHash:p.h2,rq:p.rq,pageMade:now.toISOString()};})};
    var hj=new TextEncoder().encode(JSON.stringify(head)),pre='BOOTHIN1\n'+String(hj.length).padStart(10,'0')+'\n';
-   var name=(slug(st.prod)||'episode-producer')+'-interview-'+(slug(n)||'outside')+'-outside-hand-in-'+day(now)+'.boothin';
+   var name=(slug(st.prod)||'episode-producer')+'-interview-'+(slug(n)||'outside')+(played?'-outside-played-record-':'-outside-hand-in-')+day(now)+'.boothin';
    save(new Blob([pre,hj,ab],{type:'application/octet-stream'}),name);
-   st.made={name:name,size:hj.length+ab.byteLength,fp:fp,ppl:ppl,interview:n,when:now};showMade();});});})
+   st.made={name:name,size:hj.length+ab.byteLength,fp:fp,ppl:ppl,interview:n,when:now,played:played};showMade();});});})
  .catch(function(err){out('\x3cp class="o199-bad">The hand-in file was not made: '+esc(err&&err.message||err)+' · '+stamp()+'\x3c/p>');})
  .then(function(){busy=false;btn.disabled=false;});}
 function showMade(){var m=st.made;if(!m)return;
- var h='\x3cdiv class="o199-ok">\x3cp>\x3cb>Saved '+esc(m.name)+'\x3c/b> ('+Math.max(1,Math.round(m.size/1048576))+' MB) in this device’s Downloads folder.\x3c/p>\x3cp>Hand it to the podcast producer by AirDrop or a USB stick. When they tell you it is in the class archive, delete it from your Downloads folder.\x3c/p>\x3c/div>'
+ var h='\x3cdiv class="o199-ok">\x3cp>\x3cb>Saved '+esc(m.name)+'\x3c/b> ('+(m.played?Math.max(1,Math.round(m.size/1024))+' KB':Math.max(1,Math.round(m.size/1048576))+' MB')+') in this device’s Downloads folder.\x3c/p>'+(m.played?'\x3cp>It holds no audio. Play the recording to your instructor, then AirDrop them this file. When they tell you it is in the class archive, delete it from your Downloads folder.\x3c/p>':'\x3cp>Hand it to the podcast producer by AirDrop or a USB stick. When they tell you it is in the class archive, delete it from your Downloads folder.\x3c/p>')+'\x3c/div>'
  +'\x3cdiv class="o199-codes">\x3cp class="o199-ch">Now give each storyteller their erase code\x3c/p>\x3cp>Each storyteller needs their own code page. Save it and give it only to them (AirDrop, print it, or show this screen). The hand-in file holds only a fingerprint of each code (SHA-256), which cannot be turned back into the code.\x3c/p>';
  m.ppl.forEach(function(p,i){h+='\x3cdiv class="o199-cd">\x3cp class="o199-cn">'+esc(p.code)+'\x3c/p>\x3cp>Erase code \x3cspan class="o199-code">'+esc(p.c1)+'\x3c/span>\x3c/p>\x3cp>Backup code \x3cspan class="o199-code o199-c2">'+esc(p.c2)+'\x3c/span>\x3c/p>'+(p.rq?'\x3cp>Request code \x3cspan class="o199-code o199-c3">'+esc(p.rq)+'\x3c/span>\x3c/p>':'')
   +'\x3cbutton type="button" class="o199-b o199-pg" data-o199="page'+i+'">Save '+esc(p.code)+'’s code page\x3c/button>\x3c/div>';});
@@ -17028,12 +17033,12 @@ function showMade(){var m=st.made;if(!m)return;
 function page(i){var m=st.made,p=m&&m.ppl[i];if(!p)return;
  var css='body{font-family:Helvetica,Arial,sans-serif;background:#F6F0E2;color:#14183A;max-width:760px;margin:24px auto;padding:0 18px;line-height:1.5;font-size:18px}h1{font-family:Georgia,serif;font-size:30px;margin:0 0 4px}.k{font-size:15px;letter-spacing:1px;text-transform:uppercase;font-weight:700;margin:18px 0 4px}.box{background:#fff;border:2px solid #14183A;border-radius:16px;padding:14px 18px;margin:8px 0}.code{font-family:Menlo,Consolas,monospace;font-size:28px;font-weight:700;letter-spacing:2px;background:#14183A;color:#F5C451;border-radius:12px;padding:12px 16px;display:inline-block;margin:6px 0}.cut{border-top:2px dashed #14183A;margin:28px 0 8px;padding-top:6px;font-size:15px}';
  var T='\x3c!DOCTYPE html>\x3chtml lang="en">\x3chead>\x3cmeta charset="utf-8">\x3ctitle>Listening Room · storyteller page · '+esc(p.code)+'\x3c/title>\x3cstyle>'+css+'\x3c/style>\x3c/head>\x3cbody>'
- +'\x3ch1>Your recording, your choice\x3c/h1>\x3cp>The Listening Room · interview '+esc(m.interview)+' · recorded outside Booth Light · page made '+esc(m.when.toLocaleString())+'\x3c/p>'
+ +'\x3ch1>Your recording, your choice\x3c/h1>\x3cp>The Listening Room · interview '+esc(m.interview)+' · recorded outside Booth Light'+(m.played?', played to the instructor':'')+' · page made '+esc(m.when.toLocaleString())+'\x3c/p>'
  +'\x3cdiv class="k">Your codename\x3c/div>\x3cdiv class="box">\x3cb>'+esc(p.code)+'\x3c/b> (Storyteller)\x3c/div>'
- +'\x3cdiv class="k">Your erase code\x3c/div>\x3cdiv class="box">\x3cdiv class="code">'+esc(p.c1)+'\x3c/div>\x3col>\x3cli>Open the episode in the Listening Room archive.\x3c/li>\x3cli>Press \x3cb>Erase this episode\x3c/b>.\x3c/li>\x3cli>Type this code. The episode is deleted at once. No one approves it, and no one can stop it.\x3c/li>\x3c/ol>\x3c/div>'
+ +'\x3cdiv class="k">Your erase code\x3c/div>\x3cdiv class="box">\x3cdiv class="code">'+esc(p.c1)+'\x3c/div>'+(m.played?'\x3col>\x3cli>Type this code in \x3cb>Erase my story\x3c/b> in the Listening Room archive, or give it to the instructor.\x3c/li>\x3cli>The archive marks your recording erased at once. No one approves it, and no one can stop it.\x3c/li>\x3cli>Tell the episode producer too: this recording was played to the instructor, not handed in, so it is on their device and they must delete it.\x3c/li>\x3c/ol>':'\x3col>\x3cli>Open the episode in the Listening Room archive.\x3c/li>\x3cli>Press \x3cb>Erase this episode\x3c/b>.\x3c/li>\x3cli>Type this code. The episode is deleted at once. No one approves it, and no one can stop it.\x3c/li>\x3c/ol>')+'\x3c/div>'
  +(p.rq?'\x3cdiv class="k">Your request code\x3c/div>\x3cdiv class="box">\x3cdiv class="code">'+esc(p.rq)+'\x3c/div>\x3cp>Use it with \x3cb>Message The Podcast Producer\x3c/b> in Booth Light, if the other ways to change or erase your episode did not work for you. It lets the podcast producer check that a message comes from someone on this recording. It cannot erase anything.\x3c/p>\x3c/div>':'')
  +'\x3cp>This page is the only place your codes exist. The episode producer saved it to give to you, then deletes their copy of the file. The hand-in keeps only a fingerprint of each code (SHA-256), which cannot be turned back into the code. If you lose this page and the backup code below, ask the episode producer or the podcast producer to erase the episode.\x3c/p>'
- +'\x3cdiv class="k">Recording fingerprint (SHA-256)\x3c/div>\x3cdiv class="box" style="word-break:break-all">'+esc(m.fp)+'\x3c/div>'
+ +(m.played?'':'\x3cdiv class="k">Recording fingerprint (SHA-256)\x3c/div>\x3cdiv class="box" style="word-break:break-all">'+esc(m.fp)+'\x3c/div>')
  +'\x3cdiv class="cut">✂ cut here · keep the backup code somewhere else, or give it to someone you trust\x3c/div>'
  +'\x3cdiv class="k">Backup erase code\x3c/div>\x3cdiv class="box">\x3cdiv class="code">'+esc(p.c2)+'\x3c/div>\x3c/div>\x3c/body>\x3c/html>';
  save(new Blob([T],{type:'text/html'}),'listening-room-storyteller-page-'+(slug(p.code)||'storyteller')+'-'+day(m.when)+'.html');}
