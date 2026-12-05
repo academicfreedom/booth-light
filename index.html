@@ -6,7 +6,7 @@
 <meta name="referrer" content="no-referrer">
 <meta name="sovereign-tools-signature" content="v1; signer=ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAILiYKUU4iJibHxck0hW2UvgIlGBuVbew6boumX7DGiW3 sovereign-tools; namespace=sovereign-tools; sig=U1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAguJgpRTiImJsfFyTSFbZS+AiUYG5Vt7Dpui6ZfsMaJbcAAAAPc292ZXJlaWduLXRvb2xzAAAAAAAAAAZzaGE1MTIAAABTAAAAC3NzaC1lZDI1NTE5AAAAQCMmieQpLPCbizvN/4t919Lv9S/Hq1ZV40sWPySFnai/z0BdWiF0yI7D1oqYurwGA2befxaGyT7okIUulaI/QQE=">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' data: blob:; font-src 'self' data:; connect-src 'self' data: blob: https://academicfreedom.github.io http://127.0.0.1:* http://localhost:* http://*:8971 http://*:8972; worker-src 'self'; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
-<title>Booth Light · BUILD 234</title>
+<title>Booth Light · BUILD 235</title>
 <script id="bl133-tabs">(function(){
  /* BUILD 135: one working tab per device, and the person chooses which. A second tab pauses itself; "Use this tab instead"
     hands Booth Light to that tab, and the tab that had it pauses itself (it first stops and saves a recording in progress).
@@ -41,7 +41,7 @@
 })();
 </script>
 <script id="bl-phone">window.BL_PHONE_URL="https://academicfreedom.github.io/booth-light/";</script>
-<!-- BOOTH LIGHT BUILD 234 · 2026-12-05 · one file · network: asks GitHub for the withdrawn list only when this device holds a class episode; the New Season archive buttons contact the archive address typed there · sound is written to this browser's storage on disk as it arrives · nonce: booth-light-02-2026-10-22-a -->
+<!-- BOOTH LIGHT BUILD 235 · 2026-12-05 · one file · network: asks GitHub for the withdrawn list only when this device holds a class episode; the New Season archive buttons contact the archive address typed there · sound is written to this browser's storage on disk as it arrives · nonce: booth-light-02-2026-10-22-a -->
 <style>
 :root{--cream:#F6F0E2;--paper:#FFFFFF;--ink:#14110E;--grey:#5E5951;--rule:#CFC6B2;--verm:#C4402E;--verm2:#F7DED8;--amber:#E8A33D;--amber2:#FBEBCE;--teal:#1F6F63;--teal2:#D6EAE6;--violet:#6A4C93;--violet2:#E7DFF1;--green:#3B7A4B;--green2:#DDEBDF;--blue:#2B4A7A;--blue2:#DEE5F0;--yellow:#F6C76A}
 *{box-sizing:border-box}
@@ -1745,7 +1745,7 @@ html.night:not(.ez) body .bl128-ttl .bl128-tag .bl154-c{color:#FF4DDB}
 <text x="568.0" y="387.6" textLength="430" lengthAdjust="spacing" style="font-family: Helvetica, Arial, sans-serif; font-size: 24px; fill: #E8362A">RECORDER · ROOM · ARCHIVE</text>
 </svg><div class="f75"><!-- FACTS v75 --><span class="f75-i"><b class="f75-r">Records</b> up to 2 hours, saved to this device every 5 seconds</span><span class="f75-i"><b class="f75-c">Cuts</b> you edit a copy; your original file never changes</span><span class="f75-i"><b class="f75-k">Keeps</b> on this device, only if Keep my work is ON</span><span class="f75-i"><b class="f75-s">Sends</b> nothing over the internet</span></div></div><div class="bl-facts"><!-- FACTS v34 -->
 
-<div class="mono topline tl-chips"><!-- TOPLINE CHIPS v41 --><span class="tl-c c1">BOOTH LIGHT</span><span class="tl-c c2">BUILD 234</span><span class="tl-c c3">FOR THE LISTENING ROOM</span><span id="hostline"></span></div>
+<div class="mono topline tl-chips"><!-- TOPLINE CHIPS v41 --><span class="tl-c c1">BOOTH LIGHT</span><span class="tl-c c2">BUILD 235</span><span class="tl-c c3">FOR THE LISTENING ROOM</span><span id="hostline"></span></div>
 </div><!-- EYES v6 -->
   <div class="perf"></div>
   <div class="band" style="padding-top:14px;padding-bottom:22px">
@@ -2957,7 +2957,7 @@ VM.prototype.run=function(d,mode){var R={deeper:0.78,higher:1.26,synthetic:0.7};
   this.ph+=(1-r)/W;if(this.ph>=1)this.ph-=1;if(this.ph<0)this.ph+=1;
   if(mode==='synthetic'){this.rp+=2*Math.PI*50/this.sr;if(this.rp>2*Math.PI)this.rp-=2*Math.PI;y=y*Math.sin(this.rp)*2;y=Math.round(y*128)/128;y=y<-1?-1:y>1?1:y;}
   out[i]=y;this.w=(this.w+1)%N;}return out;};
-/* nonce: bl102-ui-2026-11-02-v3t8 · BOOTH LIGHT BUILD 234 voices UI */
+/* nonce: bl102-ui-2026-11-02-v3t8 · BOOTH LIGHT BUILD 235 voices UI */
 (function(){
 var vmLive=null;
 window.blMaskReset=function(){vmLive=null;};
@@ -14800,7 +14800,7 @@ function show(n,focus){cur=n;var s=ST[n-1];el.style.setProperty('--c',COL[n-1]);
  var d='<div class="pt-tag"></div>';
  if(n===1)d+='<textarea class="pt-ta" placeholder="Write your questions here." aria-label="Your questions"></textarea>';
  else if(n===2)d+='<div class="pt-idle"><select class="pt-sel" aria-label="Voice"></select><button type="button" class="pt-t" data-r="rec">\u25cf Record</button></div><div class="pt-recmsg" role="alert" hidden></div><div class="pt-live" hidden><div class="pt-time" aria-label="Recording time"></div><div class="pt-line"></div><div class="pt-two"><button type="button" class="pt-o" data-r="main">Pause</button><button type="button" class="pt-t" data-r="stop">\u25a0 Stop</button></div><div class="pt-note"><input class="pt-in1" type="text" placeholder="A note, saved with the time" aria-label="A note, saved with the time"><button type="button" class="pt-plus" data-r="note" aria-label="Save the note">+</button></div></div><div class="pt-got" hidden><div class="pt-line"></div><button type="button" class="pt-o" data-r="again">Record more, or again</button><button type="button" class="pt-o pt-xr" data-x="erase">\uD83D\uDDD1 Erase this recording</button></div>';
- else if(s.press)d+='<button type="button" class="pt-t" data-press="'+s.press[1]+'">'+esc(s.press[0])+'</button>'+(n===8?'<div class="pt-warn"><b>Withdrawing.</b> The erase code works only in the class archive on the podcast producer\u2019s computer. A storyteller cannot yet erase from their own phone: they tell the episode producer or the podcast producer, and the podcast producer applies the withdrawal within 48–72 hours.</div>':'');
+ else if(s.press)d+='<button type="button" class="pt-t" data-press="'+s.press[1]+'">'+esc(s.press[0])+'</button>'+(n===8?'<div class="pt-warn"><b>Withdrawing.</b> A storyteller types the erase code from their Final Cut receipt in the Listening Room or in the class archive: the episode is deleted from the class archive and from every class device that goes online. Without the code, they tell the episode producer or the podcast producer, and the podcast producer applies the withdrawal within 48–72 hours.</div>':'');
  else d+='<div class="pt-line" style="margin:0;text-align:left">The tool for this step shows here.</div>';
  doc.innerHTML=d;
  if(n===1){var ta=doc.querySelector('.pt-ta'),bf=document.getElementById('before');if(bf){ta.value=bf.value;ta.oninput=function(){bf.value=ta.value;bf.dispatchEvent(new Event('input',{bubbles:true}));};}}
@@ -14889,7 +14889,7 @@ function saveRecord(){var e=epn(),now=new Date(),rows='',who='',tech='',S=B.S;
   +'<h2>The 8 steps</h2><table><tr><th>Step</th><th>What was asked</th><th>Answer, date and time</th></tr>'+rows+'</table>'
   +'<h2>Who may hear it</h2>'+(who?'<ul class="who">'+who+'</ul>':'<p>No one is listed yet.</p>')
   +'<h2>Technical record</h2><pre>Recording fingerprint (SHA-256): '+esc(S.fp||'no recording on this device')+'\n'+(S.editedFp?'Edited interview fingerprint (SHA-256): '+esc(S.editedFp)+'\n':'')+tech+esc(st)+'</pre>'
-  +'<p class="k stamp">BOOTH LIGHT BUILD 234 \u00b7 Process Consent record</p></body></html>';
+  +'<p class="k stamp">BOOTH LIGHT BUILD 235 \u00b7 Process Consent record</p></body></html>';
  if(window.__bl233only){window.__bl233html=h;return;}
  var name='process-consent-record-'+(e?'episode-'+e.replace(/[^0-9A-Za-z-]/g,'')+'-':'')+today()+'.html';
  var a=document.createElement('a'),u=URL.createObjectURL(new Blob([h],{type:'text/html'}));a.href=u;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(function(){URL.revokeObjectURL(u);},4000);
@@ -17793,14 +17793,14 @@ function todo(p){var t=[];[].forEach.call(p.querySelectorAll('.pt-d'),function(d
 function screen(p){var n=S.scr,h='';
  if(n===1)h=S.need&&!said(p)?'\x3cp class="w215-need" role="alert">Tap one answer first: \x3cb>Give them the files, then erase mine\x3c/b> or \x3cb>Erase mine\x3c/b>.\x3c/p>':'';
  if(n===2){var t=todo(p);
-  h='\x3cdiv class="w220-why">\x3cb>Already handed in:\x3c/b> your Process Consent record is inside your hand-in file, so your instructor has it. Want your own copy? Save it now: the next screen erases your recording, cuts, notes and consent answers from this device.\x3c/div>'
+  h='\x3cdiv class="w220-why">\x3cb>If you handed in at step 6:\x3c/b> your Process Consent record is inside your hand-in file, and your instructor opens it in the class archive. Want your own copy? Save it now: the next screen erases your recording, cuts, notes and consent answers from this device.\x3c/div>'
    +'\x3cdiv class="w220-steps">\x3cp>\x3cb>Steps done:\x3c/b>\x3c/p>\x3cdiv class="w220-chips">'+chips(p)+'\x3c/div>'
    +(t.length?'\x3cp>Still to do: step'+(t.length>1?'s ':' ')+t.join(', ')+'. You can save now and save again later.\x3c/p>':'\x3cp>All 8 steps are done.\x3c/p>')+'\x3c/div>'
    +'\x3cbutton type="button" class="w220-save" data-w220="save">⬇ Save my own copy of the consent record\x3c/button>'
    +(S.saved?'\x3cp class="w220-ok">✓ Saved to this device’s Downloads.\x3c/p>':'')
    +'\x3cp class="w220-small">It holds no audio, no notes and no erase codes.\x3c/p>';}
  if(n===3)h='\x3cdiv class="w220-two">\x3cdiv class="w220-no">\x3cb>It erases\x3c/b>\x3cp>your recording, cuts, notes and consent answers on this device.\x3c/p>\x3c/div>\x3cdiv class="w220-yes">\x3cb>It leaves\x3c/b>\x3cp>class episodes in the New Season room, your settings, your podcast list, and files you exported.\x3c/p>\x3c/div>\x3c/div>'
-   +(S.saved?'\x3cp class="w220-ok">✓ Record saved.\x3c/p>':'\x3cp class="w215-need" role="alert">You did not save your own copy of the consent record. That is fine if you handed in at step 6: your instructor has it.\x3c/p>');
+   +(S.saved?'\x3cp class="w220-ok">✓ Record saved.\x3c/p>':'\x3cp class="w215-need" role="alert">You did not save your own copy of the consent record. That is fine if you handed in at step 6: your instructor has it.\x3c/p>')+'\x3cp class="w235-how">Press the red \x3cb>Erase everything kept\x3c/b> button below. Your browser asks you to confirm: press \x3cb>OK\x3c/b> to erase, or \x3cb>Cancel\x3c/b> to keep everything.\x3c/p>';
  if(n===4){var t4=todo(p),w=p.querySelector('.pt-do .pt-warn');
   h=(t4.length?'\x3cdiv class="w220-why">\x3cb>Still to do:\x3c/b> step'+(t4.length>1?'s ':' ')+t4.join(', ')+'. Process Consent is complete when all 8 steps are done.\x3c/div>':'\x3cdiv class="w220-done">✓ The end. Process Consent is complete.\x3c/div>')
    +(w?'\x3cdetails class="w220-wd">\x3csummary>Withdrawing later\x3c/summary>\x3cdiv>'+w.innerHTML+'\x3c/div>\x3c/details>':'');}
@@ -18154,8 +18154,9 @@ function draw(){var p=bp(),w=p&&p.querySelector('#w229');if(!w)return;var L=CFG[
   +'\x3ch2 class="w215-t">'+c.t+'\x3c/h2>\x3cdiv class="w215-do w229-do" style="--k:'+DOC[S.step]+'">'+AR+'\x3cspan>'+c.d+'\x3c/span>\x3c/div>';
  if(c.note==='edit')h+='\x3clabel class="w229-note">\x3cb>What did they ask to change?\x3c/b> Step 5 shows this list so you can check each change.\x3ctextarea id="w229-asked" rows="4" placeholder="1. …">'+esc(noteGet())+'\x3c/textarea>\x3csmall>'+(keepOn()?'Kept on this device with your work (Keep my work is ON).':'Kept in this tab only (Keep my work is OFF).')+'\x3c/small>\x3c/label>';
  if(c.note==='show'&&noteGet())h+='\x3cdiv class="w229-shown">\x3cb>What they asked for at step 4:\x3c/b>\x3cp>'+esc(noteGet()).replace(/\n/g,'\x3cbr>')+'\x3c/p>\x3c/div>';
+ if(c.on&&c.on.indexOf('notes7')>=0)h+='\x3cdiv class="w235-n7">\x3cp>\x3cb>Optional.\x3c/b> You do not need Listening notes to go on: press \x3cb>Next\x3c/b> when you are ready.\x3c/p>\x3cp>Listening notes is a notepad with a clock. While the episode plays, type what you hear; each note gets the time on the clock. Use it to give the episode producer feedback.\x3c/p>\x3cp>To come back here, press \x3cb>← Back to step 7\x3c/b> at the top or the bottom of the notes.\x3c/p>\x3c/div>';
  if(c.sum){var st=stText(p);
-  h+='\x3cdiv class="w229-sum">'+(st?'\x3cp>✓ '+esc(st)+'\x3c/p>':'\x3cp>Not answered yet. Go back one screen.\x3c/p>')+'\x3c/div>';}
+  h+='\x3cdiv class="w229-sum">'+(st?'\x3cp class="w235-lab">The answer given\x3c/p>\x3cp>✓ '+esc(st)+'\x3c/p>\x3cbutton type="button" class="w235-chg" data-w229="first">Change the answer\x3c/button>':'\x3cp>Not answered yet. Go back one screen.\x3c/p>')+'\x3c/div>';}
  if(c.play)h+='\x3cbutton type="button" class="w229-play" data-w229="play">▶ Play the recording\x3c/button>\x3cp class="w229-msg" id="w229-msg">\x3c/p>';
  if(c.to4)h+='\x3cbutton type="button" class="w229-go4" data-w229="to4">Go back to step 4 and make the changes →\x3c/button>';
  w.innerHTML=h;
@@ -18170,6 +18171,7 @@ function skip(n,dir){var L=CFG[S.step],p=bp();while(n>=1&&L.length>=n){var c=L[n
 function go(n){S.scr=n;draw();var w=bp()&&bp().querySelector('#w229');if(w)w.scrollIntoView({block:'start'});}
 function click(e){var b=e.target.closest&&e.target.closest('[data-w229]');if(!b)return;var a=b.getAttribute('data-w229'),p=bp();
  if(a==='next'){go(skip(S.scr+1,1));return;}
+ if(a==='first'){go(1);return;}
  if(a==='back'){go(skip(S.scr-1,-1));return;}
  if(a==='step'){var nx=p.querySelector('.pt-nav .pt-next');if(nx)nx.click();return;}
  if(a==='to4'){var d=p.querySelector('.pt-d[data-go="4"]');if(d)d.click();return;}
@@ -18268,5 +18270,21 @@ window.bl233Wiz=function(h){try{
 @media (min-width:1400px){#bl-path .pt-in>[id^="w2"],#bl-path[class*="w2"] .pt-in>.pt-cols,#bl-path[class*="w2"] .pt-in>.bl173-bws{zoom:1.3}}
 @media (min-width:1800px){#bl-path .pt-in>[id^="w2"],#bl-path[class*="w2"] .pt-in>.pt-cols,#bl-path[class*="w2"] .pt-in>.bl173-bws{zoom:1.5}}
 @media (min-width:2200px){#bl-path .pt-in>[id^="w2"],#bl-path[class*="w2"] .pt-in>.pt-cols,#bl-path[class*="w2"] .pt-in>.bl173-bws{zoom:1.7}}
-</style></body>
+</style><style id="bl-235-css">/* BUILD 235 */
+.w235-lab{margin:0 0 4px !important;font-size:16px !important;font-weight:800 !important;text-transform:uppercase;letter-spacing:.04em;opacity:.75}
+.w235-chg{margin-top:12px;font:inherit;font-weight:800;font-size:18px;border:3px solid #14183A;border-radius:999px;padding:10px 20px;background:#fff;color:#14183A;cursor:pointer}
+#bl-path .pt-lnbox .ln-back{font-size:19px !important;font-weight:800 !important;padding:12px 20px !important;border-radius:999px !important}
+#bl-path .pt-lnbox .w235-topback{display:inline-block;margin:0 0 12px 8px !important}
+.w235-n7{background:#fff;border:3px solid #FFBE5C;border-radius:16px;padding:12px 16px;margin:0 0 10px;font-size:19px;line-height:1.45}.w235-n7 p{margin:0 0 8px}.w235-n7 p:last-child{margin:0}
+.w235-how{margin:12px 0 0;font-size:19px;font-weight:700;background:#FFF0A0;border-radius:14px;padding:10px 14px}
+</style><script id="bl-235">/* BUILD 235: on the last screen of a step ("4 of 4", "6 of 6") every bar is green, so the bar reads as complete. */
+(function(){
+function fix(){[].forEach.call(document.querySelectorAll('.w215-prog,.b207-prog'),function(pr){var sp=pr.querySelector('span'),m=sp&&/^(\d+) of (\d+)$/.exec(sp.textContent.trim());
+ if(!m||m[1]!==m[2])return;[].forEach.call(pr.querySelectorAll('i'),function(i){if(!i.classList.contains('done')||i.classList.contains('now')){i.classList.remove('now');i.classList.add('done');}});});}
+try{new MutationObserver(fix).observe(document.body,{childList:true,subtree:true});}catch(e){setInterval(fix,300);}
+fix();
+/* Listening notes: a "Back to step 7" button at the top as well as the bottom. */
+setInterval(function(){var bx=document.querySelector('#bl-path .pt-lnbox');if(!bx||bx.hidden||bx.querySelector('.w235-topback'))return;var bk=bx.querySelector('.ln-back');if(!bk)return;var t=bk.cloneNode(true);t.classList.add('w235-topback');var h=bx.querySelector('.bls-h');if(h)h.parentNode.insertBefore(t,h);else bx.insertBefore(t,bx.firstChild);},400);
+})();
+</script></body>
 </html>
