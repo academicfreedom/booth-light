@@ -6,7 +6,7 @@
 <meta name="referrer" content="no-referrer">
 <meta name="sovereign-tools-signature" content="v1; signer=ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAILiYKUU4iJibHxck0hW2UvgIlGBuVbew6boumX7DGiW3 sovereign-tools; namespace=sovereign-tools; sig=U1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAguJgpRTiImJsfFyTSFbZS+AiUYG5Vt7Dpui6ZfsMaJbcAAAAPc292ZXJlaWduLXRvb2xzAAAAAAAAAAZzaGE1MTIAAABTAAAAC3NzaC1lZDI1NTE5AAAAQCMmieQpLPCbizvN/4t919Lv9S/Hq1ZV40sWPySFnai/z0BdWiF0yI7D1oqYurwGA2befxaGyT7okIUulaI/QQE=">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' data: blob:; font-src 'self' data:; connect-src 'self' data: blob: https://academicfreedom.github.io http://127.0.0.1:* http://localhost:* http://*:8971 http://*:8972; worker-src 'self'; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
-<title>Booth Light · BUILD 211</title>
+<title>Booth Light · BUILD 212</title>
 <script id="bl133-tabs">(function(){
  /* BUILD 135: one working tab per device, and the person chooses which. A second tab pauses itself; "Use this tab instead"
     hands Booth Light to that tab, and the tab that had it pauses itself (it first stops and saves a recording in progress).
@@ -41,7 +41,7 @@
 })();
 </script>
 <script id="bl-phone">window.BL_PHONE_URL="https://academicfreedom.github.io/booth-light/";</script>
-<!-- BOOTH LIGHT BUILD 211 · 2026-12-04 · one file · network: asks GitHub for the withdrawn list only when this device holds a class episode; the New Season archive buttons contact the archive address typed there · sound is written to this browser's storage on disk as it arrives · nonce: booth-light-02-2026-10-22-a -->
+<!-- BOOTH LIGHT BUILD 212 · 2026-12-04 · one file · network: asks GitHub for the withdrawn list only when this device holds a class episode; the New Season archive buttons contact the archive address typed there · sound is written to this browser's storage on disk as it arrives · nonce: booth-light-02-2026-10-22-a -->
 <style>
 :root{--cream:#F6F0E2;--paper:#FFFFFF;--ink:#14110E;--grey:#5E5951;--rule:#CFC6B2;--verm:#C4402E;--verm2:#F7DED8;--amber:#E8A33D;--amber2:#FBEBCE;--teal:#1F6F63;--teal2:#D6EAE6;--violet:#6A4C93;--violet2:#E7DFF1;--green:#3B7A4B;--green2:#DDEBDF;--blue:#2B4A7A;--blue2:#DEE5F0;--yellow:#F6C76A}
 *{box-sizing:border-box}
@@ -1745,7 +1745,7 @@ html.night:not(.ez) body .bl128-ttl .bl128-tag .bl154-c{color:#FF4DDB}
 <text x="568.0" y="387.6" textLength="430" lengthAdjust="spacing" style="font-family: Helvetica, Arial, sans-serif; font-size: 24px; fill: #E8362A">RECORDER · ROOM · ARCHIVE</text>
 </svg><div class="f75"><!-- FACTS v75 --><span class="f75-i"><b class="f75-r">Records</b> up to 2 hours, saved to this device every 5 seconds</span><span class="f75-i"><b class="f75-c">Cuts</b> you edit a copy; your original file never changes</span><span class="f75-i"><b class="f75-k">Keeps</b> on this device, only if Keep my work is ON</span><span class="f75-i"><b class="f75-s">Sends</b> nothing over the internet</span></div></div><div class="bl-facts"><!-- FACTS v34 -->
 
-<div class="mono topline tl-chips"><!-- TOPLINE CHIPS v41 --><span class="tl-c c1">BOOTH LIGHT</span><span class="tl-c c2">BUILD 211</span><span class="tl-c c3">FOR THE LISTENING ROOM</span><span id="hostline"></span></div>
+<div class="mono topline tl-chips"><!-- TOPLINE CHIPS v41 --><span class="tl-c c1">BOOTH LIGHT</span><span class="tl-c c2">BUILD 212</span><span class="tl-c c3">FOR THE LISTENING ROOM</span><span id="hostline"></span></div>
 </div><!-- EYES v6 -->
   <div class="perf"></div>
   <div class="band" style="padding-top:14px;padding-bottom:22px">
@@ -2957,7 +2957,7 @@ VM.prototype.run=function(d,mode){var R={deeper:0.78,higher:1.26,synthetic:0.7};
   this.ph+=(1-r)/W;if(this.ph>=1)this.ph-=1;if(this.ph<0)this.ph+=1;
   if(mode==='synthetic'){this.rp+=2*Math.PI*50/this.sr;if(this.rp>2*Math.PI)this.rp-=2*Math.PI;y=y*Math.sin(this.rp)*2;y=Math.round(y*128)/128;y=y<-1?-1:y>1?1:y;}
   out[i]=y;this.w=(this.w+1)%N;}return out;};
-/* nonce: bl102-ui-2026-11-02-v3t8 · BOOTH LIGHT BUILD 211 voices UI */
+/* nonce: bl102-ui-2026-11-02-v3t8 · BOOTH LIGHT BUILD 212 voices UI */
 (function(){
 var vmLive=null;
 window.blMaskReset=function(){vmLive=null;};
@@ -14889,7 +14889,7 @@ function saveRecord(){var e=epn(),now=new Date(),rows='',who='',tech='',S=B.S;
   +'<h2>The 8 steps</h2><table><tr><th>Step</th><th>What was asked</th><th>Answer, date and time</th></tr>'+rows+'</table>'
   +'<h2>Who may hear it</h2>'+(who?'<ul>'+who+'</ul>':'<p>No one is listed yet.</p>')
   +'<h2>Technical record</h2><pre>Recording fingerprint (SHA-256): '+esc(S.fp||'no recording on this device')+'\n'+(S.editedFp?'Edited interview fingerprint (SHA-256): '+esc(S.editedFp)+'\n':'')+tech+esc(st)+'</pre>'
-  +'<p class="k">BOOTH LIGHT BUILD 211 \u00b7 Process Consent record</p></body></html>';
+  +'<p class="k">BOOTH LIGHT BUILD 212 \u00b7 Process Consent record</p></body></html>';
  var name='process-consent-record-'+(e?'episode-'+e.replace(/[^0-9A-Za-z-]/g,'')+'-':'')+today()+'.html';
  var a=document.createElement('a'),u=URL.createObjectURL(new Blob([h],{type:'text/html'}));a.href=u;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(function(){URL.revokeObjectURL(u);},4000);
  say2('Saved '+name+' to this device\u2019s Downloads. It holds codenames, answers, dates and fingerprints; no audio and no real names.');tick();}
@@ -17408,17 +17408,29 @@ addEventListener('resize',later);addEventListener('load',later);document.addEven
 if(window.ResizeObserver)document.addEventListener('DOMContentLoaded',function(){var p=document.getElementById('bl126-nav');if(p)new ResizeObserver(later).observe(p);});
 if(document.readyState!=='loading'){later();var p=document.getElementById('bl126-nav');if(p&&window.ResizeObserver)new ResizeObserver(later).observe(p);}
 })();
-</script><script id="bl-211">/* BUILD 211: direct links. Each front-page pill has its own address: .../booth-light/#tools opens Tools, #shelf opens the Shelf, #hand-in opens Hand in my work, and so on. The link presses the pill once the page has loaded. Keep my work is a switch, so it has no link. */
+</script><script id="bl-211">/* BUILD 211: direct links. Each front-page pill has its own address: .../booth-light/#tools opens Tools, #shelf opens the Shelf, #hand-in opens Hand in my work, and so on. The link presses the pill once the page has loaded. Keep my work is a switch, so it has no link.
+   BUILD 212: the address bar shows the link of the page you are on (for example #hand-in), whether you came by the link or by pressing the pill, so it can be copied and shared. When a page that opens on top (Hand in my work, I'm a storyteller, Message the podcast producer, Sovereign Tech, Where is my recording saved?) is closed, the address goes back to the plain one. */
 (function(){
-var M={'before-you-start':'[data-pill="start"]','where-is-my-recording-saved':'.bl158-w','listening-room':'[data-pill="seasons"]','the-listening-room':'[data-pill="seasons"]','tools':'[data-pill="tools"]','shelf':'.bl128-s:not(.bl153-p):not(.bl178-msg):not(.bl158-w):not(.b201-hi):not(.bl158-k):not(.bl187-pill)','process-consent':'[data-pill="consent"]','see-all-8-steps':'.bl128-s','listening-notes':'[data-pill="notes"]','hand-in-my-recording':'.b201-hi','hand-in':'.b201-hi','handin':'.b201-hi','hand-in-my-work':'.b201-hi','i-am-a-storyteller':'.bl153-p','im-a-storyteller':'.bl153-p','message-the-podcast-producer':'.bl178-msg','message-producer':'.bl178-msg','qr-code':'.bl128-s','qr':'.bl128-s','sovereign-tech-higher-ed':'[data-pill="sov"]','sovereign-tech':'[data-pill="sov"]'};
+var M={'before-you-start':'[data-pill="start"]','where-is-my-recording-saved':'.bl158-w','listening-room':'[data-pill="seasons"]','the-listening-room':'[data-pill="seasons"]','tools':'[data-pill="tools"]','shelf':'.bl128-s:not(.bl153-p):not(.bl178-msg):not(.bl158-w):not(.b201-hi):not(.bl158-k):not(.bl187-pill)','process-consent':'[data-pill="consent"]','see-all-8-steps':'.bl128-s','listening-notes':'[data-pill="notes"]','hand-in':'.b201-hi','hand-in-my-recording':'.b201-hi','handin':'.b201-hi','hand-in-my-work':'.b201-hi','i-am-a-storyteller':'.bl153-p','im-a-storyteller':'.bl153-p','message-the-podcast-producer':'.bl178-msg','message-producer':'.bl178-msg','qr-code':'.bl128-s','qr':'.bl128-s','sovereign-tech-higher-ed':'[data-pill="sov"]','sovereign-tech':'[data-pill="sov"]'};
 var T={'shelf':/^Shelf$/,'see-all-8-steps':/See all 8 steps/,'qr-code':/QR code/,'qr':/QR code/};
-function find(k){var nav=document.getElementById('bl126-nav');if(!nav)return null;var L=[].slice.call(nav.querySelectorAll(M[k]));
+var MAIN=['before-you-start','where-is-my-recording-saved','listening-room','tools','shelf','process-consent','see-all-8-steps','listening-notes','hand-in','i-am-a-storyteller','message-the-podcast-producer','qr-code','sovereign-tech-higher-ed'];
+var O={'hand-in':'#bl199-out','i-am-a-storyteller':'#bl174-st','message-the-podcast-producer':'#bl173-msg','sovereign-tech-higher-ed':'#st-page','where-is-my-recording-saved':'.bl158-wh'};
+function canon(k){var s=M[k];for(var i=0;MAIN.length>i;i++)if(M[MAIN[i]]===s&&(!T[MAIN[i]]||T[MAIN[i]]===T[k]||String(T[MAIN[i]])===String(T[k])))return MAIN[i];return k;}
+function nav(){return document.getElementById('bl126-nav');}
+function find(k){var n=nav();if(!n)return null;var L=[].slice.call(n.querySelectorAll(M[k]));
  if(T[k])L=L.filter(function(b){return T[k].test(b.textContent.replace(/\s+/g,' ').trim());});return L[0]||null;}
-function go(){var k=decodeURIComponent(location.hash.slice(1)).toLowerCase();if(!M.hasOwnProperty(k))return;try{history.replaceState(null,'',location.pathname+location.search);}catch(e){}var n=0;
- (function w(){if(M[k]==='.b201-hi'&&window.blOutside){window.blOutside();return;}var b=find(k);if(b&&b.offsetParent!==null){b.click();return;}if(40>++n)setTimeout(w,150);})();}
+function keyOf(b){for(var i=0;MAIN.length>i;i++){var k=MAIN[i];if(find(k)===b)return k;}return '';}
+var cur='',seen=false;
+function setHash(k){cur=k;seen=false;try{history.replaceState(null,'',location.pathname+location.search+(k?'#'+k:''));}catch(e){}}
+function vis(sel){var e=document.querySelector(sel);if(!e||e.hidden)return false;if(e.classList.contains('st-hide'))return false;var c=getComputedStyle(e);return c.display!=='none'&&c.visibility!=='hidden'&&e.offsetHeight>0;}
+function go(){var k=decodeURIComponent(location.hash.slice(1)).toLowerCase();if(!M.hasOwnProperty(k))return;k=canon(k);setHash(k);var n=0;
+ (function w(){if(M[k]==='.b201-hi'&&window.blOutside){window.blOutside();setHash(k);return;}var b=find(k);if(b&&b.offsetParent!==null){b.click();setTimeout(function(){if(!location.hash||location.hash==='#')setHash(k);},400);return;}if(40>++n)setTimeout(w,150);})();}
 addEventListener('hashchange',go);
+window.addEventListener('click',function(e){var n=nav();if(!n||!e.target.closest)return;var b=e.target.closest('button');if(!b||!n.contains(b))return;var k=keyOf(b);if(!k)return;
+ setTimeout(function(){var h=location.hash;if(!h||h==='#'||M.hasOwnProperty(decodeURIComponent(h.slice(1)).toLowerCase()))setHash(k);},400);},true);
+setInterval(function(){if(!cur||!O[cur])return;if(location.hash!=='#'+cur){cur='';return;}var v=vis(O[cur]);if(v){seen=true;return;}if(seen)setHash('');},600);
 if(document.readyState==='complete')setTimeout(go,700);else addEventListener('load',function(){setTimeout(go,700);});
-window.blLinkNames=Object.keys(M);
+window.blLinkNames=MAIN.slice();
 })();
 </script>
 </body>
