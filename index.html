@@ -6,7 +6,7 @@
 <meta name="referrer" content="no-referrer">
 <meta name="sovereign-tools-signature" content="v1; signer=ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAILiYKUU4iJibHxck0hW2UvgIlGBuVbew6boumX7DGiW3 sovereign-tools; namespace=sovereign-tools; sig=U1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAguJgpRTiImJsfFyTSFbZS+AiUYG5Vt7Dpui6ZfsMaJbcAAAAPc292ZXJlaWduLXRvb2xzAAAAAAAAAAZzaGE1MTIAAABTAAAAC3NzaC1lZDI1NTE5AAAAQCMmieQpLPCbizvN/4t919Lv9S/Hq1ZV40sWPySFnai/z0BdWiF0yI7D1oqYurwGA2befxaGyT7okIUulaI/QQE=">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' data: blob:; font-src 'self' data:; connect-src 'self' data: blob: https://academicfreedom.github.io http://127.0.0.1:* http://localhost:* http://*:8971 http://*:8972; worker-src 'self'; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
-<title>Booth Light · BUILD 220</title>
+<title>Booth Light · BUILD 221</title>
 <script id="bl133-tabs">(function(){
  /* BUILD 135: one working tab per device, and the person chooses which. A second tab pauses itself; "Use this tab instead"
     hands Booth Light to that tab, and the tab that had it pauses itself (it first stops and saves a recording in progress).
@@ -41,7 +41,7 @@
 })();
 </script>
 <script id="bl-phone">window.BL_PHONE_URL="https://academicfreedom.github.io/booth-light/";</script>
-<!-- BOOTH LIGHT BUILD 220 · 2026-12-04 · one file · network: asks GitHub for the withdrawn list only when this device holds a class episode; the New Season archive buttons contact the archive address typed there · sound is written to this browser's storage on disk as it arrives · nonce: booth-light-02-2026-10-22-a -->
+<!-- BOOTH LIGHT BUILD 221 · 2026-12-04 · one file · network: asks GitHub for the withdrawn list only when this device holds a class episode; the New Season archive buttons contact the archive address typed there · sound is written to this browser's storage on disk as it arrives · nonce: booth-light-02-2026-10-22-a -->
 <style>
 :root{--cream:#F6F0E2;--paper:#FFFFFF;--ink:#14110E;--grey:#5E5951;--rule:#CFC6B2;--verm:#C4402E;--verm2:#F7DED8;--amber:#E8A33D;--amber2:#FBEBCE;--teal:#1F6F63;--teal2:#D6EAE6;--violet:#6A4C93;--violet2:#E7DFF1;--green:#3B7A4B;--green2:#DDEBDF;--blue:#2B4A7A;--blue2:#DEE5F0;--yellow:#F6C76A}
 *{box-sizing:border-box}
@@ -1745,7 +1745,7 @@ html.night:not(.ez) body .bl128-ttl .bl128-tag .bl154-c{color:#FF4DDB}
 <text x="568.0" y="387.6" textLength="430" lengthAdjust="spacing" style="font-family: Helvetica, Arial, sans-serif; font-size: 24px; fill: #E8362A">RECORDER · ROOM · ARCHIVE</text>
 </svg><div class="f75"><!-- FACTS v75 --><span class="f75-i"><b class="f75-r">Records</b> up to 2 hours, saved to this device every 5 seconds</span><span class="f75-i"><b class="f75-c">Cuts</b> you edit a copy; your original file never changes</span><span class="f75-i"><b class="f75-k">Keeps</b> on this device, only if Keep my work is ON</span><span class="f75-i"><b class="f75-s">Sends</b> nothing over the internet</span></div></div><div class="bl-facts"><!-- FACTS v34 -->
 
-<div class="mono topline tl-chips"><!-- TOPLINE CHIPS v41 --><span class="tl-c c1">BOOTH LIGHT</span><span class="tl-c c2">BUILD 220</span><span class="tl-c c3">FOR THE LISTENING ROOM</span><span id="hostline"></span></div>
+<div class="mono topline tl-chips"><!-- TOPLINE CHIPS v41 --><span class="tl-c c1">BOOTH LIGHT</span><span class="tl-c c2">BUILD 221</span><span class="tl-c c3">FOR THE LISTENING ROOM</span><span id="hostline"></span></div>
 </div><!-- EYES v6 -->
   <div class="perf"></div>
   <div class="band" style="padding-top:14px;padding-bottom:22px">
@@ -2957,7 +2957,7 @@ VM.prototype.run=function(d,mode){var R={deeper:0.78,higher:1.26,synthetic:0.7};
   this.ph+=(1-r)/W;if(this.ph>=1)this.ph-=1;if(this.ph<0)this.ph+=1;
   if(mode==='synthetic'){this.rp+=2*Math.PI*50/this.sr;if(this.rp>2*Math.PI)this.rp-=2*Math.PI;y=y*Math.sin(this.rp)*2;y=Math.round(y*128)/128;y=y<-1?-1:y>1?1:y;}
   out[i]=y;this.w=(this.w+1)%N;}return out;};
-/* nonce: bl102-ui-2026-11-02-v3t8 · BOOTH LIGHT BUILD 220 voices UI */
+/* nonce: bl102-ui-2026-11-02-v3t8 · BOOTH LIGHT BUILD 221 voices UI */
 (function(){
 var vmLive=null;
 window.blMaskReset=function(){vmLive=null;};
@@ -14889,7 +14889,7 @@ function saveRecord(){var e=epn(),now=new Date(),rows='',who='',tech='',S=B.S;
   +'<h2>The 8 steps</h2><table><tr><th>Step</th><th>What was asked</th><th>Answer, date and time</th></tr>'+rows+'</table>'
   +'<h2>Who may hear it</h2>'+(who?'<ul class="who">'+who+'</ul>':'<p>No one is listed yet.</p>')
   +'<h2>Technical record</h2><pre>Recording fingerprint (SHA-256): '+esc(S.fp||'no recording on this device')+'\n'+(S.editedFp?'Edited interview fingerprint (SHA-256): '+esc(S.editedFp)+'\n':'')+tech+esc(st)+'</pre>'
-  +'<p class="k stamp">BOOTH LIGHT BUILD 220 \u00b7 Process Consent record</p></body></html>';
+  +'<p class="k stamp">BOOTH LIGHT BUILD 221 \u00b7 Process Consent record</p></body></html>';
  var name='process-consent-record-'+(e?'episode-'+e.replace(/[^0-9A-Za-z-]/g,'')+'-':'')+today()+'.html';
  var a=document.createElement('a'),u=URL.createObjectURL(new Blob([h],{type:'text/html'}));a.href=u;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(function(){URL.revokeObjectURL(u);},4000);
  say2('Saved '+name+' to this device\u2019s Downloads. It holds codenames, answers, dates and fingerprints; no audio and no real names.');tick();}
@@ -17670,7 +17670,7 @@ setInterval(tick,300);tick();
 .w220-wd{background:#fff;border:2px solid #CFC6B2;border-radius:16px;padding:10px 14px;margin:4px 0 12px;font-size:17px}
 .w220-wd summary{cursor:pointer;font-weight:900}
 @media (max-width:560px){.w220-two{grid-template-columns:1fr}}
-</style><script id="bl-220">/* BUILD 220: step 3 Edit works like an audio editor (habits taken from Audacity, Descript and the wavesurfer.js Regions and Minimap plugins).
+</style><script id="bl-220">/* BUILD 220, panel BUILD 221: step 3 Edit works like an audio editor (habits taken from Audacity, Descript and the wavesurfer.js Regions and Minimap plugins).
    Drag across the sound to select; a small bar over the selection offers Cut, Play, Clear. Delete or Backspace cuts the selection.
    Click a dark cut on the waveform: hear the join (2 s either side) or put it back. Pinch, or Ctrl/Cmd + scroll, zooms where the pointer is;
    sideways scroll moves along. When zoomed, an overview strip under the waveform shows the whole recording; drag it to move.
@@ -17683,26 +17683,38 @@ function E(){return window.__BLED||{};}
 function fmt(t){t=Math.max(0,t);var m=Math.floor(t/60),s=t-m*60;return m+':'+(10>s?'0':'')+s.toFixed(1);}
 var SNAP=true;try{SNAP=sessionStorage.getItem('b220-snap')!=='0';}catch(_){}
 
-/* ---------- one toolbar ---------- */
-function layout(){var st=document.querySelector('#cut .cut-stage'),ed=st&&st.querySelector('.bl150-ed'),row=$('b219-row');if(!st||!ed||!row)return null;
- st.classList.add('b220');
- var pb=$('b219-play');
- [['back',0],['n-m1',0],['n-p1',1],['fwd',1]].forEach(function(x){var b=$(x[0]);if(!b||b.parentNode===row)return;if(x[1])row.appendChild(b);else row.insertBefore(b,pb);});
- var zr=$('b220-zoom');if(!zr){zr=mk('div','b220-zoom','','\x3cspan class="b220-lab">Zoom\x3c/span>');ed.parentNode.insertBefore(zr,ed.nextSibling);}
- var z=st.querySelector('.bl150-zoom');if(z&&z.parentNode!==zr)zr.appendChild(z);
- if(!$('b220-fine'))zr.appendChild(mk('span','b220-fine','b220-lab','Nudge'));
- ['n-m01','n-p01'].forEach(function(i){var b=$(i);if(b&&b.parentNode!==zr)zr.appendChild(b);});
- if(!$('b220-snap')){var sn=mk('button','b220-snap','','');sn.type='button';sn.addEventListener('click',function(){SNAP=!SNAP;try{sessionStorage.setItem('b220-snap',SNAP?'1':'0');}catch(_){}snapLab();});zr.appendChild(sn);snapLab();}
- var bar=$('b220-bar');if(!bar){bar=mk('div','b220-bar','','\x3cdiv class="b220-st">\x3c/div>\x3cdiv class="b220-btns">\x3c/div>');zr.parentNode.insertBefore(bar,zr.nextSibling);}
+/* ---------- one control panel (BUILD 221) ---------- */
+var LAB={'bl150-cutsel':'✂ Cut selection','bl150-selclr':'✕ Clear selection','undo':'↶ Undo','cutclear':'Clear all cuts','trim-s':'⇤ Drop before here','trim-e':'Drop after here ⇥','back':'−10 s','n-m1':'−1 s','n-m01':'−0.1 s','n-p01':'+0.1 s','n-p1':'+1 s','fwd':'+10 s'};
+function lab(b){var t=b&&LAB[b.id];if(t&&b.textContent!==t)b.textContent=t;}
+function put(g,el){if(el&&el.parentNode!==g)g.appendChild(el);}
+function group(p,id,name){var g=$(id);if(!g){var w=mk('div','','b221-grp','\x3cspan class="b221-cap">'+name+'\x3c/span>');g=mk('div',id,'b221-seg',null);w.appendChild(g);p.appendChild(w);}return g;}
+function layout(){var st=document.querySelector('#cut .cut-stage'),ed=st&&st.querySelector('.bl150-ed'),pl=$('play');if(!st||!ed||!pl)return null;
+ st.classList.add('b220','b221');
+ var pan=$('b221-panel');if(!pan){pan=mk('div','b221-panel','',null);ed.parentNode.insertBefore(pan,ed);}
+ var mv=$('b221-move');if(!mv){mv=mk('div','b221-move','b221-seg',null);pan.appendChild(mv);}
+ var r2=$('b221-row2');if(!r2){r2=mk('div','b221-row2','',null);pan.appendChild(r2);}
+ var gc=group(r2,'b221-cut','Cut'),gu=group(r2,'b221-undo','Undo'),gt=group(r2,'b221-trim','Trim the ends'),gv=group(r2,'b221-view','View');
+ var py=$('b221-play');if(!py){py=mk('button','b221-play','',null);py.type='button';py.addEventListener('click',function(){pl.click();});}
+ var t=(pl.textContent||'').trim()||'▶ Play';if(py.textContent!==t)py.textContent=t;
+ ['back','n-m1','n-m01'].forEach(function(i){lab($(i));put(mv,$(i));});put(mv,py);['n-p01','n-p1','fwd'].forEach(function(i){lab($(i));put(mv,$(i));});
+ var sp=$('b221-cut')&&$('b221-cut').querySelector('button.bl151-play')||ed.querySelector('button.bl151-play');if(!ed.querySelector('.b221-keep151')){var dm=mk('i','','bl151-play b221-keep151',null);dm.hidden=true;ed.appendChild(dm);}if(sp&&sp.textContent!=='▶ Play selection')sp.textContent='▶ Play selection';
+ lab($('bl150-cutsel'));put(gc,$('bl150-cutsel'));put(gc,sp);put(gc,$('cutbtn'));put(gc,$('cutcancel'));lab($('bl150-selclr'));put(gc,$('bl150-selclr'));
+ ['undo','cutclear'].forEach(function(i){lab($(i));put(gu,$(i));});
+ ['trim-s','trim-e'].forEach(function(i){lab($(i));put(gt,$(i));});
+ [].forEach.call(st.querySelectorAll('[data-zoom]'),function(z){put(gv,z);});
+ if(!$('b220-snap')){var sn=mk('button','b220-snap','','');sn.type='button';sn.addEventListener('click',function(){SNAP=!SNAP;try{sessionStorage.setItem('b220-snap',SNAP?'1':'0');}catch(_){}snapLab();});snapLab.el=sn;}
+ put(gv,$('b220-snap')||snapLab.el);snapLab();
+ var hint=$('b221-hint');if(!hint){hint=mk('p','b221-hint','','\x3cb>Drag across the sound\x3c/b> to select a part · \x3cb>Delete\x3c/b> cuts it · \x3cb>click a dark cut\x3c/b> to hear the join or put it back · \x3cb>pinch\x3c/b> or Ctrl + scroll to zoom · \x3cb>Space\x3c/b> plays.');pan.appendChild(hint);}
+ var row=$('b219-row');if(row)row.classList.add('b221-off');ed.classList.add('b221-off');
+ var bar=$('b220-bar');if(!bar){bar=mk('div','b220-bar','','\x3cdiv class="b220-st">\x3c/div>\x3cdiv class="b220-btns">\x3c/div>');pan.parentNode.insertBefore(bar,pan.nextSibling);}
  var stx=bar.querySelector('.b220-st'),bb=bar.querySelector('.b220-btns');
- ['rounds','round-msg','cutlist'].forEach(function(i){var b=$(i);if(b&&b.parentNode!==stx)stx.appendChild(b);});
- ['round-save','round-back','cs-lens'].forEach(function(i){var b=$(i);if(b&&b.parentNode!==bb)bb.appendChild(b);});
+ ['rounds','round-msg','cutlist'].forEach(function(i){put(stx,$(i));});
+ ['round-save','round-back','cs-lens'].forEach(function(i){put(bb,$(i));});
  var nx=$('b220-next');if(!nx){nx=mk('button','b220-next','','Next: 4 ↺ Review →');nx.type='button';nx.addEventListener('click',function(){var n=document.querySelector('#bl-path .pt-nav .pt-next');if(n)n.click();});bb.appendChild(nx);}
  nx.hidden=!document.querySelector('#bl-path #cut');
  var sv=st.querySelector('.cs-save');if(sv&&!sv.closest('#b220-keep')){var d=mk('details','b220-keep','','\x3csummary>Keep a copy of your work (optional): 💾 Save my work · ⬇ Take a file out\x3c/summary>');sv.parentNode.insertBefore(d,sv);d.appendChild(sv);}
- var hint=ed.querySelector('p.bl150-n');if(hint&&!hint.dataset.b220){hint.dataset.b220='1';hint.innerHTML='\x3cb>Drag across the sound\x3c/b> to select a part · \x3cb>Delete\x3c/b> cuts it · \x3cb>click a dark cut\x3c/b> to hear the join or put it back · \x3cb>pinch\x3c/b> or Ctrl + scroll to zoom · \x3cb>Space\x3c/b> plays.';}
  return st;}
-function snapLab(){var b=$('b220-snap');if(!b)return;b.textContent=(SNAP?'✓ ':'')+'Snap cuts to pauses';b.classList.toggle('on',SNAP);b.setAttribute('aria-pressed',SNAP?'true':'false');}
+function snapLab(){var b=$('b220-snap')||snapLab.el;if(!b)return;b.textContent=(SNAP?'✓ ':'')+'Snap cuts to pauses';b.classList.toggle('on',SNAP);b.setAttribute('aria-pressed',SNAP?'true':'false');}
 
 /* ---------- snap: wrap the editor's addCut once ---------- */
 function wrapCut(){var e=E();if(!e.addCut||e.addCut.b220)return;var orig=e.addCut;var f=function(a,b){if(SNAP&&e.quiet){var a2=e.quiet(a,0.25),b2=e.quiet(b,0.25);if(b2-a2>=0.2){a=a2;b=b2;}}return orig(a,b);};f.b220=1;e.addCut=f;}
@@ -17713,7 +17725,7 @@ function wave(){return $('wave');}
 function selBox(){var c=wave();if(!c)return null;var ov=c.parentNode.querySelector('.bl150-sel');return ov&&!ov.hidden?ov:null;}
 function pops(){var c=wave();if(!c)return;var wrap=c.parentNode;
  if(!pop||!pop.isConnected){pop=mk('div','b220-pop','b220-pop','\x3cbutton type="button" data-p="cut">✂ Cut this part\x3c/button>\x3cbutton type="button" data-p="play">▶ Play it\x3c/button>\x3cbutton type="button" data-p="x" title="Clear the selection (Esc)">✕\x3c/button>');wrap.appendChild(pop);
-  pop.addEventListener('click',function(ev){var k=ev.target.closest('button');if(!k)return;var m={cut:'#bl150-cutsel',play:'.bl151-play',x:'#bl150-selclr'}[k.dataset.p];var t=document.querySelector(m);if(t)t.click();});}
+  pop.addEventListener('click',function(ev){var k=ev.target.closest('button');if(!k)return;var m={cut:'#bl150-cutsel',play:'#b221-cut button.bl151-play',x:'#bl150-selclr'}[k.dataset.p];var t=document.querySelector(m);if(t)t.click();});}
  if(!cpop||!cpop.isConnected){cpop=mk('div','b220-cpop','b220-pop','');wrap.appendChild(cpop);cpop.hidden=true;
   cpop.addEventListener('click',function(ev){var k=ev.target.closest('button');if(!k)return;var cs=E().cuts?E().cuts():[],q=cs[curCut];
    if(k.dataset.p==='join'&&q){var e=E();e.seekW(Math.max(0,q[0]-2));e.play();clearTimeout(joinT);joinT=setTimeout(function(){if(e.playing&&e.playing())e.stopPlay();},4300);}
@@ -17820,6 +17832,28 @@ new MutationObserver(soon).observe(document.documentElement,{childList:true,subt
 setInterval(tick,500);tick();
 window.blStep8Short=function(){return {scr:S.scr,saved:S.saved,full:S.full};};
 })();
-</script>
+</script><style id="bl-221-css">/* BUILD 221: one compact control panel */
+#cut .cut-stage.b221 .b221-off{display:none!important}
+#b221-panel{background:#fff;border:2px solid #14110E;border-radius:20px;padding:12px 14px;margin:10px 0 12px;display:flex;flex-direction:column;gap:12px;align-items:center}
+.b221-seg{display:inline-flex;flex-wrap:nowrap;align-items:stretch;border:2px solid #14110E;border-radius:999px;overflow:hidden;background:#fff}
+#b221-panel .b221-seg>button,#b221-panel .b221-seg>.chip{font:inherit!important;font-weight:800!important;font-size:15px!important;line-height:1.1!important;min-height:38px!important;height:auto!important;padding:6px 13px!important;margin:0!important;border:0!important;border-right:2px solid #14110E!important;border-radius:0!important;background:#FFF6E4!important;color:#14110E!important;box-shadow:none!important;width:auto!important;flex:0 0 auto!important;cursor:pointer;white-space:nowrap}
+#b221-panel .b221-seg>:last-child{border-right:0!important}
+#b221-panel .b221-seg>button:hover:not(:disabled),#b221-panel .b221-seg>.chip:hover{background:#FFE7A3!important}
+#b221-panel .b221-seg>button:disabled{opacity:.4!important;cursor:default}
+#b221-panel .b221-seg>button.hide{display:none!important}
+#b221-move>button{min-width:58px}
+#b221-panel #b221-play{background:#E0453A!important;color:#fff!important;font-size:18px!important;padding:6px 24px!important;min-width:120px}
+#b221-panel #bl150-cutsel{background:#FF7A59!important;color:#fff!important}
+#b221-panel #cutbtn.amber{background:#F5A742!important}
+#b221-panel .bl151-play{background:#C9F6FA!important}
+#b221-panel .chip.on{background:#5CE8F5!important}
+#b221-panel #b220-snap.on{background:#B6F23C!important}
+#b221-row2{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 18px}
+.b221-grp{display:flex;flex-direction:column;align-items:flex-start;gap:3px}
+.b221-cap{font-size:12px;font-weight:900;letter-spacing:.09em;text-transform:uppercase;opacity:.6;padding-left:12px}
+#b221-hint{margin:0;font-size:15px;line-height:1.45;text-align:center;color:#14110E}
+@media (max-width:700px){.b221-seg{flex-wrap:wrap;border-radius:18px}#b221-panel .b221-seg>button,#b221-panel .b221-seg>.chip{font-size:14px!important;padding:6px 10px!important}}
+#cut #b221-panel #b221-row2 .b221-seg>button,#cut #b221-panel #b221-move>button:not(#b221-play){font-size:15px!important;font-weight:800!important;min-height:38px!important;padding:6px 13px!important}
+</style>
 </body>
 </html>
