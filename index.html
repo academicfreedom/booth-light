@@ -6,7 +6,7 @@
 <meta name="referrer" content="no-referrer">
 <meta name="sovereign-tools-signature" content="v1; signer=ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAILiYKUU4iJibHxck0hW2UvgIlGBuVbew6boumX7DGiW3 sovereign-tools; namespace=sovereign-tools; sig=U1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAguJgpRTiImJsfFyTSFbZS+AiUYG5Vt7Dpui6ZfsMaJbcAAAAPc292ZXJlaWduLXRvb2xzAAAAAAAAAAZzaGE1MTIAAABTAAAAC3NzaC1lZDI1NTE5AAAAQCMmieQpLPCbizvN/4t919Lv9S/Hq1ZV40sWPySFnai/z0BdWiF0yI7D1oqYurwGA2befxaGyT7okIUulaI/QQE=">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' data: blob:; font-src 'self' data:; connect-src 'self' data: blob: https://academicfreedom.github.io http://127.0.0.1:* http://localhost:* http://*:8971 http://*:8972; worker-src 'self'; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
-<title>Booth Light · BUILD 217</title>
+<title>Booth Light · BUILD 219</title>
 <script id="bl133-tabs">(function(){
  /* BUILD 135: one working tab per device, and the person chooses which. A second tab pauses itself; "Use this tab instead"
     hands Booth Light to that tab, and the tab that had it pauses itself (it first stops and saves a recording in progress).
@@ -41,7 +41,7 @@
 })();
 </script>
 <script id="bl-phone">window.BL_PHONE_URL="https://academicfreedom.github.io/booth-light/";</script>
-<!-- BOOTH LIGHT BUILD 217 · 2026-12-04 · one file · network: asks GitHub for the withdrawn list only when this device holds a class episode; the New Season archive buttons contact the archive address typed there · sound is written to this browser's storage on disk as it arrives · nonce: booth-light-02-2026-10-22-a -->
+<!-- BOOTH LIGHT BUILD 219 · 2026-12-04 · one file · network: asks GitHub for the withdrawn list only when this device holds a class episode; the New Season archive buttons contact the archive address typed there · sound is written to this browser's storage on disk as it arrives · nonce: booth-light-02-2026-10-22-a -->
 <style>
 :root{--cream:#F6F0E2;--paper:#FFFFFF;--ink:#14110E;--grey:#5E5951;--rule:#CFC6B2;--verm:#C4402E;--verm2:#F7DED8;--amber:#E8A33D;--amber2:#FBEBCE;--teal:#1F6F63;--teal2:#D6EAE6;--violet:#6A4C93;--violet2:#E7DFF1;--green:#3B7A4B;--green2:#DDEBDF;--blue:#2B4A7A;--blue2:#DEE5F0;--yellow:#F6C76A}
 *{box-sizing:border-box}
@@ -1745,7 +1745,7 @@ html.night:not(.ez) body .bl128-ttl .bl128-tag .bl154-c{color:#FF4DDB}
 <text x="568.0" y="387.6" textLength="430" lengthAdjust="spacing" style="font-family: Helvetica, Arial, sans-serif; font-size: 24px; fill: #E8362A">RECORDER · ROOM · ARCHIVE</text>
 </svg><div class="f75"><!-- FACTS v75 --><span class="f75-i"><b class="f75-r">Records</b> up to 2 hours, saved to this device every 5 seconds</span><span class="f75-i"><b class="f75-c">Cuts</b> you edit a copy; your original file never changes</span><span class="f75-i"><b class="f75-k">Keeps</b> on this device, only if Keep my work is ON</span><span class="f75-i"><b class="f75-s">Sends</b> nothing over the internet</span></div></div><div class="bl-facts"><!-- FACTS v34 -->
 
-<div class="mono topline tl-chips"><!-- TOPLINE CHIPS v41 --><span class="tl-c c1">BOOTH LIGHT</span><span class="tl-c c2">BUILD 217</span><span class="tl-c c3">FOR THE LISTENING ROOM</span><span id="hostline"></span></div>
+<div class="mono topline tl-chips"><!-- TOPLINE CHIPS v41 --><span class="tl-c c1">BOOTH LIGHT</span><span class="tl-c c2">BUILD 219</span><span class="tl-c c3">FOR THE LISTENING ROOM</span><span id="hostline"></span></div>
 </div><!-- EYES v6 -->
   <div class="perf"></div>
   <div class="band" style="padding-top:14px;padding-bottom:22px">
@@ -2957,7 +2957,7 @@ VM.prototype.run=function(d,mode){var R={deeper:0.78,higher:1.26,synthetic:0.7};
   this.ph+=(1-r)/W;if(this.ph>=1)this.ph-=1;if(this.ph<0)this.ph+=1;
   if(mode==='synthetic'){this.rp+=2*Math.PI*50/this.sr;if(this.rp>2*Math.PI)this.rp-=2*Math.PI;y=y*Math.sin(this.rp)*2;y=Math.round(y*128)/128;y=y<-1?-1:y>1?1:y;}
   out[i]=y;this.w=(this.w+1)%N;}return out;};
-/* nonce: bl102-ui-2026-11-02-v3t8 · BOOTH LIGHT BUILD 217 voices UI */
+/* nonce: bl102-ui-2026-11-02-v3t8 · BOOTH LIGHT BUILD 219 voices UI */
 (function(){
 var vmLive=null;
 window.blMaskReset=function(){vmLive=null;};
@@ -14889,7 +14889,7 @@ function saveRecord(){var e=epn(),now=new Date(),rows='',who='',tech='',S=B.S;
   +'<h2>The 8 steps</h2><table><tr><th>Step</th><th>What was asked</th><th>Answer, date and time</th></tr>'+rows+'</table>'
   +'<h2>Who may hear it</h2>'+(who?'<ul>'+who+'</ul>':'<p>No one is listed yet.</p>')
   +'<h2>Technical record</h2><pre>Recording fingerprint (SHA-256): '+esc(S.fp||'no recording on this device')+'\n'+(S.editedFp?'Edited interview fingerprint (SHA-256): '+esc(S.editedFp)+'\n':'')+tech+esc(st)+'</pre>'
-  +'<p class="k">BOOTH LIGHT BUILD 217 \u00b7 Process Consent record</p></body></html>';
+  +'<p class="k">BOOTH LIGHT BUILD 219 \u00b7 Process Consent record</p></body></html>';
  var name='process-consent-record-'+(e?'episode-'+e.replace(/[^0-9A-Za-z-]/g,'')+'-':'')+today()+'.html';
  var a=document.createElement('a'),u=URL.createObjectURL(new Blob([h],{type:'text/html'}));a.href=u;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(function(){URL.revokeObjectURL(u);},4000);
  say2('Saved '+name+' to this device\u2019s Downloads. It holds codenames, answers, dates and fingerprints; no audio and no real names.');tick();}
@@ -17510,14 +17510,14 @@ function screen(p){var n=S.scr,h='';
    +'\x3cbutton type="button" class="w215-big w215-no'+(S.age==='no'?' on':'')+'" data-w215="age-no">\x3cb>No\x3c/b>\x3cspan>'+esc(a[1])+'\x3c/span>\x3c/button>\x3c/div>'
    +(S.age==='no'?'\x3cp class="w215-stop" role="alert">'+esc(a[1])+'\x3c/p>':'');}
  if(n===2){var c=cards(p),N=c.length;h='\x3cp class="w215-lead">One card at a time. \x3cmark>Card '+(S.card+1)+' of '+N+'\x3c/mark>\x3c/p>\x3cdiv class="w215-pips" aria-hidden="true">'+c.map(function(x,i){return '\x3ci class="'+(i===S.card?'now':S.card>i?'done':'')+'">\x3c/i>';}).join('')+'\x3c/div>';}
- if(n===3)h='';
- if(n===4)h='';
+ if(n===3)h=S.need&&p.querySelector('.pt-do.locked')?'\x3cp class="w215-need" role="alert">Tap \x3cb>They said yes\x3c/b> (or \x3cb>They said no\x3c/b>) first. The questions box opens after a yes.\x3c/p>':'';
+ if(n===4)h=p.querySelector('.pt-do.locked')?'\x3cp class="w215-need" role="alert">The questions box opens after \x3cb>They said yes\x3c/b>. Go back one screen and tap it.\x3c/p>':'';
  if(n===5){var st=said(p),ta=p.querySelector('.pt-do .pt-ta'),q=ta&&ta.value.trim();
   h='\x3cdiv class="w215-done">\x3cp class="w215-ok">✓ Saved on this device\x3c/p>\x3cul>'
    +(S.age==='yes'?'\x3cli>Age checked: 18 or older\x3c/li>':'')
    +(S.seen>=cards(p).length-1?'\x3cli>The '+cards(p).length+' cards were read\x3c/li>':'\x3cli class="w215-miss">Not every card was read yet\x3c/li>')
    +(st?'\x3cli>'+esc(st)+'\x3c/li>':'\x3cli class="w215-miss">No answer recorded yet\x3c/li>')
-   +(q?'\x3cli>Your questions\x3c/li>':'')+'\x3c/ul>\x3c/div>\x3cp class="w215-lead">Nothing was sent anywhere.\x3c/p>';}
+   +(q?'\x3cli>Your questions\x3c/li>':'')+'\x3c/ul>\x3c/div>\x3cp class="w215-lead">Nothing was sent anywhere.\x3c/p>'+(S.need&&p.querySelector('.pt-nav .pt-next.pt-lockd')?'\x3cp class="w215-need" role="alert">Step 2 opens after \x3cb>They said yes\x3c/b>. Press Back twice and tap it on Ask the storyteller.\x3c/p>':'');}
  return h;}
 function draw(){var p=bp(),w=p&&p.querySelector('#w215');if(!w)return;var n=S.scr,c=cards(p);
  var nx=n===2&&c.length-1>S.card?'Next card →':n===5?'Next: 2 ● Record':'Next →';
@@ -17536,14 +17536,16 @@ function apply(p){var n=S.scr;for(var k=1;k!==6;k++)p.classList.toggle('w215-s'+
  c.forEach(function(x,i){if(i===S.card)x.setAttribute('data-w215cur','');else x.removeAttribute('data-w215cur');});
  var d=p.querySelector('.bl173-bws details');if(n===2&&d&&!d.open)d.open=true;
  var ask=p.querySelector('.pt-ask');if(ask&&!ask.querySelector('.w215-other')){var o=ask.querySelector('.pt-outside');if(o){var hd=document.createElement('p');hd.className='w215-other';hd.textContent='OTHER WAYS';o.parentNode.insertBefore(hd,o);}}}
-function go(n){S.scr=n;if(n===2)S.seen=Math.max(S.seen,S.card);draw();var p=bp(),w=p&&p.querySelector('#w215');if(w)w.scrollIntoView({block:'start',behavior:'auto'});}
+function go(n){S.scr=n;S.need=0;if(n===2)S.seen=Math.max(S.seen,S.card);draw();var p=bp(),w=p&&p.querySelector('#w215');if(w)w.scrollIntoView({block:'start',behavior:'auto'});}
 function click(e){var b=e.target.closest&&e.target.closest('[data-w215]');if(!b)return;var a=b.getAttribute('data-w215'),p=bp(),c=cards(p);
  if(a==='age-yes'){S.age='yes';go(2);return;}
  if(a==='age-no'){S.age='no';draw();return;}
  if(a==='next'){if(S.scr===1&&S.age!=='yes'){S.age=S.age||'';draw();var q=p.querySelector('#w215 .w215-q');if(q){q.classList.add('w215-flag');}return;}
-  if(S.scr===2&&c.length-1>S.card){S.card++;S.seen=Math.max(S.seen,S.card);draw();return;}go(Math.min(5,S.scr+1));return;}
+  if(S.scr===2&&c.length-1>S.card){S.card++;S.seen=Math.max(S.seen,S.card);draw();return;}
+  if(S.scr===3&&p.querySelector('.pt-do.locked')){S.need=1;draw();var hn=p.querySelector('#w215 .w215-need');if(hn)hn.scrollIntoView({block:'center'});return;}
+  go(Math.min(5,S.scr+1));return;}
  if(a==='back'){if(S.scr===2&&S.card>0){S.card--;draw();return;}go(Math.max(1,S.scr-1));return;}
- if(a==='record'){var nx=p.querySelector('.pt-nav .pt-next');if(nx)nx.click();return;}
+ if(a==='record'){var nx=p.querySelector('.pt-nav .pt-next');if(nx&&nx.classList.contains('pt-lockd')){S.need=1;draw();return;}if(nx)nx.click();return;}
  if(a==='full'){S.full=true;try{sessionStorage.setItem('w215-full','1');}catch(x){}tick();return;}
  if(a==='short'){S.full=false;try{sessionStorage.removeItem('w215-full');}catch(x){}tick();return;}}
 document.addEventListener('click',function(e){var p=bp();if(!p||!p.classList.contains('w215'))return;var y=e.target.closest&&e.target.closest('.pt-ask .pt-b[data-a="yes"]');if(y&&S.scr===3)setTimeout(function(){go(4);},350);},false);
@@ -17571,6 +17573,21 @@ window.blStep1Short=function(){return {scr:S.scr,card:S.card,full:S.full};};
 #bl-path.w215-s2 .bl173-bws .c182-grid>[data-w215cur] label{font-size:19px !important;font-weight:900 !important}
 #bl-path.w215-s2 .bl173-bws .c182-grid>[data-w215cur] input{font-size:19px !important}
 #bl-path.w215-s2 .bl173-bws .c182-grid>[data-w215cur] a{text-decoration:underline !important;font-weight:800 !important}
-</style>
+</style><style id="bl-218-css">.w215-need{margin:0;background:#C8321F;color:#fff;border-radius:16px;padding:14px 16px;font-weight:800;font-size:19px}.w215-need b{text-decoration:underline}
+</style><style id="bl-219-css">#b219-row{display:flex;align-items:center;justify-content:center;gap:14px;margin:6px 0 14px}
+#b219-row[hidden]{display:none}
+#b219-play{font:inherit;font-weight:900;font-size:22px;border:0;border-radius:999px;padding:14px 34px;min-height:56px;background:#E0453A;color:#fff;cursor:pointer;box-shadow:0 4px 0 rgba(20,24,58,.25)}
+#b219-row span{font-size:15px;font-weight:700;opacity:.75}
+</style><script id="bl-219">/* BUILD 219: step 3 Edit gets a visible Play / Pause button above the cutting tools (it presses the editor's own Play button, which the step page had hidden). */
+(function(){
+function tick(){var ed=document.querySelector('#cut .bl150-ed'),pl=document.getElementById('play');if(!ed||!pl)return;
+ var row=document.getElementById('b219-row');
+ if(!row){row=document.createElement('div');row.id='b219-row';row.innerHTML='\x3cbutton type="button" id="b219-play">▶ Play\x3c/button>\x3cspan>or press the space bar\x3c/span>';ed.parentNode.insertBefore(row,ed);row.querySelector('button').addEventListener('click',function(){pl.click();});}
+ else if(row.nextElementSibling!==ed)ed.parentNode.insertBefore(row,ed);
+ var b=document.getElementById('b219-play'),t=(pl.textContent||'').trim()||'▶ Play';if(b.textContent!==t)b.textContent=t;
+ var hide=!!pl.offsetParent;if(row.hidden!==hide)row.hidden=hide;}
+setInterval(tick,300);tick();
+})();
+</script>
 </body>
 </html>
