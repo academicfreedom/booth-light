@@ -6,7 +6,7 @@
 <meta name="referrer" content="no-referrer">
 <meta name="sovereign-tools-signature" content="v1; signer=ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAILiYKUU4iJibHxck0hW2UvgIlGBuVbew6boumX7DGiW3 sovereign-tools; namespace=sovereign-tools; sig=U1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAguJgpRTiImJsfFyTSFbZS+AiUYG5Vt7Dpui6ZfsMaJbcAAAAPc292ZXJlaWduLXRvb2xzAAAAAAAAAAZzaGE1MTIAAABTAAAAC3NzaC1lZDI1NTE5AAAAQCMmieQpLPCbizvN/4t919Lv9S/Hq1ZV40sWPySFnai/z0BdWiF0yI7D1oqYurwGA2befxaGyT7okIUulaI/QQE=">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' data: blob:; font-src 'self' data:; connect-src 'self' data: blob: https://academicfreedom.github.io http://127.0.0.1:* http://localhost:* http://*:8971 http://*:8972; worker-src 'self'; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
-<title>Booth Light · BUILD 228</title>
+<title>Booth Light · BUILD 229</title>
 <script id="bl133-tabs">(function(){
  /* BUILD 135: one working tab per device, and the person chooses which. A second tab pauses itself; "Use this tab instead"
     hands Booth Light to that tab, and the tab that had it pauses itself (it first stops and saves a recording in progress).
@@ -41,7 +41,7 @@
 })();
 </script>
 <script id="bl-phone">window.BL_PHONE_URL="https://academicfreedom.github.io/booth-light/";</script>
-<!-- BOOTH LIGHT BUILD 228 · 2026-12-05 · one file · network: asks GitHub for the withdrawn list only when this device holds a class episode; the New Season archive buttons contact the archive address typed there · sound is written to this browser's storage on disk as it arrives · nonce: booth-light-02-2026-10-22-a -->
+<!-- BOOTH LIGHT BUILD 229 · 2026-12-05 · one file · network: asks GitHub for the withdrawn list only when this device holds a class episode; the New Season archive buttons contact the archive address typed there · sound is written to this browser's storage on disk as it arrives · nonce: booth-light-02-2026-10-22-a -->
 <style>
 :root{--cream:#F6F0E2;--paper:#FFFFFF;--ink:#14110E;--grey:#5E5951;--rule:#CFC6B2;--verm:#C4402E;--verm2:#F7DED8;--amber:#E8A33D;--amber2:#FBEBCE;--teal:#1F6F63;--teal2:#D6EAE6;--violet:#6A4C93;--violet2:#E7DFF1;--green:#3B7A4B;--green2:#DDEBDF;--blue:#2B4A7A;--blue2:#DEE5F0;--yellow:#F6C76A}
 *{box-sizing:border-box}
@@ -1745,7 +1745,7 @@ html.night:not(.ez) body .bl128-ttl .bl128-tag .bl154-c{color:#FF4DDB}
 <text x="568.0" y="387.6" textLength="430" lengthAdjust="spacing" style="font-family: Helvetica, Arial, sans-serif; font-size: 24px; fill: #E8362A">RECORDER · ROOM · ARCHIVE</text>
 </svg><div class="f75"><!-- FACTS v75 --><span class="f75-i"><b class="f75-r">Records</b> up to 2 hours, saved to this device every 5 seconds</span><span class="f75-i"><b class="f75-c">Cuts</b> you edit a copy; your original file never changes</span><span class="f75-i"><b class="f75-k">Keeps</b> on this device, only if Keep my work is ON</span><span class="f75-i"><b class="f75-s">Sends</b> nothing over the internet</span></div></div><div class="bl-facts"><!-- FACTS v34 -->
 
-<div class="mono topline tl-chips"><!-- TOPLINE CHIPS v41 --><span class="tl-c c1">BOOTH LIGHT</span><span class="tl-c c2">BUILD 228</span><span class="tl-c c3">FOR THE LISTENING ROOM</span><span id="hostline"></span></div>
+<div class="mono topline tl-chips"><!-- TOPLINE CHIPS v41 --><span class="tl-c c1">BOOTH LIGHT</span><span class="tl-c c2">BUILD 229</span><span class="tl-c c3">FOR THE LISTENING ROOM</span><span id="hostline"></span></div>
 </div><!-- EYES v6 -->
   <div class="perf"></div>
   <div class="band" style="padding-top:14px;padding-bottom:22px">
@@ -2957,7 +2957,7 @@ VM.prototype.run=function(d,mode){var R={deeper:0.78,higher:1.26,synthetic:0.7};
   this.ph+=(1-r)/W;if(this.ph>=1)this.ph-=1;if(this.ph<0)this.ph+=1;
   if(mode==='synthetic'){this.rp+=2*Math.PI*50/this.sr;if(this.rp>2*Math.PI)this.rp-=2*Math.PI;y=y*Math.sin(this.rp)*2;y=Math.round(y*128)/128;y=y<-1?-1:y>1?1:y;}
   out[i]=y;this.w=(this.w+1)%N;}return out;};
-/* nonce: bl102-ui-2026-11-02-v3t8 · BOOTH LIGHT BUILD 228 voices UI */
+/* nonce: bl102-ui-2026-11-02-v3t8 · BOOTH LIGHT BUILD 229 voices UI */
 (function(){
 var vmLive=null;
 window.blMaskReset=function(){vmLive=null;};
@@ -14889,7 +14889,7 @@ function saveRecord(){var e=epn(),now=new Date(),rows='',who='',tech='',S=B.S;
   +'<h2>The 8 steps</h2><table><tr><th>Step</th><th>What was asked</th><th>Answer, date and time</th></tr>'+rows+'</table>'
   +'<h2>Who may hear it</h2>'+(who?'<ul class="who">'+who+'</ul>':'<p>No one is listed yet.</p>')
   +'<h2>Technical record</h2><pre>Recording fingerprint (SHA-256): '+esc(S.fp||'no recording on this device')+'\n'+(S.editedFp?'Edited interview fingerprint (SHA-256): '+esc(S.editedFp)+'\n':'')+tech+esc(st)+'</pre>'
-  +'<p class="k stamp">BOOTH LIGHT BUILD 228 \u00b7 Process Consent record</p></body></html>';
+  +'<p class="k stamp">BOOTH LIGHT BUILD 229 \u00b7 Process Consent record</p></body></html>';
  var name='process-consent-record-'+(e?'episode-'+e.replace(/[^0-9A-Za-z-]/g,'')+'-':'')+today()+'.html';
  var a=document.createElement('a'),u=URL.createObjectURL(new Blob([h],{type:'text/html'}));a.href=u;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(function(){URL.revokeObjectURL(u);},4000);
  say2('Saved '+name+' to this device\u2019s Downloads. It holds codenames, answers, dates and fingerprints; no audio and no real names.');tick();}
@@ -17711,7 +17711,7 @@ function layout(){var st=document.querySelector('#cut .cut-stage'),ed=st&&st.que
  ['rounds','round-msg','cutlist'].forEach(function(i){put(stx,$(i));});
  ['round-save','round-back','cs-lens'].forEach(function(i){put(bb,$(i));});
  var nx=$('b220-next');if(!nx){nx=mk('button','b220-next','','Next: 4 ↺ Review →');nx.type='button';nx.addEventListener('click',function(){var n=document.querySelector('#bl-path .pt-nav .pt-next');if(n)n.click();});bb.appendChild(nx);}
- nx.hidden=!document.querySelector('#bl-path #cut');
+ nx.hidden=!document.querySelector('#bl-path #cut');var pn=document.querySelector('#bl-path .pt-nav .pt-next');if(pn){var tx=pn.textContent.trim()+' →';if(nx.textContent!==tx)nx.textContent=tx;}
  var sv=st.querySelector('.cs-save');if(sv&&!sv.closest('#b220-keep')){var d=mk('details','b220-keep','','\x3csummary>Keep a copy of your work (optional): 💾 Save my work · ⬇ Take a file out\x3c/summary>');sv.parentNode.insertBefore(d,sv);d.appendChild(sv);}
  return st;}
 function snapLab(){var b=$('b220-snap')||snapLab.el;if(!b)return;b.textContent=(SNAP?'✓ ':'')+'Snap cuts to pauses';b.classList.toggle('on',SNAP);b.setAttribute('aria-pressed',SNAP?'true':'false');}
@@ -18078,6 +18078,121 @@ function tick(){var p=bp();if(!p)return;var is6=step6(p);if(is6&&!was6)S.scr=1;w
  if(!w&&h){w=document.createElement('div');w.id='w228';w.addEventListener('click',click);h.parentNode.insertBefore(w,h.nextSibling);draw();}else apply(p);}
 setInterval(tick,400);tick();
 window.blStep6Short=function(){return {scr:S.scr,full:S.full};};
+})();
+</script><style id="bl-229-css">/* BUILD 229: steps 2, 4, 5, 7 in short screens */
+#w229,#w229-nav{max-width:760px;margin:0 auto;box-sizing:border-box;font-family:Helvetica,Arial,sans-serif}
+#w229{background:#FBF4E4;color:#14183A;border-radius:24px;padding:18px 20px 12px;margin-top:10px}
+#w229-nav{padding:0 4px}
+.w229-do{background:#14183A !important;color:var(--k) !important}
+#bl-path.w229 .w229-off{display:none !important}
+#bl-path.w229 .pt-nav,#bl-path.w229 .pt-tooltag,#bl-path.w229 .pt-sky{display:none !important}
+#bl-path.w229 .pt-cols{display:block !important;max-width:760px;margin:0 auto}
+#bl-path.w229 .pt-cols>section{width:auto !important;font-size:20px;margin:0 0 12px}
+#bl-path.w229 .pt-tool{max-width:1000px;margin:12px auto 0 !important}
+#bl-path.w229-at7 .pt-tool .bl-handin,#bl-path.w229-at7 .pt-tool .w229-erasecard{display:none !important}
+.w229-note{display:flex;flex-direction:column;gap:8px;background:#fff;border:3px solid #B56CFF;border-radius:20px;padding:14px 16px;margin:12px 0 4px;font-size:18px;line-height:1.4}
+.w229-note textarea{font:inherit;font-size:18px;border:3px solid #14183A;border-radius:14px;padding:10px 12px;min-height:110px;resize:vertical}
+.w229-note small{font-size:15px;opacity:.75}
+.w229-shown{background:#F4EDFF;border:3px solid #6A2DB8;border-radius:20px;padding:14px 16px;margin:12px 0 4px;font-size:18px;line-height:1.45}
+.w229-shown p{margin:6px 0 0}
+.w229-sum{background:#E3F6EA;border:4px solid #1F8A4C;border-radius:22px;padding:14px 18px;margin:12px 0 4px;font-size:19px;font-weight:700;line-height:1.4}
+.w229-sum p{margin:0}
+.w229-play,.w229-go4{display:block;width:100%;font:inherit;font-weight:900;font-size:21px;min-height:58px;border:0;border-radius:999px;background:#14183A;color:#fff;cursor:pointer;margin:12px 0 4px}
+.w229-go4{background:#B56CFF;color:#14183A}
+.w229-msg{margin:4px 0 0;font-weight:700;font-size:17px}
+.w229-msg:empty{display:none}
+</style><script id="bl-229">/* BUILD 229: steps 2, 4, 5 and 7 in short screens, as mocked on the canvas, like steps 1, 6 and 8. Each screen shows the step's own
+   parts (its question, answers, tool), so every answer and tool works exactly as on the long page. New: a Done screen per step;
+   step 4 keeps a note of what the storyteller asked to change and step 5 shows it; step 2's Done screen can play the recording;
+   step 7 no longer repeats "Handing in" and "Erase my story" (they stay under the Hand in pill and in step 8).
+   "Show the whole step on one page" returns to the long page. */
+(function(){
+var CFG={
+ 2:[{t:'Read this, then ask',d:'Read this aloud, then ask',on:['say','btns','out','st']},
+    {t:'Record',d:'Press Record when you are both ready',on:['do','st']},
+    {t:'Recorded',d:'Check what was saved',on:['do'],sum:1,play:1}],
+ 4:[{t:'Send the edited interview',d:'The storyteller listens to the edit',on:['say','hands','btns','out','st'],only:/^I sent it$/},
+    {t:'What did they say?',d:'Tap their answer',on:['btns','st'],not:/^I sent it$/},
+    {t:'Make their changes',d:'Only if they asked for changes',on:['tool'],note:'edit',need:/changes/i},
+    {t:'Review done',d:'Check, then go on',on:[],sum:1}],
+ 5:[{t:'Is this right?',d:'Play them the changed parts, then ask',on:['say','hands','btns','out','st'],note:'show'},
+    {t:'More changes',d:'Only if they said no',on:['st'],need:/more changes/i,to4:1},
+    {t:'Confirmed',d:'This is the final cut',on:['tool'],sum:1}],
+ 7:[{t:'Before it is heard',d:'Ask again before every playing',on:['say','btns','out','st']},
+    {t:'Play it where they chose',d:'Open the episode',on:['tool']},
+    {t:'Listening notes',d:'Write what you hear',on:['notes7']},
+    {t:'Listened',d:'Check, then go on',on:[],sum:1}]};
+var DOC={2:'#FF7A59',4:'#B56CFF',5:'#B6F23C',7:'#FFBE5C'};
+var S={step:0,scr:1,full:{}};try{S.full=JSON.parse(sessionStorage.getItem('w229-full')||'{}');}catch(e){}
+var AR='\x3csvg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">\x3cpath d="M5 12h14M13 6l6 6-6 6"/>\x3c/svg>';
+function esc(t){return String(t==null?'':t).replace(/[&\x3c>"]/g,function(c){return '&#'+c.charCodeAt(0)+';';});}
+function bp(){return document.getElementById('bl-path');}
+function cur(p){var n=p&&p.querySelector('.pt-d.now');return n?+n.getAttribute('data-go'):0;}
+function keepOn(){try{return localStorage.getItem('boothlight.keep')==='on';}catch(e){return false;}}
+function noteGet(){try{return localStorage.getItem('bl229-asked')||sessionStorage.getItem('bl229-asked')||'';}catch(e){return '';}}
+function noteSet(v){try{localStorage.removeItem('bl229-asked');sessionStorage.removeItem('bl229-asked');if(v)(keepOn()?localStorage:sessionStorage).setItem('bl229-asked',v);}catch(e){}}
+function stText(p){var s=p.querySelector('.pt-ask .pt-st');return s&&!s.hidden?s.textContent.trim():'';}
+function parts(p){var a=p.querySelector('.pt-ask'),o={};if(!a)return o;
+ o.say=[].slice.call(a.querySelectorAll(':scope>.pt-tag,:scope>.pt-say'));o.btns=[].slice.call(a.querySelectorAll(':scope>.pt-btns'));o.st=[].slice.call(a.querySelectorAll(':scope>.pt-st'));
+ o.out=[].filter.call(a.querySelectorAll(':scope>.pt-outside'),function(b){return !/Listening notes/.test(b.textContent);});
+ o.notes7=[].filter.call(a.querySelectorAll(':scope>.pt-outside'),function(b){return /Listening notes/.test(b.textContent);});
+ o.hands=[].slice.call(a.querySelectorAll(':scope>.b132-s1,:scope>.b132-4,:scope>.b132-6,:scope>[class*="b132-"]'));
+ o.do=[].slice.call(p.querySelectorAll('.pt-cols>.pt-do'));o.tool=[].slice.call(p.querySelectorAll('.pt-tool'));return o;}
+function show(p,c){var o=parts(p),a=p.querySelector('.pt-ask'),all=[];
+ Object.keys(o).forEach(function(k){o[k].forEach(function(e){if(0>all.indexOf(e))all.push(e);});});
+ if(a)[].forEach.call(a.children,function(e){if(0>all.indexOf(e))all.push(e);});
+ var on=[];c.on.forEach(function(k){(o[k]||[]).forEach(function(e){on.push(e);});});
+ all.forEach(function(e){e.classList.toggle('w229-off',0>on.indexOf(e));});
+ if(a)a.classList.toggle('w229-off',!c.on.some(function(k){return ['say','btns','out','st','notes7','hands'].indexOf(k)>=0;}));
+ [].forEach.call(p.querySelectorAll('.pt-ask .pt-b'),function(b){var t=b.textContent.trim();b.classList.toggle('w229-off',!!((c.only&&!c.only.test(t))||(c.not&&c.not.test(t))));});}
+function clear(p){[].forEach.call(p.querySelectorAll('.w229-off'),function(e){e.classList.remove('w229-off');});}
+function draw(){var p=bp(),w=p&&p.querySelector('#w229');if(!w)return;var L=CFG[S.step],n=S.scr,c=L[n-1],N=L.length;
+ var h='\x3cdiv class="w215-prog" aria-label="Screen '+n+' of '+N+'">'+L.map(function(x,i){var k=i+1;return '\x3ci class="'+(k===n?'now':n>k?'done':'')+'">\x3c/i>';}).join('')+'\x3cspan>'+n+' of '+N+'\x3c/span>\x3c/div>'
+  +'\x3ch2 class="w215-t">'+c.t+'\x3c/h2>\x3cdiv class="w215-do w229-do" style="--k:'+DOC[S.step]+'">'+AR+'\x3cspan>'+c.d+'\x3c/span>\x3c/div>';
+ if(c.note==='edit')h+='\x3clabel class="w229-note">\x3cb>What did they ask to change?\x3c/b> Step 5 shows this list so you can check each change.\x3ctextarea id="w229-asked" rows="4" placeholder="1. …">'+esc(noteGet())+'\x3c/textarea>\x3csmall>'+(keepOn()?'Kept on this device with your work (Keep my work is ON).':'Kept in this tab only (Keep my work is OFF).')+'\x3c/small>\x3c/label>';
+ if(c.note==='show'&&noteGet())h+='\x3cdiv class="w229-shown">\x3cb>What they asked for at step 4:\x3c/b>\x3cp>'+esc(noteGet()).replace(/\n/g,'\x3cbr>')+'\x3c/p>\x3c/div>';
+ if(c.sum){var st=stText(p);
+  h+='\x3cdiv class="w229-sum">'+(st?'\x3cp>✓ '+esc(st)+'\x3c/p>':'\x3cp>Not answered yet. Go back one screen.\x3c/p>')+'\x3c/div>';}
+ if(c.play)h+='\x3cbutton type="button" class="w229-play" data-w229="play">▶ Play the recording\x3c/button>\x3cp class="w229-msg" id="w229-msg">\x3c/p>';
+ if(c.to4)h+='\x3cbutton type="button" class="w229-go4" data-w229="to4">Go back to step 4 and make the changes →\x3c/button>';
+ w.innerHTML=h;
+ var nav=p.querySelector('#w229-nav');if(!nav){nav=document.createElement('div');nav.id='w229-nav';nav.addEventListener('click',click);}
+ var anchor=p.querySelector('.pt-tool')||p.querySelector('.pt-cols');if(anchor&&anchor.nextSibling!==nav)anchor.parentNode.insertBefore(nav,anchor.nextSibling);
+ var pn=p.querySelector('.pt-nav .pt-next'),last=n===N;
+ nav.innerHTML='\x3cdiv class="w215-nav">'+(n>1?'\x3cbutton type="button" class="w215-bk" data-w229="back">← Back\x3c/button>':'\x3cspan>\x3c/span>')
+  +'\x3cbutton type="button" class="w215-nx" data-w229="'+(last?'step':'next')+'">'+(last?esc(pn?pn.textContent.trim():'Next')+' →':'Next →')+'\x3c/button>\x3c/div>'
+  +'\x3cbutton type="button" class="w215-full" data-w229="full">Show the whole step on one page\x3c/button>';
+ show(p,c);}
+function skip(n,dir){var L=CFG[S.step],p=bp();while(n>=1&&L.length>=n){var c=L[n-1];if(!c.need||c.need.test(stText(p)))return n;n+=dir;}return dir>0?L.length:1;}
+function go(n){S.scr=n;draw();var w=bp()&&bp().querySelector('#w229');if(w)w.scrollIntoView({block:'start'});}
+function click(e){var b=e.target.closest&&e.target.closest('[data-w229]');if(!b)return;var a=b.getAttribute('data-w229'),p=bp();
+ if(a==='next'){go(skip(S.scr+1,1));return;}
+ if(a==='back'){go(skip(S.scr-1,-1));return;}
+ if(a==='step'){var nx=p.querySelector('.pt-nav .pt-next');if(nx)nx.click();return;}
+ if(a==='to4'){var d=p.querySelector('.pt-d[data-go="4"]');if(d)d.click();return;}
+ if(a==='play'){var E=window.__BLED,m=document.getElementById('w229-msg');if(E&&E.wd&&E.wd()>0){E.seekW(0);E.play();if(m)m.textContent='';}else if(m)m.textContent='There is no recording on this device yet.';return;}
+ if(a==='full'){S.full[S.step]=1;try{sessionStorage.setItem('w229-full',JSON.stringify(S.full));}catch(x){}tick();return;}
+ if(a==='short'){delete S.full[S.step];try{sessionStorage.setItem('w229-full',JSON.stringify(S.full));}catch(x){}tick();return;}}
+document.addEventListener('input',function(e){if(e.target&&e.target.id==='w229-asked')noteSet(e.target.value);},true);
+document.addEventListener('click',function(e){var p=bp();if(!p)return;
+ var er=e.target.closest&&e.target.closest('button');if(er&&/Erase everything kept/.test(er.textContent))setTimeout(function(){if(!document.querySelector('.pt-d.done'))noteSet('');},2500);
+ if(!p.classList.contains('w229'))return;var y=e.target.closest&&e.target.closest('.pt-ask .pt-btns .pt-b');
+ if(y&&S.scr===1&&!(S.step===4))setTimeout(function(){if(stText(p))go(skip(2,1));},450);
+ if(y&&S.step===4&&S.scr===1&&/I sent it/.test(y.textContent))setTimeout(function(){go(2);},450);
+ if(y&&S.step===4&&S.scr===2)setTimeout(function(){go(skip(3,1));},450);},false);
+function tick(){var p=bp();if(!p)return;var st=cur(p);
+ p.classList.toggle('w229-at7',st===7);
+ [].forEach.call(p.querySelectorAll('.pt-tool .lr-card'),function(cd){var h=cd.querySelector('h3');if(h&&/^Erase my story/.test(h.textContent.trim()))cd.classList.add('w229-erasecard');});
+ var want=!!CFG[st]&&!S.full[st],w=p.querySelector('#w229'),hd=p.querySelector('.pt-name'),sl=p.querySelector('#w229-short');
+ if(st!==S.step){S.step=st;S.scr=1;if(w){w.remove();w=null;}}
+ if(!want){if(p.classList.contains('w229')){p.classList.remove('w229');clear(p);}if(w)w.remove();var nv=p.querySelector('#w229-nav');if(nv)nv.remove();
+  if(CFG[st]&&S.full[st]&&!sl&&hd){sl=document.createElement('button');sl.type='button';sl.id='w229-short';sl.className='w215-full';sl.setAttribute('data-w229','short');sl.textContent='Show this step in short screens';sl.addEventListener('click',click);hd.parentNode.insertBefore(sl,hd.nextSibling);}
+  if(sl&&!(CFG[st]&&S.full[st]))sl.remove();return;}
+ if(sl)sl.remove();p.classList.add('w229');
+ if(!w&&hd){w=document.createElement('div');w.id='w229';w.addEventListener('click',click);hd.parentNode.insertBefore(w,hd.nextSibling);draw();}
+ else{var c=CFG[st][S.scr-1];show(p,c);}}
+setInterval(tick,400);tick();
+window.blStepShort229=function(){return {step:S.step,scr:S.scr};};
 })();
 </script></body>
 </html>
