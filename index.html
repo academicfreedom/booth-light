@@ -6,7 +6,7 @@
 <meta name="referrer" content="no-referrer">
 <meta name="sovereign-tools-signature" content="v1; signer=ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAILiYKUU4iJibHxck0hW2UvgIlGBuVbew6boumX7DGiW3 sovereign-tools; namespace=sovereign-tools; sig=U1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAguJgpRTiImJsfFyTSFbZS+AiUYG5Vt7Dpui6ZfsMaJbcAAAAPc292ZXJlaWduLXRvb2xzAAAAAAAAAAZzaGE1MTIAAABTAAAAC3NzaC1lZDI1NTE5AAAAQCMmieQpLPCbizvN/4t919Lv9S/Hq1ZV40sWPySFnai/z0BdWiF0yI7D1oqYurwGA2befxaGyT7okIUulaI/QQE=">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' data: blob:; font-src 'self' data:; connect-src 'self' data: blob: https://academicfreedom.github.io http://127.0.0.1:* http://localhost:* http://*:8971 http://*:8972; worker-src 'self'; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
-<title>Booth Light · BUILD 221</title>
+<title>Booth Light · BUILD 222</title>
 <script id="bl133-tabs">(function(){
  /* BUILD 135: one working tab per device, and the person chooses which. A second tab pauses itself; "Use this tab instead"
     hands Booth Light to that tab, and the tab that had it pauses itself (it first stops and saves a recording in progress).
@@ -41,7 +41,7 @@
 })();
 </script>
 <script id="bl-phone">window.BL_PHONE_URL="https://academicfreedom.github.io/booth-light/";</script>
-<!-- BOOTH LIGHT BUILD 221 · 2026-12-04 · one file · network: asks GitHub for the withdrawn list only when this device holds a class episode; the New Season archive buttons contact the archive address typed there · sound is written to this browser's storage on disk as it arrives · nonce: booth-light-02-2026-10-22-a -->
+<!-- BOOTH LIGHT BUILD 222 · 2026-12-04 · one file · network: asks GitHub for the withdrawn list only when this device holds a class episode; the New Season archive buttons contact the archive address typed there · sound is written to this browser's storage on disk as it arrives · nonce: booth-light-02-2026-10-22-a -->
 <style>
 :root{--cream:#F6F0E2;--paper:#FFFFFF;--ink:#14110E;--grey:#5E5951;--rule:#CFC6B2;--verm:#C4402E;--verm2:#F7DED8;--amber:#E8A33D;--amber2:#FBEBCE;--teal:#1F6F63;--teal2:#D6EAE6;--violet:#6A4C93;--violet2:#E7DFF1;--green:#3B7A4B;--green2:#DDEBDF;--blue:#2B4A7A;--blue2:#DEE5F0;--yellow:#F6C76A}
 *{box-sizing:border-box}
@@ -1745,7 +1745,7 @@ html.night:not(.ez) body .bl128-ttl .bl128-tag .bl154-c{color:#FF4DDB}
 <text x="568.0" y="387.6" textLength="430" lengthAdjust="spacing" style="font-family: Helvetica, Arial, sans-serif; font-size: 24px; fill: #E8362A">RECORDER · ROOM · ARCHIVE</text>
 </svg><div class="f75"><!-- FACTS v75 --><span class="f75-i"><b class="f75-r">Records</b> up to 2 hours, saved to this device every 5 seconds</span><span class="f75-i"><b class="f75-c">Cuts</b> you edit a copy; your original file never changes</span><span class="f75-i"><b class="f75-k">Keeps</b> on this device, only if Keep my work is ON</span><span class="f75-i"><b class="f75-s">Sends</b> nothing over the internet</span></div></div><div class="bl-facts"><!-- FACTS v34 -->
 
-<div class="mono topline tl-chips"><!-- TOPLINE CHIPS v41 --><span class="tl-c c1">BOOTH LIGHT</span><span class="tl-c c2">BUILD 221</span><span class="tl-c c3">FOR THE LISTENING ROOM</span><span id="hostline"></span></div>
+<div class="mono topline tl-chips"><!-- TOPLINE CHIPS v41 --><span class="tl-c c1">BOOTH LIGHT</span><span class="tl-c c2">BUILD 222</span><span class="tl-c c3">FOR THE LISTENING ROOM</span><span id="hostline"></span></div>
 </div><!-- EYES v6 -->
   <div class="perf"></div>
   <div class="band" style="padding-top:14px;padding-bottom:22px">
@@ -2957,7 +2957,7 @@ VM.prototype.run=function(d,mode){var R={deeper:0.78,higher:1.26,synthetic:0.7};
   this.ph+=(1-r)/W;if(this.ph>=1)this.ph-=1;if(this.ph<0)this.ph+=1;
   if(mode==='synthetic'){this.rp+=2*Math.PI*50/this.sr;if(this.rp>2*Math.PI)this.rp-=2*Math.PI;y=y*Math.sin(this.rp)*2;y=Math.round(y*128)/128;y=y<-1?-1:y>1?1:y;}
   out[i]=y;this.w=(this.w+1)%N;}return out;};
-/* nonce: bl102-ui-2026-11-02-v3t8 · BOOTH LIGHT BUILD 221 voices UI */
+/* nonce: bl102-ui-2026-11-02-v3t8 · BOOTH LIGHT BUILD 222 voices UI */
 (function(){
 var vmLive=null;
 window.blMaskReset=function(){vmLive=null;};
@@ -14889,7 +14889,7 @@ function saveRecord(){var e=epn(),now=new Date(),rows='',who='',tech='',S=B.S;
   +'<h2>The 8 steps</h2><table><tr><th>Step</th><th>What was asked</th><th>Answer, date and time</th></tr>'+rows+'</table>'
   +'<h2>Who may hear it</h2>'+(who?'<ul class="who">'+who+'</ul>':'<p>No one is listed yet.</p>')
   +'<h2>Technical record</h2><pre>Recording fingerprint (SHA-256): '+esc(S.fp||'no recording on this device')+'\n'+(S.editedFp?'Edited interview fingerprint (SHA-256): '+esc(S.editedFp)+'\n':'')+tech+esc(st)+'</pre>'
-  +'<p class="k stamp">BOOTH LIGHT BUILD 221 \u00b7 Process Consent record</p></body></html>';
+  +'<p class="k stamp">BOOTH LIGHT BUILD 222 \u00b7 Process Consent record</p></body></html>';
  var name='process-consent-record-'+(e?'episode-'+e.replace(/[^0-9A-Za-z-]/g,'')+'-':'')+today()+'.html';
  var a=document.createElement('a'),u=URL.createObjectURL(new Blob([h],{type:'text/html'}));a.href=u;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(function(){URL.revokeObjectURL(u);},4000);
  say2('Saved '+name+' to this device\u2019s Downloads. It holds codenames, answers, dates and fingerprints; no audio and no real names.');tick();}
@@ -15032,9 +15032,9 @@ document.documentElement.classList.add('bl-pathon');show(cur,false);setInterval(
    h+='<div class="b6-c'+(pick?' pick':'')+(n===5?' ff':'')+'" style="--k:'+KC[i]+'"><div class="b6-n">LEVEL '+n+(pick&&v.when?' · CHOSEN '+esc(fmt(v.when)).toUpperCase():'')+'</div><div class="b6-t">'+c[0]+'</div><div class="b6-d" aria-hidden="true">'+dots+'</div><div class="b6-s">'+c[1]+'</div>'
    +(COP[i]?'<div class="b6-cp"><b>Copies kept on:</b> '+COP[i]+'</div>':'')+'<button type="button" class="b6-go" data-b6lv="'+n+'"'+(off?' disabled':'')+'>'+(n===5?'Not available':pick?'✓ Chosen':'Choose level '+n)+'</button></div>';});
   h+='</div><p class="b6-note">Each person chooses for themselves. The episode is heard at the lowest level anyone chose. Until everyone chooses, it stays at level 1.</p>'
-  +'<div class="b132-6"><button type="button" class="b132-hand" data-b133="hand6">Hand this phone to '+esc(v.code||v.role)+' to hear the final cut and choose</button><button type="button" class="b132-hand b132-alt" data-b133="link6">'+esc(v.code||v.role)+' uses their own phone</button>'
-  +'<div class="b132-lk b133-lk" hidden><p>1. Save the final cut on this device: <button type="button" class="b133-sv" data-b133="save">Save the final cut (.wav)</button></p><p>2. Send that file to '+esc(v.code||v.role)+' by AirDrop, a USB stick, or in person. It is a copy of their voice: send it only to them.</p><p>3. On their phone they open <b>academicfreedom.github.io/booth-light/#storyteller-final</b>, choose the file, and get a sixteen-character code and their own erase code.</p></div>'
-  +'<label class="b132-lab">Type their code<input class="b132-in" maxlength="22" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="AB3D-7KQ2-M4PX-9TRW" value="'+esc(PEND||'')+'"></label><button type="button" class="b132-chk">Check the code</button><div class="b132-res" aria-live="polite"></div></div>'
+  +(/^(interviewer|student|episode producer)/i.test(v.role||'')?'<p class="b222-self">You choose your own level here.</p>':'')+'<div class="b132-6"'+(/^(interviewer|student|episode producer)/i.test(v.role||'')?' hidden':'')+'><button type="button" class="b132-hand" data-b133="hand6">Hand this phone to '+esc(v.code||v.role)+' to hear the final cut and choose</button><button type="button" class="b132-hand b132-alt" data-b133="link6">'+esc(v.code||v.role)+' uses their own phone</button>'
+  +'<div class="b132-lk b133-lk"'+(PEND?'':' hidden')+'><p>1. Save the final cut on this device: <button type="button" class="b133-sv" data-b133="save">Save the final cut (.wav)</button></p><p>2. Send that file to '+esc(v.code||v.role)+' by AirDrop, a USB stick, or in person. It is a copy of their voice: send it only to them.</p><p>3. On their phone they open <b>academicfreedom.github.io/booth-light/#storyteller-final</b>, choose the file, and get a sixteen-character code and their own erase code.</p><p>4. They read you the code on their phone. Type it here:</p>'
+  +'<label class="b132-lab">Type their code<input class="b132-in" maxlength="22" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="AB3D-7KQ2-M4PX-9TRW" value="'+esc(PEND||'')+'"></label><button type="button" class="b132-chk">Check the code</button></div><div class="b132-res" aria-live="polite"></div></div>'
   +'<div class="b133-hi"><p class="b133-h">Hand in to the podcast producer</p><p>One file holds the final cut, your notes, the Liner Notes and each storyteller\u2019s Final Cut code. Send it by AirDrop or a USB stick. The podcast producer adds it to the class archive on their computer. At level 1 there is nothing to hand in.</p><button type="button" class="b133-mk" data-b133="handin">Make the hand-in file</button><div class="b133-hr" aria-live="polite"></div></div>'
   +'<div class="b6-warn"><b>Withdrawing.</b> A storyteller types the erase code from their Final Cut receipt in the Listening Room or in the class archive: the episode is deleted from the class archive and from every class device that goes online. Without the code, they tell the episode producer or the podcast producer, and the podcast producer applies the withdrawal within 48–72 hours.</div>';
   lv.innerHTML=h;}
@@ -15402,7 +15402,7 @@ var LINKS=[['#storyteller','Give my consent for the interview','Your consent ste
  ['#storyteller-review','Hear the edited interview','Choose the file the episode producer sent you, listen, and tell them what to change.'],
  ['#storyteller-final','Approve the final cut','Choose the final cut file. You get a code for the episode producer and your own erase code.']];
 var box=document.createElement('div');box.id='bl153-st';box.hidden=true;box.setAttribute('role','dialog');box.setAttribute('aria-modal','true');box.setAttribute('aria-label','For storytellers');
-box.innerHTML='<div class="bl153-in"><p class="bl153-h">Are you the storyteller? What do you want to do?</p>'+LINKS.map(function(l){return '<button type="button" class="bl153-go" data-h="'+l[0]+'"><b>'+l[1]+'</b><span>'+l[2]+'</span></button>';}).join('')+'<p class="bl153-note">Nothing you choose here is sent anywhere. Your answers stay on this phone until you show the code.</p><button type="button" class="bl153-x">Close</button></div>';
+box.innerHTML='<div class="bl153-in"><p class="bl153-h">Are you the storyteller? What do you want to do?</p>'+LINKS.map(function(l,i){return '<button type="button" class="bl153-go" data-h="'+l[0]+'"><i class="b222-tag">'+['Step 1 \u00b7 ends with a code for the episode producer','Step 4 \u00b7 no code','Step 6 \u00b7 ends with a code for the episode producer, and your own erase code'][i]+'</i><b>'+l[1]+'</b><span>'+l[2]+'</span></button>';}).join('')+'<p class="bl153-note">Nothing you choose here is sent anywhere. Your answers stay on this phone until you show the code.</p><button type="button" class="bl153-x">Close</button></div>';
 document.body.appendChild(box);
 function shut(){box.hidden=true;}
 box.addEventListener('click',function(e){var g=e.target.closest('.bl153-go');if(g){shut();var h=g.getAttribute('data-h');if(location.hash===h){location.hash='';}setTimeout(function(){location.hash=h;},30);return;}if(e.target.closest('.bl153-x')||e.target===box)shut();});
@@ -15538,8 +15538,8 @@ function links(){$$('.b132-lk').forEach(function(p){if(p.querySelector('.bl152-l
   if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(url).then(done,function(){prompt('Copy this link:',url);});else prompt('Copy this link:',url);});
  row.appendChild(cp);
  if(navigator.share){var sh=document.createElement('button');sh.type='button';sh.className='bl152-lb';sh.textContent='⤴ Send the link…';sh.addEventListener('click',function(){navigator.share({title:'Booth Light',text:'Your consent steps for our interview, in Booth Light:',url:url}).catch(function(){});});row.appendChild(sh);}
- var n=document.createElement('p');n.className='bl152-lnote';n.textContent='The link holds no names and no recording. It opens Booth Light on the storyteller’s own phone at their consent steps. Their answers stay on their phone until they show you the code.';
- p.appendChild(row);p.appendChild(n);});}
+ var n=document.createElement('p');n.className='bl152-lnote';var wh=/final/.test(url)?'the final cut, where they choose who may hear it':/review/.test(url)?'the edited interview':'their consent steps';n.textContent='The link holds no names and no recording. It opens Booth Light on the storyteller’s own phone at '+wh+'. Their answers stay on their phone until they show you the code.';
+ var par=b.closest('p');if(par&&par.parentNode===p){p.insertBefore(n,par.nextSibling);p.insertBefore(row,n);}else{p.appendChild(row);p.appendChild(n);}});}
 links();setInterval(links,700);
 })();
 </script>
@@ -17517,7 +17517,7 @@ function screen(p){var n=S.scr,h='';
    +(S.age==='yes'?'\x3cli>Age checked: 18 or older\x3c/li>':'')
    +(S.seen>=cards(p).length-1?'\x3cli>The '+cards(p).length+' cards were read\x3c/li>':'\x3cli class="w215-miss">Not every card was read yet\x3c/li>')
    +(st?'\x3cli>'+esc(st)+'\x3c/li>':'\x3cli class="w215-miss">No answer recorded yet\x3c/li>')
-   +(q?'\x3cli>Your questions\x3c/li>':'')+'\x3c/ul>\x3c/div>\x3cp class="w215-lead">Nothing was sent anywhere.\x3c/p>'+(S.need&&p.querySelector('.pt-nav .pt-next.pt-lockd')?'\x3cp class="w215-need" role="alert">Step 2 opens after \x3cb>They said yes\x3c/b>. Press Back twice and tap it on Ask the storyteller.\x3c/p>':'');}
+   +(q?'\x3cli>Your questions\x3c/li>':'')+'\x3c/ul>\x3c/div>\x3cp class="w215-lead">Nothing was sent anywhere.\x3c/p>'+(window.blStorytellerSteps?window.blStorytellerSteps():'')+(S.need&&p.querySelector('.pt-nav .pt-next.pt-lockd')?'\x3cp class="w215-need" role="alert">Step 2 opens after \x3cb>They said yes\x3c/b>. Press Back twice and tap it on Ask the storyteller.\x3c/p>':'');}
  return h;}
 function draw(){var p=bp(),w=p&&p.querySelector('#w215');if(!w)return;var n=S.scr,c=cards(p);
  var nx=n===2&&c.length-1>S.card?'Next card →':n===5?'Next: 2 ● Record':'Next →';
@@ -17854,6 +17854,31 @@ window.blStep8Short=function(){return {scr:S.scr,saved:S.saved,full:S.full};};
 #b221-hint{margin:0;font-size:15px;line-height:1.45;text-align:center;color:#14110E}
 @media (max-width:700px){.b221-seg{flex-wrap:wrap;border-radius:18px}#b221-panel .b221-seg>button,#b221-panel .b221-seg>.chip{font-size:14px!important;padding:6px 10px!important}}
 #cut #b221-panel #b221-row2 .b221-seg>button,#cut #b221-panel #b221-move>button:not(#b221-play){font-size:15px!important;font-weight:800!important;min-height:38px!important;padding:6px 13px!important}
-</style>
+</style><style id="bl-222-css">/* BUILD 222 */
+.b222-sts{background:#fff;color:#14183A;border:3px solid #FF8FD8;border-radius:22px;padding:16px 18px;margin:14px auto;max-width:640px;box-sizing:border-box;font-family:Helvetica,Arial,sans-serif}
+.b222-h{font:700 26px/1.15 Georgia,'Times New Roman',serif;margin:0 0 6px}
+.b222-lead{font-size:17px;line-height:1.45;margin:0 0 12px}
+.b222-row{display:grid;grid-template-columns:64px 1fr;gap:12px;align-items:start;border-radius:16px;padding:10px 12px;margin:0 0 8px;background:color-mix(in srgb,var(--k) 22%,white)}
+.b222-n{display:grid;place-items:center;width:60px;height:60px;border-radius:50%;background:var(--k);font:900 11px/1.05 Helvetica,Arial,sans-serif;text-align:center;border:2px solid #14183A}
+.b222-n b{display:block;font-size:22px}
+.b222-row p{margin:0 0 4px;font-size:17px;line-height:1.4}
+.b222-row .b222-c{font-weight:800}
+.b222-tag{display:inline-block;font-style:normal;font:900 12px/1.2 Helvetica,Arial,sans-serif;letter-spacing:.06em;text-transform:uppercase;background:#14183A;color:#FFD60A;border-radius:999px;padding:4px 10px;justify-self:start}
+.b132-6[hidden]{display:none!important}
+.b222-self{margin:16px 0 0;padding:12px 14px;border:3px solid #FFD60A;border-radius:18px;color:#FFD60A;font-weight:800;font-size:17px}
+</style><script id="bl-222">window.blStorytellerSteps=function(){return '\x3cdiv class="b222-sts">\x3cp class="b222-h">Storyteller steps\x3c/p>\x3cp class="b222-lead">The storyteller takes part three times. Each time they can do it here on this device, or on their own phone (the \x3cb>I’m a storyteller\x3c/b> pill).\x3c/p>\x3cdiv class="b222-row" style="--k:#FFD60A">\x3cspan class="b222-n">STEP\x3cb>1\x3c/b>\x3c/span>\x3cdiv>\x3cp>They agree to the interview.\x3c/p>\x3cp class="b222-c">On their own phone: they end with a six-character code and read it to you.\x3c/p>\x3c/div>\x3c/div>\x3cdiv class="b222-row" style="--k:#B56CFF">\x3cspan class="b222-n">STEP\x3cb>4\x3c/b>\x3c/span>\x3cdiv>\x3cp>They listen to the edited interview and tell you what to change.\x3c/p>\x3cp class="b222-c">No code at this step.\x3c/p>\x3c/div>\x3c/div>\x3cdiv class="b222-row" style="--k:#3392FF">\x3cspan class="b222-n">STEP\x3cb>6\x3c/b>\x3c/span>\x3cdiv>\x3cp>They approve the final cut and choose who may hear it.\x3c/p>\x3cp class="b222-c">On their own phone: they end with a sixteen-character Final Cut code, which they read to you, and an erase code, which they keep.\x3c/p>\x3c/div>\x3c/div>\x3c/div>';};
+/* BUILD 222: "Storyteller steps" in step 1: the three times the storyteller takes part, and which ones end with a code.
+   In the five short screens it sits on the last screen, before Record; on the long page it sits under the step. */
+(function(){
+function on1(p){var n=p&&p.querySelector('.pt-d.now');return !!(n&&n.getAttribute('data-go')==='1');}
+function tick(){var p=document.getElementById('bl-path');if(!p)return;var mine=document.getElementById('b222-sts-long');
+ var want=on1(p)&&!p.querySelector('#w215');
+ if(!want){if(mine)mine.remove();return;}
+ var cols=p.querySelector('.pt-cols');if(!cols)return;
+ if(!mine){var d=document.createElement('div');d.id='b222-sts-long';d.innerHTML=window.blStorytellerSteps();cols.parentNode.insertBefore(d,cols.nextSibling);}
+ else if(mine.previousElementSibling!==cols)cols.parentNode.insertBefore(mine,cols.nextSibling);}
+setInterval(tick,500);tick();
+})();
+</script>
 </body>
 </html>
