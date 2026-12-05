@@ -6,7 +6,7 @@
 <meta name="referrer" content="no-referrer">
 <meta name="sovereign-tools-signature" content="v1; signer=ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAILiYKUU4iJibHxck0hW2UvgIlGBuVbew6boumX7DGiW3 sovereign-tools; namespace=sovereign-tools; sig=U1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAguJgpRTiImJsfFyTSFbZS+AiUYG5Vt7Dpui6ZfsMaJbcAAAAPc292ZXJlaWduLXRvb2xzAAAAAAAAAAZzaGE1MTIAAABTAAAAC3NzaC1lZDI1NTE5AAAAQCMmieQpLPCbizvN/4t919Lv9S/Hq1ZV40sWPySFnai/z0BdWiF0yI7D1oqYurwGA2befxaGyT7okIUulaI/QQE=">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' data: blob:; font-src 'self' data:; connect-src 'self' data: blob: https://academicfreedom.github.io http://127.0.0.1:* http://localhost:* http://*:8971 http://*:8972; worker-src 'self'; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
-<title>Booth Light · BUILD 222</title>
+<title>Booth Light · BUILD 223</title>
 <script id="bl133-tabs">(function(){
  /* BUILD 135: one working tab per device, and the person chooses which. A second tab pauses itself; "Use this tab instead"
     hands Booth Light to that tab, and the tab that had it pauses itself (it first stops and saves a recording in progress).
@@ -41,7 +41,7 @@
 })();
 </script>
 <script id="bl-phone">window.BL_PHONE_URL="https://academicfreedom.github.io/booth-light/";</script>
-<!-- BOOTH LIGHT BUILD 222 · 2026-12-04 · one file · network: asks GitHub for the withdrawn list only when this device holds a class episode; the New Season archive buttons contact the archive address typed there · sound is written to this browser's storage on disk as it arrives · nonce: booth-light-02-2026-10-22-a -->
+<!-- BOOTH LIGHT BUILD 223 · 2026-12-04 · one file · network: asks GitHub for the withdrawn list only when this device holds a class episode; the New Season archive buttons contact the archive address typed there · sound is written to this browser's storage on disk as it arrives · nonce: booth-light-02-2026-10-22-a -->
 <style>
 :root{--cream:#F6F0E2;--paper:#FFFFFF;--ink:#14110E;--grey:#5E5951;--rule:#CFC6B2;--verm:#C4402E;--verm2:#F7DED8;--amber:#E8A33D;--amber2:#FBEBCE;--teal:#1F6F63;--teal2:#D6EAE6;--violet:#6A4C93;--violet2:#E7DFF1;--green:#3B7A4B;--green2:#DDEBDF;--blue:#2B4A7A;--blue2:#DEE5F0;--yellow:#F6C76A}
 *{box-sizing:border-box}
@@ -1745,7 +1745,7 @@ html.night:not(.ez) body .bl128-ttl .bl128-tag .bl154-c{color:#FF4DDB}
 <text x="568.0" y="387.6" textLength="430" lengthAdjust="spacing" style="font-family: Helvetica, Arial, sans-serif; font-size: 24px; fill: #E8362A">RECORDER · ROOM · ARCHIVE</text>
 </svg><div class="f75"><!-- FACTS v75 --><span class="f75-i"><b class="f75-r">Records</b> up to 2 hours, saved to this device every 5 seconds</span><span class="f75-i"><b class="f75-c">Cuts</b> you edit a copy; your original file never changes</span><span class="f75-i"><b class="f75-k">Keeps</b> on this device, only if Keep my work is ON</span><span class="f75-i"><b class="f75-s">Sends</b> nothing over the internet</span></div></div><div class="bl-facts"><!-- FACTS v34 -->
 
-<div class="mono topline tl-chips"><!-- TOPLINE CHIPS v41 --><span class="tl-c c1">BOOTH LIGHT</span><span class="tl-c c2">BUILD 222</span><span class="tl-c c3">FOR THE LISTENING ROOM</span><span id="hostline"></span></div>
+<div class="mono topline tl-chips"><!-- TOPLINE CHIPS v41 --><span class="tl-c c1">BOOTH LIGHT</span><span class="tl-c c2">BUILD 223</span><span class="tl-c c3">FOR THE LISTENING ROOM</span><span id="hostline"></span></div>
 </div><!-- EYES v6 -->
   <div class="perf"></div>
   <div class="band" style="padding-top:14px;padding-bottom:22px">
@@ -2957,7 +2957,7 @@ VM.prototype.run=function(d,mode){var R={deeper:0.78,higher:1.26,synthetic:0.7};
   this.ph+=(1-r)/W;if(this.ph>=1)this.ph-=1;if(this.ph<0)this.ph+=1;
   if(mode==='synthetic'){this.rp+=2*Math.PI*50/this.sr;if(this.rp>2*Math.PI)this.rp-=2*Math.PI;y=y*Math.sin(this.rp)*2;y=Math.round(y*128)/128;y=y<-1?-1:y>1?1:y;}
   out[i]=y;this.w=(this.w+1)%N;}return out;};
-/* nonce: bl102-ui-2026-11-02-v3t8 · BOOTH LIGHT BUILD 222 voices UI */
+/* nonce: bl102-ui-2026-11-02-v3t8 · BOOTH LIGHT BUILD 223 voices UI */
 (function(){
 var vmLive=null;
 window.blMaskReset=function(){vmLive=null;};
@@ -14889,7 +14889,7 @@ function saveRecord(){var e=epn(),now=new Date(),rows='',who='',tech='',S=B.S;
   +'<h2>The 8 steps</h2><table><tr><th>Step</th><th>What was asked</th><th>Answer, date and time</th></tr>'+rows+'</table>'
   +'<h2>Who may hear it</h2>'+(who?'<ul class="who">'+who+'</ul>':'<p>No one is listed yet.</p>')
   +'<h2>Technical record</h2><pre>Recording fingerprint (SHA-256): '+esc(S.fp||'no recording on this device')+'\n'+(S.editedFp?'Edited interview fingerprint (SHA-256): '+esc(S.editedFp)+'\n':'')+tech+esc(st)+'</pre>'
-  +'<p class="k stamp">BOOTH LIGHT BUILD 222 \u00b7 Process Consent record</p></body></html>';
+  +'<p class="k stamp">BOOTH LIGHT BUILD 223 \u00b7 Process Consent record</p></body></html>';
  var name='process-consent-record-'+(e?'episode-'+e.replace(/[^0-9A-Za-z-]/g,'')+'-':'')+today()+'.html';
  var a=document.createElement('a'),u=URL.createObjectURL(new Blob([h],{type:'text/html'}));a.href=u;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(function(){URL.revokeObjectURL(u);},4000);
  say2('Saved '+name+' to this device\u2019s Downloads. It holds codenames, answers, dates and fingerprints; no audio and no real names.');tick();}
@@ -17876,8 +17876,63 @@ function tick(){var p=document.getElementById('bl-path');if(!p)return;var mine=d
  if(!want){if(mine)mine.remove();return;}
  var cols=p.querySelector('.pt-cols');if(!cols)return;
  if(!mine){var d=document.createElement('div');d.id='b222-sts-long';d.innerHTML=window.blStorytellerSteps();cols.parentNode.insertBefore(d,cols.nextSibling);}
- else if(mine.previousElementSibling!==cols)cols.parentNode.insertBefore(mine,cols.nextSibling);}
+}
 setInterval(tick,500);tick();
+})();
+</script><style id="bl-223-css">/* BUILD 223: "Your hand-in is ready" in big type, numbered coloured steps */
+#o199-out{font-size:20px;line-height:1.45}
+#o199-out .b207-done,#o199-out .b207-send,#o199-out .o199-codes{counter-increment:none}
+#o199-out .b223-sec{position:relative;border-radius:24px;padding:20px 22px 20px 92px;margin:0 0 16px;border:4px solid var(--k);background:color-mix(in srgb,var(--k) 16%,white)}
+#o199-out .b223-sec::before{content:attr(data-n);position:absolute;left:18px;top:18px;width:56px;height:56px;border-radius:50%;background:var(--k);color:#14183A;border:3px solid #14183A;display:grid;place-items:center;font:900 28px/1 Helvetica,Arial,sans-serif}
+#o199-out .b223-lab{display:block;font:900 14px/1.2 Helvetica,Arial,sans-serif;letter-spacing:.1em;text-transform:uppercase;margin:0 0 6px;color:#14183A;opacity:.75}
+#o199-out .b207-done{display:block;background:none;border:0;padding:0;margin:0}
+#o199-out .b207-dn{--k:#5BC37F;font-size:21px;margin:0 0 16px;border-left-width:4px}
+#o199-out .b207-dn b:first-child{font-size:26px;color:#1F8A4C}
+#o199-out .b207-file{font:700 18px/1.4 Menlo,monospace;background:#fff;border-radius:8px;padding:2px 8px;border:2px solid #1F8A4C}
+#o199-out .b202-name{--k:#FFD60A;display:block}
+#o199-out .b202-name>span{display:block;font:900 14px/1.2 Helvetica,Arial,sans-serif;letter-spacing:.1em;text-transform:uppercase;opacity:.75;margin:0 0 4px}
+#o199-out .b202-name>b{display:inline-block;font:900 clamp(40px,5vw,60px)/1.05 Menlo,monospace;letter-spacing:.04em;background:#14183A;color:#FFD60A;border-radius:16px;padding:8px 20px;margin:2px 0 8px}
+#o199-out .b202-name>p{font-size:20px;font-weight:700;margin:0}
+#o199-out .b207-send{--k:#3392FF}
+#o199-out .b207-sh{font:700 28px/1.15 Georgia,'Times New Roman',serif!important;margin:0 0 14px}
+#o199-out .b207-ways{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px;margin:0 0 14px}
+#o199-out .b207-ways>div{position:relative;background:#fff;border:4px solid var(--w,#14183A);border-radius:20px;padding:56px 16px 16px;min-height:0;box-shadow:0 5px 0 var(--w,#14183A)}
+#o199-out .b207-ways>div::before{content:var(--i,'→');position:absolute;left:14px;top:12px;width:38px;height:38px;border-radius:50%;background:var(--w,#14183A);display:grid;place-items:center;font-size:20px;line-height:1}
+#o199-out .b207-ways>div b{display:block;font-size:23px;margin:0 0 6px;color:#14183A}
+#o199-out .b207-ways>div span{font-size:18px;line-height:1.4}
+#o199-out .b207-ways>div[data-w="AirDrop"]{--w:#5CE8F5;--i:'📡'}
+#o199-out .b207-ways>div[data-w="USB stick"]{--w:#FF7A59;--i:'🔌'}
+#o199-out .b207-ways>div[data-w="Classroom Wi-Fi box"]{--w:#B6F23C;--i:'📶'}
+#o199-out .b207-ways>div[data-w="Email"]{--w:#FF8FD8;--i:'✉️'}
+#o199-out .b207-ways>div[data-w="Upload link"]{--w:#B56CFF;--i:'🔗'}
+#o199-out .b207-send .b207-small{display:flex;gap:10px;align-items:flex-start;font-size:19px;font-weight:600;background:#fff;border-radius:14px;padding:10px 14px;margin:8px 0 0}
+#o199-out .b207-send .b207-small::before{content:'i';flex:0 0 26px;height:26px;border-radius:50%;background:#3392FF;color:#fff;display:grid;place-items:center;font:900 16px/1 Georgia,serif}
+#o199-out .o199-codes{--k:#B56CFF}
+#o199-out .o199-ch{font:700 28px/1.15 Georgia,'Times New Roman',serif!important;margin:0 0 8px}
+#o199-out .o199-codes>p:not(.o199-ch):not(.o199-warn){font-size:19px;margin:0 0 12px}
+#o199-out .o199-cd{background:#fff;border:3px solid #14183A;border-radius:20px;padding:16px 18px;margin:0 0 12px}
+#o199-out .o199-cn{font:900 22px/1.2 Menlo,monospace;margin:0 0 10px}
+#o199-out .o199-cd>p{display:grid;grid-template-columns:150px auto;align-items:center;gap:4px 12px;margin:0 0 10px;font-size:19px;font-weight:700}
+#o199-out .o199-code{justify-self:start;font:900 22px/1.2 Menlo,monospace;border-radius:12px;padding:8px 14px;background:#C8321F;color:#fff;letter-spacing:.03em}
+#o199-out .o199-code.o199-c2{background:#F5A742;color:#14183A}
+#o199-out .o199-code.o199-c3{background:#3392FF;color:#fff}
+#o199-out .b223-why{grid-column:2;font-size:16px;font-weight:600;opacity:.8}
+#o199-out .o199-pg{font:900 20px/1.2 Helvetica,Arial,sans-serif!important;min-height:56px;padding:12px 26px!important;border-radius:999px!important;background:#7B61FF!important;color:#fff!important;border:0!important;box-shadow:0 5px 0 #3B2A6B;cursor:pointer}
+#o199-out .o199-warn{background:#C8321F;color:#fff;border-radius:16px;padding:14px 18px;font-weight:800;font-size:19px;margin:12px 0 0}
+#o199-out .o199-warn::before{content:'⚠ '}
+@media (max-width:620px){#o199-out .b223-sec{padding:84px 16px 16px}#o199-out .o199-cd>p{grid-template-columns:1fr}#o199-out .b223-why{grid-column:1}}
+</style><script id="bl-223">/* BUILD 223: "Your hand-in is ready" as four numbered, coloured steps: 1 Saved, 2 Your codename, 3 Send the file, 4 Your erase code.
+   Same sentences; each card for a way to send is tagged so it keeps its own colour; each code gets one line saying what it is for. */
+(function(){
+var WHY={'Erase code':'Deletes your work from the class archive.','Backup code':'Does the same. Keep it somewhere else.','Request code':'Shows a message to the podcast producer is from you. It erases nothing.'};
+function tick(){var o=document.getElementById('o199-out');if(!o||!o.querySelector('.b207-done'))return;
+ [['.b207-dn','1'],['.b202-name','2'],['.b207-send','3'],['.o199-codes','4']].forEach(function(x){var e=o.querySelector(x[0]);if(e&&!e.classList.contains('b223-sec')){e.classList.add('b223-sec');e.setAttribute('data-n',x[1]);}});
+ [].forEach.call(o.querySelectorAll('.b207-ways>div'),function(d){var b=d.querySelector('b');if(b&&!d.hasAttribute('data-w'))d.setAttribute('data-w',b.textContent.trim());});
+ [].forEach.call(o.querySelectorAll('.o199-cd>p'),function(p){if(p.querySelector('.b223-why')||!p.querySelector('.o199-code'))return;var t=(p.firstChild&&p.firstChild.nodeType===3?p.firstChild.textContent:'').trim(),w=WHY[t];
+  if(p.firstChild&&p.firstChild.nodeType===3){var s=document.createElement('span');s.textContent=p.firstChild.textContent;p.replaceChild(s,p.firstChild);}
+  if(w){var y=document.createElement('span');y.className='b223-why';y.textContent=w;p.appendChild(y);}});}
+setInterval(tick,300);
+
 })();
 </script>
 </body>
