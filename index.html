@@ -6,7 +6,7 @@
 <meta name="referrer" content="no-referrer">
 <meta name="sovereign-tools-signature" content="v1; signer=ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAILiYKUU4iJibHxck0hW2UvgIlGBuVbew6boumX7DGiW3 sovereign-tools; namespace=sovereign-tools; sig=U1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAguJgpRTiImJsfFyTSFbZS+AiUYG5Vt7Dpui6ZfsMaJbcAAAAPc292ZXJlaWduLXRvb2xzAAAAAAAAAAZzaGE1MTIAAABTAAAAC3NzaC1lZDI1NTE5AAAAQCMmieQpLPCbizvN/4t919Lv9S/Hq1ZV40sWPySFnai/z0BdWiF0yI7D1oqYurwGA2befxaGyT7okIUulaI/QQE=">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' data: blob:; font-src 'self' data:; connect-src 'self' data: blob: https://academicfreedom.github.io http://127.0.0.1:* http://localhost:* http://*:8971 http://*:8972; worker-src 'self'; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
-<title>Booth Light · BUILD 243</title>
+<title>Booth Light · BUILD 244</title>
 <script id="bl133-tabs">(function(){
  /* BUILD 135: one working tab per device, and the person chooses which. A second tab pauses itself; "Use this tab instead"
     hands Booth Light to that tab, and the tab that had it pauses itself (it first stops and saves a recording in progress).
@@ -41,7 +41,7 @@
 })();
 </script>
 <script id="bl-phone">window.BL_PHONE_URL="https://academicfreedom.github.io/booth-light/";</script>
-<!-- BOOTH LIGHT BUILD 243 · 2026-12-05 · one file · network: asks GitHub for the withdrawn list only when this device holds a class episode; the New Season archive buttons contact the archive address typed there · sound is written to this browser's storage on disk as it arrives · nonce: booth-light-02-2026-10-22-a -->
+<!-- BOOTH LIGHT BUILD 244 · 2026-12-05 · one file · network: asks GitHub for the withdrawn list only when this device holds a class episode; the New Season archive buttons contact the archive address typed there · sound is written to this browser's storage on disk as it arrives · nonce: booth-light-02-2026-10-22-a -->
 <style>
 :root{--cream:#F6F0E2;--paper:#FFFFFF;--ink:#14110E;--grey:#5E5951;--rule:#CFC6B2;--verm:#C4402E;--verm2:#F7DED8;--amber:#E8A33D;--amber2:#FBEBCE;--teal:#1F6F63;--teal2:#D6EAE6;--violet:#6A4C93;--violet2:#E7DFF1;--green:#3B7A4B;--green2:#DDEBDF;--blue:#2B4A7A;--blue2:#DEE5F0;--yellow:#F6C76A}
 *{box-sizing:border-box}
@@ -1745,7 +1745,7 @@ html.night:not(.ez) body .bl128-ttl .bl128-tag .bl154-c{color:#FF4DDB}
 <text x="568.0" y="387.6" textLength="430" lengthAdjust="spacing" style="font-family: Helvetica, Arial, sans-serif; font-size: 24px; fill: #E8362A">RECORDER · ROOM · ARCHIVE</text>
 </svg><div class="f75"><!-- FACTS v75 --><span class="f75-i"><b class="f75-r">Records</b> up to 2 hours, saved to this device every 5 seconds</span><span class="f75-i"><b class="f75-c">Cuts</b> you edit a copy; your original file never changes</span><span class="f75-i"><b class="f75-k">Keeps</b> on this device, only if Keep my work is ON</span><span class="f75-i"><b class="f75-s">Sends</b> nothing over the internet</span></div></div><div class="bl-facts"><!-- FACTS v34 -->
 
-<div class="mono topline tl-chips"><!-- TOPLINE CHIPS v41 --><span class="tl-c c1">BOOTH LIGHT</span><span class="tl-c c2">BUILD 243</span><span class="tl-c c3">FOR THE LISTENING ROOM</span><span id="hostline"></span></div>
+<div class="mono topline tl-chips"><!-- TOPLINE CHIPS v41 --><span class="tl-c c1">BOOTH LIGHT</span><span class="tl-c c2">BUILD 244</span><span class="tl-c c3">FOR THE LISTENING ROOM</span><span id="hostline"></span></div>
 </div><!-- EYES v6 -->
   <div class="perf"></div>
   <div class="band" style="padding-top:14px;padding-bottom:22px">
@@ -2957,7 +2957,7 @@ VM.prototype.run=function(d,mode){var R={deeper:0.78,higher:1.26,synthetic:0.7};
   this.ph+=(1-r)/W;if(this.ph>=1)this.ph-=1;if(this.ph<0)this.ph+=1;
   if(mode==='synthetic'){this.rp+=2*Math.PI*50/this.sr;if(this.rp>2*Math.PI)this.rp-=2*Math.PI;y=y*Math.sin(this.rp)*2;y=Math.round(y*128)/128;y=y<-1?-1:y>1?1:y;}
   out[i]=y;this.w=(this.w+1)%N;}return out;};
-/* nonce: bl102-ui-2026-11-02-v3t8 · BOOTH LIGHT BUILD 243 voices UI */
+/* nonce: bl102-ui-2026-11-02-v3t8 · BOOTH LIGHT BUILD 244 voices UI */
 (function(){
 var vmLive=null;
 window.blMaskReset=function(){vmLive=null;};
@@ -14889,7 +14889,7 @@ function saveRecord(){var e=epn(),now=new Date(),rows='',who='',tech='',S=B.S;
   +'<h2>The 8 steps</h2><table><tr><th>Step</th><th>What was asked</th><th>Answer, date and time</th></tr>'+rows+'</table>'
   +'<h2>Who may hear it</h2>'+(who?'<ul class="who">'+who+'</ul>':'<p>No one is listed yet.</p>')
   +'<h2>Technical record</h2><pre>Recording fingerprint (SHA-256): '+esc(S.fp||'no recording on this device')+'\n'+(S.editedFp?'Edited interview fingerprint (SHA-256): '+esc(S.editedFp)+'\n':'')+tech+esc(st)+'</pre>'
-  +'<p class="k stamp">BOOTH LIGHT BUILD 243 \u00b7 Process Consent record</p></body></html>';
+  +'<p class="k stamp">BOOTH LIGHT BUILD 244 \u00b7 Process Consent record</p></body></html>';
  if(window.__bl233only){window.__bl233html=h;return;}
  var name='process-consent-record-'+(e?'episode-'+e.replace(/[^0-9A-Za-z-]/g,'')+'-':'')+today()+'.html';
  var a=document.createElement('a'),u=URL.createObjectURL(new Blob([h],{type:'text/html'}));a.href=u;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(function(){URL.revokeObjectURL(u);},4000);
@@ -17033,7 +17033,7 @@ function screen(){var n=st.scr;
  if(n===4)return window.bl230Form?window.bl230Form():'';
  if(n===5)return '\x3cdiv class="b207-ch">'+big('data-b207w="booth"',st.where==='booth','All in Booth Light')+big('data-b207w="outside"',st.where==='outside','All outside Booth Light','For example on paper or said out loud in the recording')+big('data-b207w="mix"',st.where==='mix','Some of each','You mark each step')+'\x3c/div>'+(appSteps()?'\x3cp class="b243-knows">Booth Light already knows the steps you did in it: they are marked for you below.\x3c/p>':'')+(st.where==='mix'||st.where==='outside'?'\x3cp class="b207-small">For a step done outside Booth Light you can add proof: a photo of a signed form, a scan, a PDF, an email screenshot. Or write how, for example “said on the recording at 2:15”. Proof is optional: you can go on without it.\x3c/p>\x3cdiv id="o199-steps" class="b207-steps">'+stepRows()+'\x3c/div>':'');
  return '\x3cdiv id="o199-out" aria-live="polite">\x3c/div>';}
-function draw(){if(!ov)return;var n=st.scr;
+function drawOld(){if(!ov)return;var n=st.scr;
  ov.classList.toggle('b207-later',n>1);
  ov.innerHTML='\x3cdiv class="b203-hd">\x3cdiv class="b203-hi">\x3cdiv class="o199-top">\x3cbutton type="button" class="o199-b o199-back" data-o199="close">← Back to Booth Light\x3c/button>\x3c/div>'
  +'\x3ch2 class="o199-h">Hand in my work\x3c/h2>\x3cp class="o199-lede">Six short questions. At the end you get one sealed file for your instructor.\x3c/p>\x3c/div>\x3c/div>'
@@ -17043,20 +17043,44 @@ function draw(){if(!ov)return;var n=st.scr;
  +'\x3cdiv class="b207-nav">'+(n>1&&!(n===6&&st.made)?'\x3cbutton type="button" class="b207-bk" data-b207="back">← Back\x3c/button>':'\x3cspan>\x3c/span>')
  +(n===5?'\x3cbutton type="button" class="b207-nx" data-b207="make">Make my hand-in file →\x3c/button>':n===6?(st.made?'\x3cbutton type="button" class="b207-nx" data-o199="close">Done\x3c/button>':''):'\x3cbutton type="button" class="b207-nx" data-b207="next">Next →\x3c/button>')+'\x3c/div>\x3c/section>'
  +'\x3cp class="o199-stamp">'+stamp()+'\x3c/p>\x3c/div>';
- var ii=ov.querySelector('#o199-int');if(ii)ii.oninput=function(){st.int=ii.value;};
+ wire();}
+function wire(){var n=st.scr;var ii=ov.querySelector('#o199-int');if(ii)ii.oninput=function(){st.int=ii.value;};
  var au=ov.querySelector('#b202-aud');if(au)au.onchange=function(e){[].forEach.call(e.target.files,addAud);e.target.value='';st.made=null;st.err='';box();};
  var ex=ov.querySelector('#b202-ex');if(ex)ex.onchange=function(e){[].forEach.call(e.target.files,function(f){if(isAudio(f)&&st.mode==='file')addAud(f);else st.extras.push(f);});e.target.value='';st.made=null;box();};
  [].forEach.call(ov.querySelectorAll('[data-b207u]'),function(d){d.onchange=d.oninput=function(){st.people[+d.dataset.b207u].until=d.value;st.err='';};});
  [].forEach.call(ov.querySelectorAll('[data-b243p]'),function(f){f.onchange=function(e){var i=+f.dataset.b243p,v=st.steps[i];v.proofs=v.proofs||[];[].forEach.call(e.target.files,function(x){var nf=new File([x],'proof-step-'+(i+1)+'-'+x.name,{type:x.type||''});st.extras.push(nf);v.proofs.push(x.name);});e.target.value='';st.made=null;draw();};});
  var au2=ov.querySelector('#b209-au');if(au2)au2.onchange=au2.oninput=function(){st.author.until=au2.value;st.err='';};
  if(n===6&&st.made)showMade();}
+/* BUILD 244: Hand in my work on one page, in the look of the step screens. Each part is a coloured panel with big buttons;
+   a "Then do" panel holds the one button that makes the sealed file and the ways to send it. */
+var SECT=[[1,'#FF6B9E','What are you handing in?'],[2,'#5CE8F5',''],[3,'#FFD60A','Who may hear it?'],[4,'#B6F23C','Podcast Details'],[5,'#B56CFF','Where did you do the 8 consent steps?']];
+function sec2(){return st.mode==='booth'?'Anything else to add?':st.mode==='file'?'Pick the recording':st.mode==='files'?'Add your files':'Anything else to add?';}
+function packing(){var S=window.__BL&&window.__BL.S,rows=[];
+ rows.push(st.mode==='booth'?['ok','Final cut from Booth Light']:st.mode==='file'?(st.auds.length?['ok','Audio: '+st.auds.length+' file'+(st.auds.length>1?'s':'')]:['todo','Audio: pick the recording']):st.mode==='played'?['ok','No audio: played to your instructor']:st.mode==='files'?(st.extras.length?['ok','Files: '+st.extras.length]:['todo','Files: add them']):['todo','Choose what you are handing in']);
+ var nb=st.steps.filter(function(x){return x.where;}).length;rows.push(nb===8?['ok','Process Consent record: all 8 steps marked']:['todo','Process Consent record: '+nb+' of 8 steps marked']);
+ var who=st.mode==='files'&&st.owner==='mine'?(st.author.lv?['ok','Who may read it: chosen']:['todo','Who may read it']):(st.people.length&&st.people.every(function(x){return x.lv;})?['ok','Who may hear it: '+st.people.map(function(x){return x.code||'storyteller';}).join(', ')]:['todo','Who may hear it']);rows.push(who);
+ var d=window.bl230Get?window.bl230Get():null;rows.push(d&&(d.title||d.logline)?['ok','Podcast Details']:['opt','Podcast Details (fill in if you can)']);
+ return '\x3cul class="b244-pack">'+rows.map(function(r){return '\x3cli class="b244-'+r[0]+'">\x3cspan>'+(r[0]==='ok'?'✓':r[0]==='opt'?'○':'•')+'\x3c/span>'+esc(r[1])+'\x3c/li>';}).join('')+'\x3c/ul>';}
+function draw(){if(!ov)return;var n=st.scr;ov.classList.add('b244');ov.classList.add('b207-later');
+ var top='\x3cdiv class="b244-top">\x3cbutton type="button" class="o199-b o199-back" data-o199="close">← Back to Booth Light\x3c/button>\x3ch2 class="o199-h" tabindex="-1">Hand in my work\x3c/h2>\x3cp class="b244-lede">One sealed file with everything: your audio, your files and your Process Consent record. Booth Light fills in what it already knows.\x3c/p>\x3c/div>';
+ if(n===6){ov.innerHTML=top+'\x3cdiv class="b244-in">\x3csection class="b244-p" style="--c:#7CCB8B">\x3cspan class="b244-tag">Your hand-in is ready\x3c/span>\x3cdiv id="o199-out" aria-live="polite">\x3c/div>'
+   +(st.err?'\x3cp class="b207-err" role="alert">'+esc(st.err)+'\x3c/p>':'')+'\x3cdiv class="b207-nav">'+(st.made?'\x3cbutton type="button" class="b207-bk" data-b207="back">← Change something\x3c/button>\x3cbutton type="button" class="b207-nx" data-o199="close">Done\x3c/button>':'\x3cspan>\x3c/span>')+'\x3c/div>\x3c/section>\x3cp class="o199-stamp">'+stamp()+'\x3c/p>\x3c/div>';wire();return;}
+ var keep=st.scr,body='';
+ SECT.forEach(function(x){if(x[0]!==1&&!st.mode)return;st.scr=x[0];var h=screen();if(!h)return;var t=x[0]===2?sec2():(x[0]===3&&st.mode==='files')?(st.owner==='mine'?'Who may read it?':'Whose work is it, and who may read it?'):x[2];
+  body+='\x3csection class="b244-p" id="b244-s'+x[0]+'" style="--c:'+x[1]+'">\x3cspan class="b244-tag">'+t+'\x3c/span>'+h+'\x3c/section>';});
+ st.scr=keep>5?5:keep;
+ var then='\x3caside class="b244-then">\x3cp class="b244-tt">Then do\x3c/p>'+packing()+(st.err?'\x3cp class="b207-err" role="alert">'+esc(st.err)+'\x3c/p>':'')
+  +'\x3cbutton type="button" class="b244-make" data-b207="make">Make my hand-in file\x3c/button>\x3cp class="b244-small">It saves one sealed file to this device’s Downloads. Only your instructor’s Mac can open it.\x3c/p>'
+  +'\x3cp class="b244-tt b244-tt2">Then send it\x3c/p>'+ways()+'\x3c/aside>';
+ ov.innerHTML=top+'\x3cdiv class="b244-in">\x3cdiv class="b244-grid">\x3cdiv class="b244-main">'+body+'\x3c/div>'+then+'\x3c/div>\x3cp class="o199-stamp">'+stamp()+'\x3c/p>\x3c/div>';
+ wire();}
 function addAud(f){var a={f:f,url:URL.createObjectURL(f),dur:0,plays:null};st.auds.push(a);
  var x=new Audio();x.preload='metadata';x.onloadedmetadata=function(){a.dur=isFinite(x.duration)?x.duration:0;a.plays=true;box();};x.onerror=function(){a.plays=false;box();};x.src=a.url;}
 function box(){if(!ov)return;var b=ov.querySelector('#o199-fbox');if(b)b.innerHTML=audBox();var e=ov.querySelector('#b202-exbox');if(e)e.innerHTML=exBox();var z=ov.querySelector('#b202-sz');if(z)z.innerHTML=sizeLine();}
 function hasCut(){var S=window.__BL&&window.__BL.S;return !!(S&&(S.fp||S.editedFp));}
 function appSteps(){return st.steps.some(function(x){return x.app;});}
 function prefill(){if(st.pre)return;st.pre=true;var S=window.__BL&&window.__BL.S,C=window.blConsent;
- if(C&&C.state)st.steps.forEach(function(x,i){try{var t=String((C.state(i+1)||[])[0]||'');if(t&&!/^Not recorded yet/i.test(t)){x.app=t;x.appWhere=/outside Booth Light/i.test(t)?'outside':'booth';}}catch(e){}});
+ if(C&&C.state)st.steps.forEach(function(x,i){try{var t=String((C.state(i+1)||[])[0]||'');if(t&&!/^Not /i.test(t)){x.app=t;x.appWhere=/outside Booth Light/i.test(t)?'outside':'booth';}}catch(e){}});
  var V=(S&&S.voices)||[];V=V.filter(function(v){return v&&(v.code||v.level)&&!v.withdrawn&&String(v.role||'').toLowerCase()!=='interviewer';});
  if(V.length&&st.people.length===1&&!st.people[0].code&&!st.people[0].lv)st.people=V.map(function(v){return {code:v.code||'',lv:+v.level||0,until:v.until||'',h1:v.codeHash||'',h2:v.backupHash||''};});
  if(appSteps()&&!st.where){var all=st.steps.every(function(x){return x.app&&x.appWhere==='booth';});st.where=all?'booth':'mix';st.steps.forEach(function(x){x.where=all?'booth':(x.app?x.appWhere:'');});}
@@ -17077,7 +17101,7 @@ function check(n){
    if((p.lv===3||p.lv===4)&&today()>p.until)return 'The day for '+nm+' has already passed. Choose a later day.';}}
  if(n===5&&!st.where)return 'Choose where you did the 8 steps.';
  return '';}
-function go(n){st.err='';st.scr=n;draw();ov.scrollTop=0;var s=ov.querySelector('.o199-sec');if(s)s.scrollIntoView({block:'start'});}
+function go(n){st.err='';st.scr=n;draw();ov.scrollTop=0;}
 function click(e){var b=e.target.closest('button');if(!b)return;
  if(b.dataset.b209o){st.owner=b.dataset.b209o;st.err='';draw();return;}
  if(b.dataset.b209a){st.author.lv=+b.dataset.b209a;st.err='';draw();return;}
@@ -17091,8 +17115,8 @@ function click(e){var b=e.target.closest('button');if(!b)return;
  if(b.dataset.o199x){st.people.splice(+b.dataset.o199x,1);draw();return;}
  var g=b.dataset.b207;
  if(g==='back'){go(Math.max(1,st.scr-1));return;}
- if(g==='next'||g==='make'){var why=check(st.scr);if(why){st.err=why;draw();var x=ov.querySelector('.b207-err');if(x)x.scrollIntoView({block:'center'});return;}
-  if(g==='make'){for(var q=1;5>=q;q++){var w=check(q);if(w){st.err=w;go(q);st.err=w;draw();return;}}st.made=null;go(6);make();return;}
+ if(g==='next'||g==='make'){var why=g==='make'?'':check(st.scr);if(why){st.err=why;draw();var x=ov.querySelector('.b207-err');if(x)x.scrollIntoView({block:'center'});return;}
+  if(g==='make'){for(var q=1;5>=q;q++){var w=check(q);if(w){st.err=w;st.scr=5;draw();var tg=ov.querySelector('#b244-s'+(q===2&&st.mode==='file'?1:q));if(tg)tg.scrollIntoView({block:'start',behavior:'smooth'});return;}}st.made=null;go(6);make();return;}
   go(st.scr+1);return;}
  var a=b.dataset.o199;if(a==='close')close();else if(a==='add'){st.people.push({code:'',lv:0});ov.querySelector('#o199-ppl').innerHTML=peopleRows();}
  else if(a&&a.indexOf('page')===0)page(+a.slice(4));}
@@ -17216,7 +17240,7 @@ var SW={};try{SW=JSON.parse((document.getElementById('bl-switches')||{}).textCon
 function mine(){return document.documentElement.classList.contains('bl-mine');}
 function allowed(){return mine()||SW.outside!==false;}
 function pill(){if(!allowed())return;var r=document.querySelector('#bl126-nav .bl128-row2');if(!r||r.querySelector('.b201-hi'))return;
- var b=document.createElement('button');b.type='button';b.className='bl128-s b201-hi';b.style.setProperty('--k','#FF6B5E');b.textContent='⬆ Hand in my recording';
+ var b=document.createElement('button');b.type='button';b.className='bl128-s b201-hi';b.style.setProperty('--k','#FF6B5E');b.textContent='⬆ Hand in my work';
  b.addEventListener('click',function(){if(window.blOutside)window.blOutside();});
  var w=r.querySelector('.bl158-w');if(w&&w.nextSibling)r.insertBefore(b,w.nextSibling);else r.appendChild(b);}
 function route(){return;var o=document.getElementById('bl199-out');if(!o||o.hidden)return;var l=o.querySelector('.o199-lede');if(!l||o.querySelector('.b201-rt'))return;
@@ -18573,5 +18597,61 @@ html body #bl199-out #o199-out .b207-ways>div b{font-size:18px !important;margin
 html body #bl199-out #o199-out .b207-ways>div span{font-size:15px !important}
 html body #bl199-out .o199-cd{padding:10px 14px !important}
 html body #bl199-out .o199-code{font-size:18px !important}</style><script id="bl-243">/* BUILD 243: step 6 hands in through Hand in my work (one hand-in file for every case) */
-document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest('[data-b133="handin"]');if(!b||!window.blHandInBooth)return;e.preventDefault();e.stopImmediatePropagation();window.blHandInBooth();},true);</script></body>
+document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest('[data-b133="handin"]');if(!b||!window.blHandInBooth)return;e.preventDefault();e.stopImmediatePropagation();window.blHandInBooth();},true);</script><style id="bl-244-css">/* BUILD 244: Hand in my work on one page, in the look of the step screens */
+html body #bl199-out.b244{background:#070C22 !important}
+html body #bl199-out .b244-top{max-width:1100px;margin:0 auto;padding:18px 18px 6px;text-align:center}
+html body #bl199-out .b244-top .o199-back{float:left}
+html body #bl199-out .b244-top .o199-h{clear:both;margin:10px 0 6px !important;font:700 52px/1.05 Georgia,serif !important;color:#FFD60A !important}
+html body #bl199-out .b244-lede{margin:0 auto 6px;max-width:680px;color:#FFF6E4;font:600 19px/1.45 Helvetica,Arial,sans-serif}
+html body #bl199-out .b244-in{max-width:1100px;margin:0 auto;padding:10px 18px 50px}
+html body #bl199-out .b244-grid{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:20px;align-items:start}
+html body #bl199-out .b244-main{display:flex;flex-direction:column;gap:16px}
+html body #bl199-out .b244-p{background:var(--c);border-radius:28px;padding:18px 20px 20px;color:#14183A;display:flex;flex-direction:column;gap:10px;scroll-margin-top:14px}
+html body #bl199-out .b244-tag{align-self:flex-start;background:#2A1A4A;color:#FFD9A0;border-radius:999px;padding:7px 18px;font:900 15px Helvetica,Arial,sans-serif;letter-spacing:.1em;text-transform:uppercase}
+html body #bl199-out .b244-p .b207-ch{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px}
+html body #bl199-out .b244-p .b207-c{background:#14183A !important;color:#FFF6E4 !important;border:0 !important;border-radius:26px !important;padding:14px 18px !important;text-align:left;min-height:0 !important;box-shadow:none !important}
+html body #bl199-out .b244-p .b207-c b{color:var(--c) !important;font-size:19px !important}
+html body #bl199-out .b244-p .b207-c span{color:#FFF6E4 !important;font-size:15px !important;opacity:.9}
+html body #bl199-out .b244-p .b207-c.on{box-shadow:0 0 0 5px #FFF6E4 !important}
+html body #bl199-out .b244-p .b207-c.on b::before{content:"✓ "}
+html body #bl199-out .b244-p .b207-small,html body #bl199-out .b244-p .b207-q3{color:#14183A;font-size:16px;margin:0}
+html body #bl199-out .b244-p label.b207-big{display:inline-block;background:#14183A;color:#FFD60A;border-radius:999px;padding:12px 22px;font:800 18px Helvetica,Arial,sans-serif;cursor:pointer;margin:0;align-self:flex-start}
+html body #bl199-out .b244-p .b207-int,html body #bl199-out .b244-p label{color:#14183A}
+html body #bl199-out .b244-p .b207-pp,html body #bl199-out .b244-p .bl230-f,html body #bl199-out .b244-p .o199-st,html body #bl199-out .b244-p .b202-ex,html body #bl199-out .b244-p .b207-fl{background:#fff !important;border-radius:20px !important}
+html body #bl199-out .b244-p .b207-add{background:#14183A;color:#FFD60A;border:0;border-radius:999px;padding:10px 20px;font:800 16px Helvetica,Arial,sans-serif;align-self:flex-start;cursor:pointer}
+html body #bl199-out .b244-p .b243-knows{background:#fff !important}
+html body #bl199-out .b244-then{position:sticky;top:14px;background:#14183A;border:4px solid #FF6B9E;border-radius:28px;padding:18px;color:#FFF6E4;display:flex;flex-direction:column;gap:10px}
+html body #bl199-out .b244-tt{margin:0;color:#FF6B9E;font:900 15px Helvetica,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase}
+html body #bl199-out .b244-tt2{margin-top:8px}
+html body #bl199-out .b244-pack{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:6px;font:600 16px/1.35 Helvetica,Arial,sans-serif}
+html body #bl199-out .b244-pack li{display:flex;gap:10px;align-items:flex-start}
+html body #bl199-out .b244-pack li span{flex:none;width:24px;height:24px;border-radius:50%;display:grid;place-items:center;font-size:14px;font-weight:900}
+html body #bl199-out .b244-ok span{background:#5BC37F;color:#14183A}
+html body #bl199-out .b244-todo span{background:#FFD60A;color:#14183A}
+html body #bl199-out .b244-opt span{background:transparent;border:2px solid #FFF6E4}
+html body #bl199-out .b244-make{background:#FF6B9E;color:#14183A;border:0;border-radius:999px;padding:18px 20px;font:800 22px Helvetica,Arial,sans-serif;cursor:pointer;margin-top:6px}
+html body #bl199-out .b244-make:hover{background:#FF8FB5}
+html body #bl199-out .b244-small{margin:0;font-size:14px;opacity:.85}
+html body #bl199-out .b244-then .b207-ways{display:flex !important;flex-direction:column;gap:6px !important}
+html body #bl199-out .b244-then .b207-ways>div{background:#fff !important;color:#14183A;border-radius:16px !important;padding:10px 14px !important;border:3px solid #FFF6E4 !important;box-shadow:none !important;min-height:0 !important}
+html body #bl199-out .b244-then .b207-ways>div::before{display:none !important}
+html body #bl199-out .b244-then .b207-ways b{font-size:16px !important;display:block;margin:0 0 2px}
+html body #bl199-out .b244-then .b207-ways span{font-size:13px !important;line-height:1.35 !important;display:block}
+html body #bl199-out .b244-p #o199-steps{gap:10px !important}
+html body #bl199-out .b244-p .o199-st{padding:10px 12px !important;border-width:3px !important;border-left-width:10px !important}
+html body #bl199-out .b244-p .o199-sn{font-size:17px !important;gap:8px !important}
+html body #bl199-out .b244-p .o199-num{width:30px !important;height:30px !important;font-size:15px}
+html body #bl199-out .b244-p .o199-wh{gap:6px !important;margin-top:6px}
+html body #bl199-out .b244-p .o199-w{min-height:36px !important;padding:5px 14px !important;font-size:14px !important;border-width:2px !important}
+html body #bl199-out .b244-p .o199-how{font-size:14px !important;padding:8px 10px !important;margin-top:8px !important}
+html body #bl199-out .b244-p .b243-proof{font-size:13px;padding:6px 12px}
+html body #bl199-out .b244-then .b207-err{background:#FDE3E1;color:#8E1B12;border-radius:14px;padding:10px 12px;margin:0;font-weight:800}
+html body #bl199-out .b244 .o199-stamp,html body #bl199-out .o199-stamp{color:#FFF6E4 !important;opacity:.7;text-align:center}
+html body #bl199-out .b244-in #o199-out{color:#14183A}
+@media (max-width:860px){html body #bl199-out .b244-grid{grid-template-columns:1fr}html body #bl199-out .b244-then{position:static}html body #bl199-out .b244-top .o199-h{font-size:40px !important}}
+@media (min-width:1400px){html body #bl199-out .b244-top,html body #bl199-out .b244-in{zoom:1.1}}
+@media (min-width:1800px){html body #bl199-out .b244-top,html body #bl199-out .b244-in{zoom:1.3}}
+@media (min-width:2200px){html body #bl199-out .b244-top,html body #bl199-out .b244-in{zoom:1.5}}
+@media (min-width:2800px){html body #bl199-out .b244-top,html body #bl199-out .b244-in{zoom:1.8}}
+@media (min-width:3400px){html body #bl199-out .b244-top,html body #bl199-out .b244-in{zoom:2.1}}</style></body>
 </html>
