@@ -6,7 +6,7 @@
 <meta name="referrer" content="no-referrer">
 <meta name="sovereign-tools-signature" content="v1; signer=ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAILiYKUU4iJibHxck0hW2UvgIlGBuVbew6boumX7DGiW3 sovereign-tools; namespace=sovereign-tools; sig=U1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAguJgpRTiImJsfFyTSFbZS+AiUYG5Vt7Dpui6ZfsMaJbcAAAAPc292ZXJlaWduLXRvb2xzAAAAAAAAAAZzaGE1MTIAAABTAAAAC3NzaC1lZDI1NTE5AAAAQCMmieQpLPCbizvN/4t919Lv9S/Hq1ZV40sWPySFnai/z0BdWiF0yI7D1oqYurwGA2befxaGyT7okIUulaI/QQE=">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' data: blob:; font-src 'self' data:; connect-src 'self' data: blob: https://academicfreedom.github.io http://127.0.0.1:* http://localhost:* http://*:8971 http://*:8972; worker-src 'self'; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
-<title>Booth Light · BUILD 244</title>
+<title>Booth Light · BUILD 245</title>
 <script id="bl133-tabs">(function(){
  /* BUILD 135: one working tab per device, and the person chooses which. A second tab pauses itself; "Use this tab instead"
     hands Booth Light to that tab, and the tab that had it pauses itself (it first stops and saves a recording in progress).
@@ -41,7 +41,7 @@
 })();
 </script>
 <script id="bl-phone">window.BL_PHONE_URL="https://academicfreedom.github.io/booth-light/";</script>
-<!-- BOOTH LIGHT BUILD 244 · 2026-12-05 · one file · network: asks GitHub for the withdrawn list only when this device holds a class episode; the New Season archive buttons contact the archive address typed there · sound is written to this browser's storage on disk as it arrives · nonce: booth-light-02-2026-10-22-a -->
+<!-- BOOTH LIGHT BUILD 245 · 2026-12-05 · one file · network: asks GitHub for the withdrawn list only when this device holds a class episode; the New Season archive buttons contact the archive address typed there · sound is written to this browser's storage on disk as it arrives · nonce: booth-light-02-2026-10-22-a -->
 <style>
 :root{--cream:#F6F0E2;--paper:#FFFFFF;--ink:#14110E;--grey:#5E5951;--rule:#CFC6B2;--verm:#C4402E;--verm2:#F7DED8;--amber:#E8A33D;--amber2:#FBEBCE;--teal:#1F6F63;--teal2:#D6EAE6;--violet:#6A4C93;--violet2:#E7DFF1;--green:#3B7A4B;--green2:#DDEBDF;--blue:#2B4A7A;--blue2:#DEE5F0;--yellow:#F6C76A}
 *{box-sizing:border-box}
@@ -1745,7 +1745,7 @@ html.night:not(.ez) body .bl128-ttl .bl128-tag .bl154-c{color:#FF4DDB}
 <text x="568.0" y="387.6" textLength="430" lengthAdjust="spacing" style="font-family: Helvetica, Arial, sans-serif; font-size: 24px; fill: #E8362A">RECORDER · ROOM · ARCHIVE</text>
 </svg><div class="f75"><!-- FACTS v75 --><span class="f75-i"><b class="f75-r">Records</b> up to 2 hours, saved to this device every 5 seconds</span><span class="f75-i"><b class="f75-c">Cuts</b> you edit a copy; your original file never changes</span><span class="f75-i"><b class="f75-k">Keeps</b> on this device, only if Keep my work is ON</span><span class="f75-i"><b class="f75-s">Sends</b> nothing over the internet</span></div></div><div class="bl-facts"><!-- FACTS v34 -->
 
-<div class="mono topline tl-chips"><!-- TOPLINE CHIPS v41 --><span class="tl-c c1">BOOTH LIGHT</span><span class="tl-c c2">BUILD 244</span><span class="tl-c c3">FOR THE LISTENING ROOM</span><span id="hostline"></span></div>
+<div class="mono topline tl-chips"><!-- TOPLINE CHIPS v41 --><span class="tl-c c1">BOOTH LIGHT</span><span class="tl-c c2">BUILD 245</span><span class="tl-c c3">FOR THE LISTENING ROOM</span><span id="hostline"></span></div>
 </div><!-- EYES v6 -->
   <div class="perf"></div>
   <div class="band" style="padding-top:14px;padding-bottom:22px">
@@ -2957,7 +2957,7 @@ VM.prototype.run=function(d,mode){var R={deeper:0.78,higher:1.26,synthetic:0.7};
   this.ph+=(1-r)/W;if(this.ph>=1)this.ph-=1;if(this.ph<0)this.ph+=1;
   if(mode==='synthetic'){this.rp+=2*Math.PI*50/this.sr;if(this.rp>2*Math.PI)this.rp-=2*Math.PI;y=y*Math.sin(this.rp)*2;y=Math.round(y*128)/128;y=y<-1?-1:y>1?1:y;}
   out[i]=y;this.w=(this.w+1)%N;}return out;};
-/* nonce: bl102-ui-2026-11-02-v3t8 · BOOTH LIGHT BUILD 244 voices UI */
+/* nonce: bl102-ui-2026-11-02-v3t8 · BOOTH LIGHT BUILD 245 voices UI */
 (function(){
 var vmLive=null;
 window.blMaskReset=function(){vmLive=null;};
@@ -14889,7 +14889,7 @@ function saveRecord(){var e=epn(),now=new Date(),rows='',who='',tech='',S=B.S;
   +'<h2>The 8 steps</h2><table><tr><th>Step</th><th>What was asked</th><th>Answer, date and time</th></tr>'+rows+'</table>'
   +'<h2>Who may hear it</h2>'+(who?'<ul class="who">'+who+'</ul>':'<p>No one is listed yet.</p>')
   +'<h2>Technical record</h2><pre>Recording fingerprint (SHA-256): '+esc(S.fp||'no recording on this device')+'\n'+(S.editedFp?'Edited interview fingerprint (SHA-256): '+esc(S.editedFp)+'\n':'')+tech+esc(st)+'</pre>'
-  +'<p class="k stamp">BOOTH LIGHT BUILD 244 \u00b7 Process Consent record</p></body></html>';
+  +'<p class="k stamp">BOOTH LIGHT BUILD 245 \u00b7 Process Consent record</p></body></html>';
  if(window.__bl233only){window.__bl233html=h;return;}
  var name='process-consent-record-'+(e?'episode-'+e.replace(/[^0-9A-Za-z-]/g,'')+'-':'')+today()+'.html';
  var a=document.createElement('a'),u=URL.createObjectURL(new Blob([h],{type:'text/html'}));a.href=u;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(function(){URL.revokeObjectURL(u);},4000);
@@ -17147,8 +17147,8 @@ function showMade(){var m=st.made;if(!m)return;
  +'\x3cdiv class="b202-name">\x3cspan>Your codename\x3c/span>\x3cb>'+esc(m.cn)+'\x3c/b>\x3cp>Your instructor sees your hand-in under this name. Write it down.\x3c/p>\x3c/div>\x3c/div>'
  +'\x3cdiv class="b207-send">\x3cp class="b207-sh">Send the file to your instructor, one way:\x3c/p>'
  +ways()
- +(m.played?'\x3cp class="b207-small">This file holds no audio. Play the recording to your instructor yourself.\x3c/p>':m.filesOnly?'\x3cp class="b207-small">This file holds your written work and other files, and no audio.\x3c/p>':'')
- +'\x3cp class="b207-small">When your instructor tells you it is in the class archive, delete the file from your Downloads folder.\x3c/p>\x3c/div>'
+ +(m.played?(st.extras.some(isAudio)?'\x3cp class="b207-small">You chose: I played it to my instructor. The audio file you added is in the hand-in too.\x3c/p>':'\x3cp class="b207-small">You chose: I played it to my instructor. This file holds your consent record and choices. Play the recording to your instructor yourself.\x3c/p>'):m.filesOnly?'\x3cp class="b207-small">This file holds your written work and other files, and no audio.\x3c/p>':'')
+ +'\x3cp class="b207-small">At the end of the quarter, delete the file from your Downloads.\x3c/p>\x3c/div>'
  +(m.mine?'\x3cdiv class="o199-codes">\x3cp class="o199-ch">Last step: save your own erase code\x3c/p>\x3cp>With it you can delete your work from the class archive at any time: type it in Erase my story on the archive page. Your hand-in holds only a fingerprint of the code, which cannot be turned back into the code.\x3c/p>':'\x3cdiv class="o199-codes">\x3cp class="o199-ch">Last step: give each storyteller their erase code\x3c/p>\x3cp>Save each code page and give it only to that storyteller (AirDrop, print it, or show this screen). Your hand-in holds only a fingerprint of each code, which cannot be turned back into the code.\x3c/p>');
  m.ppl.forEach(function(p,i){if(p.keep){h+='\x3cdiv class="o199-cd">\x3cp class="o199-cn">'+esc(p.code)+'\x3c/p>\x3cp>Already has their erase code from Booth Light (their Final Cut receipt). Nothing new to give.\x3c/p>\x3c/div>';return;}h+='\x3cdiv class="o199-cd">\x3cp class="o199-cn">'+esc(p.code)+'\x3c/p>\x3cp>Erase code \x3cspan class="o199-code">'+esc(p.c1)+'\x3c/span>\x3c/p>\x3cp>Backup code \x3cspan class="o199-code o199-c2">'+esc(p.c2)+'\x3c/span>\x3c/p>'+(p.rq?'\x3cp>Request code \x3cspan class="o199-code o199-c3">'+esc(p.rq)+'\x3c/span>\x3c/p>':'')
   +'\x3cbutton type="button" class="o199-b o199-pg" data-o199="page'+i+'">Save '+esc(p.code)+'’s code page\x3c/button>\x3c/div>';});
@@ -18653,5 +18653,13 @@ html body #bl199-out .b244-in #o199-out{color:#14183A}
 @media (min-width:1800px){html body #bl199-out .b244-top,html body #bl199-out .b244-in{zoom:1.3}}
 @media (min-width:2200px){html body #bl199-out .b244-top,html body #bl199-out .b244-in{zoom:1.5}}
 @media (min-width:2800px){html body #bl199-out .b244-top,html body #bl199-out .b244-in{zoom:1.8}}
-@media (min-width:3400px){html body #bl199-out .b244-top,html body #bl199-out .b244-in{zoom:2.1}}</style></body>
+@media (min-width:3400px){html body #bl199-out .b244-top,html body #bl199-out .b244-in{zoom:2.1}}</style><style id="bl-245-css">/* BUILD 245: the "Your hand-in is ready" boxes at a middle size */
+html body #bl199-out #o199-out .b207-ways{display:grid !important;grid-template-columns:repeat(auto-fit,minmax(230px,1fr)) !important;gap:8px !important}
+html body #bl199-out #o199-out .b207-ways>div{padding:9px 12px 9px 52px !important;border-width:3px !important;border-radius:14px !important;box-shadow:none !important;min-height:0 !important}
+html body #bl199-out #o199-out .b207-ways>div::before{left:10px !important;top:10px !important;margin-top:0 !important;width:30px !important;height:30px !important;font-size:16px !important}
+html body #bl199-out #o199-out .b207-ways>div b{font-size:16px !important;margin:0 0 2px !important}
+html body #bl199-out #o199-out .b207-ways>div span{font-size:14px !important;line-height:1.35 !important}
+html body #bl199-out #o199-out .b207-send .b207-small{font-size:15px !important;padding:8px 12px !important;margin:6px 0 0 !important}
+html body #bl199-out #o199-out .b207-send .b207-small::before{flex-basis:22px !important;height:22px !important;font-size:13px !important}
+html body #bl199-out #o199-out .b207-sh{font-size:20px !important}</style></body>
 </html>
