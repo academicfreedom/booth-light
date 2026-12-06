@@ -6,7 +6,7 @@
 <meta name="referrer" content="no-referrer">
 <meta name="sovereign-tools-signature" content="v1; signer=ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAILiYKUU4iJibHxck0hW2UvgIlGBuVbew6boumX7DGiW3 sovereign-tools; namespace=sovereign-tools; sig=U1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAguJgpRTiImJsfFyTSFbZS+AiUYG5Vt7Dpui6ZfsMaJbcAAAAPc292ZXJlaWduLXRvb2xzAAAAAAAAAAZzaGE1MTIAAABTAAAAC3NzaC1lZDI1NTE5AAAAQCMmieQpLPCbizvN/4t919Lv9S/Hq1ZV40sWPySFnai/z0BdWiF0yI7D1oqYurwGA2befxaGyT7okIUulaI/QQE=">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' data: blob:; font-src 'self' data:; connect-src 'self' data: blob: https://academicfreedom.github.io http://127.0.0.1:* http://localhost:* http://*:8971 http://*:8972; worker-src 'self'; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
-<title>Booth Light · BUILD 236</title>
+<title>Booth Light · BUILD 237</title>
 <script id="bl133-tabs">(function(){
  /* BUILD 135: one working tab per device, and the person chooses which. A second tab pauses itself; "Use this tab instead"
     hands Booth Light to that tab, and the tab that had it pauses itself (it first stops and saves a recording in progress).
@@ -41,7 +41,7 @@
 })();
 </script>
 <script id="bl-phone">window.BL_PHONE_URL="https://academicfreedom.github.io/booth-light/";</script>
-<!-- BOOTH LIGHT BUILD 236 · 2026-12-05 · one file · network: asks GitHub for the withdrawn list only when this device holds a class episode; the New Season archive buttons contact the archive address typed there · sound is written to this browser's storage on disk as it arrives · nonce: booth-light-02-2026-10-22-a -->
+<!-- BOOTH LIGHT BUILD 237 · 2026-12-05 · one file · network: asks GitHub for the withdrawn list only when this device holds a class episode; the New Season archive buttons contact the archive address typed there · sound is written to this browser's storage on disk as it arrives · nonce: booth-light-02-2026-10-22-a -->
 <style>
 :root{--cream:#F6F0E2;--paper:#FFFFFF;--ink:#14110E;--grey:#5E5951;--rule:#CFC6B2;--verm:#C4402E;--verm2:#F7DED8;--amber:#E8A33D;--amber2:#FBEBCE;--teal:#1F6F63;--teal2:#D6EAE6;--violet:#6A4C93;--violet2:#E7DFF1;--green:#3B7A4B;--green2:#DDEBDF;--blue:#2B4A7A;--blue2:#DEE5F0;--yellow:#F6C76A}
 *{box-sizing:border-box}
@@ -1745,7 +1745,7 @@ html.night:not(.ez) body .bl128-ttl .bl128-tag .bl154-c{color:#FF4DDB}
 <text x="568.0" y="387.6" textLength="430" lengthAdjust="spacing" style="font-family: Helvetica, Arial, sans-serif; font-size: 24px; fill: #E8362A">RECORDER · ROOM · ARCHIVE</text>
 </svg><div class="f75"><!-- FACTS v75 --><span class="f75-i"><b class="f75-r">Records</b> up to 2 hours, saved to this device every 5 seconds</span><span class="f75-i"><b class="f75-c">Cuts</b> you edit a copy; your original file never changes</span><span class="f75-i"><b class="f75-k">Keeps</b> on this device, only if Keep my work is ON</span><span class="f75-i"><b class="f75-s">Sends</b> nothing over the internet</span></div></div><div class="bl-facts"><!-- FACTS v34 -->
 
-<div class="mono topline tl-chips"><!-- TOPLINE CHIPS v41 --><span class="tl-c c1">BOOTH LIGHT</span><span class="tl-c c2">BUILD 236</span><span class="tl-c c3">FOR THE LISTENING ROOM</span><span id="hostline"></span></div>
+<div class="mono topline tl-chips"><!-- TOPLINE CHIPS v41 --><span class="tl-c c1">BOOTH LIGHT</span><span class="tl-c c2">BUILD 237</span><span class="tl-c c3">FOR THE LISTENING ROOM</span><span id="hostline"></span></div>
 </div><!-- EYES v6 -->
   <div class="perf"></div>
   <div class="band" style="padding-top:14px;padding-bottom:22px">
@@ -2957,7 +2957,7 @@ VM.prototype.run=function(d,mode){var R={deeper:0.78,higher:1.26,synthetic:0.7};
   this.ph+=(1-r)/W;if(this.ph>=1)this.ph-=1;if(this.ph<0)this.ph+=1;
   if(mode==='synthetic'){this.rp+=2*Math.PI*50/this.sr;if(this.rp>2*Math.PI)this.rp-=2*Math.PI;y=y*Math.sin(this.rp)*2;y=Math.round(y*128)/128;y=y<-1?-1:y>1?1:y;}
   out[i]=y;this.w=(this.w+1)%N;}return out;};
-/* nonce: bl102-ui-2026-11-02-v3t8 · BOOTH LIGHT BUILD 236 voices UI */
+/* nonce: bl102-ui-2026-11-02-v3t8 · BOOTH LIGHT BUILD 237 voices UI */
 (function(){
 var vmLive=null;
 window.blMaskReset=function(){vmLive=null;};
@@ -14889,7 +14889,7 @@ function saveRecord(){var e=epn(),now=new Date(),rows='',who='',tech='',S=B.S;
   +'<h2>The 8 steps</h2><table><tr><th>Step</th><th>What was asked</th><th>Answer, date and time</th></tr>'+rows+'</table>'
   +'<h2>Who may hear it</h2>'+(who?'<ul class="who">'+who+'</ul>':'<p>No one is listed yet.</p>')
   +'<h2>Technical record</h2><pre>Recording fingerprint (SHA-256): '+esc(S.fp||'no recording on this device')+'\n'+(S.editedFp?'Edited interview fingerprint (SHA-256): '+esc(S.editedFp)+'\n':'')+tech+esc(st)+'</pre>'
-  +'<p class="k stamp">BOOTH LIGHT BUILD 236 \u00b7 Process Consent record</p></body></html>';
+  +'<p class="k stamp">BOOTH LIGHT BUILD 237 \u00b7 Process Consent record</p></body></html>';
  if(window.__bl233only){window.__bl233html=h;return;}
  var name='process-consent-record-'+(e?'episode-'+e.replace(/[^0-9A-Za-z-]/g,'')+'-':'')+today()+'.html';
  var a=document.createElement('a'),u=URL.createObjectURL(new Blob([h],{type:'text/html'}));a.href=u;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(function(){URL.revokeObjectURL(u);},4000);
@@ -18316,5 +18316,86 @@ window.bl233Wiz=function(h){try{
  r+='\x3cdetails>\x3csummary>Technical record: erase-code fingerprints\x3c/summary>\x3cp>Each storyteller has two erase codes (a main one and a backup). These SHA-256 fingerprints let the class archive check a code when someone uses it. The codes themselves are not on this page.\x3c/p>\x3cpre>'+esc(fp)+(h.audio&&h.audio.sha256?'\n\nRecording fingerprint (SHA-256)\n  '+esc(h.audio.sha256):'')+'\x3c/pre>\x3c/details>';
  r+='\x3cp class="stamp">'+esc((/BUILD \d+/.exec(document.title)||['BOOTH LIGHT'])[0])+' · Process Consent record\x3c/p>\x3c/body>\x3c/html>';
  return r;}catch(e){return old?old(h):'';}};
+})();</script><style id="bl-237-css">/* BUILD 237: How to hand in your work, a map page (MAKE, FIND, SEND, DONE) */
+html body #bl237-map{position:fixed;inset:0;z-index:2147483000;background:#FBF4E4;overflow:auto;-webkit-overflow-scrolling:touch;color:#14183A;font:18px/1.45 Helvetica,Arial,sans-serif}
+html body #bl237-map[hidden]{display:none}
+html body #bl237-map .m-in{max-width:900px;margin:0 auto;padding:18px 18px 40px;display:flex;flex-direction:column;gap:14px}
+html body #bl237-map .m-back{align-self:flex-start;font:800 16px Helvetica,Arial,sans-serif;background:#14183A;color:#fff;border:0;border-radius:999px;padding:12px 20px;cursor:pointer}
+html body #bl237-map .m-hd{background:#14183A;color:#FFF6E4;border-radius:24px;padding:20px 22px 16px;border-bottom:10px solid #FFD60A;text-align:center}
+html body #bl237-map .m-hd h2{margin:0;font:700 40px/1.1 Georgia,serif;color:#FFD60A}
+html body #bl237-map .m-hd p{margin:8px 0 0;font-size:18px}
+html body #bl237-map .m-st{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:6px}
+html body #bl237-map .m-tag{border:3px solid #14183A;border-radius:999px;padding:4px 18px;font:700 24px Georgia,serif}
+html body #bl237-map .m-q{font-weight:800;font-size:18px}
+html body #bl237-map .m-two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+html body #bl237-map .m-send{display:grid;grid-template-columns:2fr 1fr;gap:14px}
+html body #bl237-map .m-lane{background:#fff;border:3px solid #14183A;border-radius:18px;overflow:hidden}
+html body #bl237-map .m-lh{border-bottom:3px solid #14183A;padding:9px 14px;font:700 19px/1.25 Georgia,serif}
+html body #bl237-map .m-lb{padding:12px 14px 14px;display:flex;flex-direction:column;gap:10px}
+html body #bl237-map .m-r{display:flex;gap:12px;align-items:flex-start}
+html body #bl237-map .m-r p{margin:2px 0 0;font-size:17px;line-height:1.4}
+html body #bl237-map .m-n{flex:none;width:30px;height:30px;border-radius:50%;border:2px solid #14183A;display:grid;place-items:center;font-weight:900;font-size:15px}
+html body #bl237-map a{color:#14183A;font-weight:800;text-decoration:underline;text-decoration-thickness:2px}
+html body #bl237-map .m-is{background:#E3F6EA;border:3px solid #1F8A4C;border-radius:18px;padding:12px 16px}
+html body #bl237-map .m-not{background:#FDE3E1;border:3px solid #C8321F;border-radius:18px;padding:12px 16px}
+html body #bl237-map .m-is b.h,html body #bl237-map .m-not b.h{display:block;font-size:18px;margin-bottom:4px}
+html body #bl237-map .m-is p,html body #bl237-map .m-not p{margin:0;font-size:17px;line-height:1.4;overflow-wrap:anywhere}
+html body #bl237-map .m-done{background:#5BC37F;border:3px solid #14183A;border-radius:18px;padding:12px 18px;display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+html body #bl237-map .m-done b.big{font:700 34px/1 Georgia,serif}
+html body #bl237-map .m-done p{margin:0;font-size:17px}
+html body #bl237-map .m-cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+html body #bl237-map .m-card{background:#fff;border:3px solid #14183A;border-radius:14px;overflow:hidden}
+html body #bl237-map .m-ch{border-bottom:3px solid #14183A;padding:5px 12px;font-size:13px;font-weight:900;letter-spacing:.1em;text-transform:uppercase}
+html body #bl237-map .m-card p{margin:0;padding:8px 12px 10px;font-size:15px;line-height:1.35}
+html body #bl237-map .m-stamp{font:12px Menlo,monospace;opacity:.7;text-align:center}
+html body #bl237-map .m-go{font:800 17px Helvetica,Arial,sans-serif;background:#FFD60A;color:#14183A;border:3px solid #14183A;border-radius:999px;padding:12px 22px;cursor:pointer;align-self:center}
+html body .b237-maplink{display:inline-block;margin:12px 0 16px;font:800 16px Helvetica,Arial,sans-serif;background:#14183A;color:#FFD60A !important;border:0;border-radius:999px;padding:11px 18px;cursor:pointer;text-decoration:none}
+@media (max-width:700px){html body #bl237-map .m-two,html body #bl237-map .m-send{grid-template-columns:1fr}html body #bl237-map .m-cards{grid-template-columns:repeat(2,minmax(0,1fr))}html body #bl237-map .m-hd h2{font-size:32px}}</style><script id="bl-237">/* BUILD 237: "How to hand in your work", a map page in the app: MAKE the sealed file (two lanes, the same two cards as
+   Hand in my work), FIND it in Downloads, SEND it (upload link when its switch is on, AirDrop or USB), DONE. Its address is
+   #how-to-hand-in. A "See the whole map" button sits under the title of Hand in my work. No upload address is written here:
+   the upload link comes in the instructor's email. */
+(function(){
+var SW={};try{SW=JSON.parse((document.getElementById('bl-switches')||{}).textContent||'{}');}catch(e){}
+function mine(){return document.documentElement.classList.contains('bl-mine');}
+function door(){return mine()||SW['route-door']===true;}
+var Y='#FFD60A',C='#F47361',B='#5CE8F5',P='#B56CFF';
+function r(k,c,h){return '\x3cdiv class="m-r">\x3cspan class="m-n" style="background:'+c+'">'+k+'\x3c/span>\x3cp>'+h+'\x3c/p>\x3c/div>';}
+function lane(c,q,rows){return '\x3cdiv class="m-lane">\x3cdiv class="m-lh" style="background:'+c+'">'+q+'\x3c/div>\x3cdiv class="m-lb">'+rows.join('')+'\x3c/div>\x3c/div>';}
+function st(w,c,q){return '\x3cdiv class="m-st">\x3cspan class="m-tag" style="background:'+c+'">'+w+'\x3c/span>\x3cspan class="m-q">'+q+'\x3c/span>\x3c/div>';}
+function card(c,h,t){return '\x3cdiv class="m-card">\x3cdiv class="m-ch" style="background:'+c+'">Oops\x3c/div>\x3cp>\x3cb>'+h+'\x3c/b>\x3cbr>'+t+'\x3c/p>\x3c/div>';}
+function html(){
+ var HI='\x3ca href="#hand-in" data-m="handin">Hand in my work\x3c/a>';
+ var s='\x3cdiv class="m-in">\x3cbutton type="button" class="m-back" data-m="close">← Back to Booth Light\x3c/button>'
+ +'\x3cheader class="m-hd">\x3ch2>Hand in your work\x3c/h2>\x3cp>\x3cb>MAKE\x3c/b> one sealed file in Booth Light → \x3cb>FIND\x3c/b> it in Downloads → \x3cb>SEND\x3c/b> it to your instructor.\x3c/p>\x3c/header>'
+ +st('1 · MAKE',Y,'your hand-in file in Booth Light. Which card fits you?')
+ +'\x3cdiv class="m-two">'+lane(Y,'Did you record in Booth Light?',[r('a',Y,'Open '+HI+' and press \x3ca href="#" data-m="step6">Go to step 6\x3c/a>.'),r('b',Y,'Your storyteller approves the final cut.'),r('c',Y,'Press \x3cb>Make the hand-in file\x3c/b>.')])
+ +lane(C,'Recorded with another app, or played it to your instructor?',[r('a',C,'Open '+HI+' and stay on that page.'),r('b',C,'Answer the short screens.'),r('c',C,'Press \x3cb>Make my hand-in file\x3c/b>.')])+'\x3c/div>'
+ +st('2 · FIND',B,'it in your Downloads')
+ +'\x3cdiv class="m-two">\x3cdiv class="m-is">\x3cb class="h">This is it\x3c/b>\x3cp>\x3cb>hand-in-2026-12-08-4f1a.blsealed\x3c/b> (the date, then 4 random letters and numbers). Your audio, Podcast Details and consent record are inside. An older Booth Light made \x3cb>.boothin\x3c/b>: that works too.\x3c/p>\x3c/div>'
+ +'\x3cdiv class="m-not">\x3cb class="h">This is not it\x3c/b>\x3cp>\x3cb>listening-room-storyteller-page-….html\x3c/b> is your storyteller’s: give it to them. No audio files, no Google Drive links.\x3c/p>\x3c/div>\x3c/div>'
+ +st('3 · SEND',P,door()?'it one of two ways':'it in class')
+ +(door()?'\x3cdiv class="m-send">'+lane(P,'From anywhere: the upload link',[r('a',P,'Open the upload link from your instructor’s email and type the class code from the same email.'),r('b',P,'Tap the purple \x3cb>Choose File\x3c/b> and pick your .blsealed file.'),r('c',P,'Tap \x3cb>Hand it in\x3c/b>. Big files take a minute.')])
+   +lane('#CFE6FF','In class',['\x3cp style="margin:0;font-size:17px;line-height:1.4">Bring the same file. Hand it in by \x3cb>AirDrop\x3c/b> or \x3cb>USB stick\x3c/b>.\x3c/p>'])+'\x3c/div>'
+  :lane('#CFE6FF','In class',['\x3cp style="margin:0;font-size:17px;line-height:1.4">Bring your file. Hand it in by \x3cb>AirDrop\x3c/b> or \x3cb>USB stick\x3c/b>.\x3c/p>']))
+ +'\x3cdiv class="m-done">\x3cb class="big">DONE\x3c/b>\x3cp>\x3cb>'+(door()?'A green “Received” means you handed in.':'Your instructor confirms they have it.')+'\x3c/b> At the end of the quarter, delete the file from your Downloads.\x3c/p>\x3c/div>'
+ +'\x3cdiv class="m-cards">'+card(Y,'“Code not right”','Copy it from the email again.')+card(C,'“Not a hand-in file”','You picked the wrong file. Go back to FIND.')+card(P,'“Link is closed”','It opens only at the times in the email. Hand in at class.')+card(B,'No file in Downloads?','Go back to MAKE and press the button again.')+'\x3c/div>'
+ +'\x3cbutton type="button" class="m-go" data-m="handin">Open Hand in my work →\x3c/button>'
+ +'\x3cp class="m-stamp">'+((/BUILD \d+/.exec(document.title)||['BOOTH LIGHT'])[0])+' · How to hand in your work\x3c/p>\x3c/div>';
+ return s;}
+var M=null;
+function open(){if(!M){M=document.createElement('div');M.id='bl237-map';M.setAttribute('role','dialog');M.setAttribute('aria-label','How to hand in your work');M.hidden=true;document.body.appendChild(M);
+  M.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('[data-m]');if(!a)return;e.preventDefault();var k=a.getAttribute('data-m');close();
+   if(k==='handin'){var o=document.getElementById('bl199-out');if(!(o&&!o.hidden)&&window.blOutside)window.blOutside();}
+   if(k==='step6'){var o2=document.getElementById('bl199-out');var c=o2&&!o2.hidden&&o2.querySelector('[data-o199="close"]');if(c)c.click();setTimeout(function(){var s6=document.querySelector('.bl126-st[data-step="6"]');if(s6)s6.click();},150);}});}
+ M.innerHTML=html();M.hidden=false;M.scrollTop=0;try{history.replaceState(null,'','#how-to-hand-in');}catch(e){}}
+function close(){if(M)M.hidden=true;try{if(/^#how-to-hand-in$/i.test(location.hash)){var o=document.getElementById('bl199-out');history.replaceState(null,'',location.pathname+location.search+(o&&!o.hidden?'#hand-in':''));}}catch(e){}}
+window.blHandInMap=open;
+function hc(){if(/^#how-to-hand-in$/i.test(location.hash))setTimeout(open,400);}
+addEventListener('hashchange',hc);if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',hc);else hc();
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&M&&!M.hidden)close();});
+function link(){var o=document.getElementById('bl199-out');if(!o||o.hidden||o.querySelector('.b237-maplink'))return;var l=o.querySelector('.o199-lede');if(!l)return;
+ var b=document.createElement('button');b.type='button';b.className='b237-maplink';b.textContent='See the whole map: how to hand in →';b.addEventListener('click',open);
+ l.parentNode.insertBefore(b,l.nextSibling);}
+setInterval(link,700);
 })();</script></body>
 </html>
