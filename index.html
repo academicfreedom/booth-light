@@ -6,7 +6,7 @@
 <meta name="referrer" content="no-referrer">
 <meta name="sovereign-tools-signature" content="v1; signer=ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAILiYKUU4iJibHxck0hW2UvgIlGBuVbew6boumX7DGiW3 sovereign-tools; namespace=sovereign-tools; sig=U1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAguJgpRTiImJsfFyTSFbZS+AiUYG5Vt7Dpui6ZfsMaJbcAAAAPc292ZXJlaWduLXRvb2xzAAAAAAAAAAZzaGE1MTIAAABTAAAAC3NzaC1lZDI1NTE5AAAAQCMmieQpLPCbizvN/4t919Lv9S/Hq1ZV40sWPySFnai/z0BdWiF0yI7D1oqYurwGA2befxaGyT7okIUulaI/QQE=">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' data: blob:; font-src 'self' data:; connect-src 'self' data: blob: https://academicfreedom.github.io http://127.0.0.1:* http://localhost:* http://*:8971 http://*:8972; worker-src 'self'; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
-<title>Booth Light · BUILD 235</title>
+<title>Booth Light · BUILD 236</title>
 <script id="bl133-tabs">(function(){
  /* BUILD 135: one working tab per device, and the person chooses which. A second tab pauses itself; "Use this tab instead"
     hands Booth Light to that tab, and the tab that had it pauses itself (it first stops and saves a recording in progress).
@@ -41,7 +41,7 @@
 })();
 </script>
 <script id="bl-phone">window.BL_PHONE_URL="https://academicfreedom.github.io/booth-light/";</script>
-<!-- BOOTH LIGHT BUILD 235 · 2026-12-05 · one file · network: asks GitHub for the withdrawn list only when this device holds a class episode; the New Season archive buttons contact the archive address typed there · sound is written to this browser's storage on disk as it arrives · nonce: booth-light-02-2026-10-22-a -->
+<!-- BOOTH LIGHT BUILD 236 · 2026-12-05 · one file · network: asks GitHub for the withdrawn list only when this device holds a class episode; the New Season archive buttons contact the archive address typed there · sound is written to this browser's storage on disk as it arrives · nonce: booth-light-02-2026-10-22-a -->
 <style>
 :root{--cream:#F6F0E2;--paper:#FFFFFF;--ink:#14110E;--grey:#5E5951;--rule:#CFC6B2;--verm:#C4402E;--verm2:#F7DED8;--amber:#E8A33D;--amber2:#FBEBCE;--teal:#1F6F63;--teal2:#D6EAE6;--violet:#6A4C93;--violet2:#E7DFF1;--green:#3B7A4B;--green2:#DDEBDF;--blue:#2B4A7A;--blue2:#DEE5F0;--yellow:#F6C76A}
 *{box-sizing:border-box}
@@ -1745,7 +1745,7 @@ html.night:not(.ez) body .bl128-ttl .bl128-tag .bl154-c{color:#FF4DDB}
 <text x="568.0" y="387.6" textLength="430" lengthAdjust="spacing" style="font-family: Helvetica, Arial, sans-serif; font-size: 24px; fill: #E8362A">RECORDER · ROOM · ARCHIVE</text>
 </svg><div class="f75"><!-- FACTS v75 --><span class="f75-i"><b class="f75-r">Records</b> up to 2 hours, saved to this device every 5 seconds</span><span class="f75-i"><b class="f75-c">Cuts</b> you edit a copy; your original file never changes</span><span class="f75-i"><b class="f75-k">Keeps</b> on this device, only if Keep my work is ON</span><span class="f75-i"><b class="f75-s">Sends</b> nothing over the internet</span></div></div><div class="bl-facts"><!-- FACTS v34 -->
 
-<div class="mono topline tl-chips"><!-- TOPLINE CHIPS v41 --><span class="tl-c c1">BOOTH LIGHT</span><span class="tl-c c2">BUILD 235</span><span class="tl-c c3">FOR THE LISTENING ROOM</span><span id="hostline"></span></div>
+<div class="mono topline tl-chips"><!-- TOPLINE CHIPS v41 --><span class="tl-c c1">BOOTH LIGHT</span><span class="tl-c c2">BUILD 236</span><span class="tl-c c3">FOR THE LISTENING ROOM</span><span id="hostline"></span></div>
 </div><!-- EYES v6 -->
   <div class="perf"></div>
   <div class="band" style="padding-top:14px;padding-bottom:22px">
@@ -2957,7 +2957,7 @@ VM.prototype.run=function(d,mode){var R={deeper:0.78,higher:1.26,synthetic:0.7};
   this.ph+=(1-r)/W;if(this.ph>=1)this.ph-=1;if(this.ph<0)this.ph+=1;
   if(mode==='synthetic'){this.rp+=2*Math.PI*50/this.sr;if(this.rp>2*Math.PI)this.rp-=2*Math.PI;y=y*Math.sin(this.rp)*2;y=Math.round(y*128)/128;y=y<-1?-1:y>1?1:y;}
   out[i]=y;this.w=(this.w+1)%N;}return out;};
-/* nonce: bl102-ui-2026-11-02-v3t8 · BOOTH LIGHT BUILD 235 voices UI */
+/* nonce: bl102-ui-2026-11-02-v3t8 · BOOTH LIGHT BUILD 236 voices UI */
 (function(){
 var vmLive=null;
 window.blMaskReset=function(){vmLive=null;};
@@ -14889,7 +14889,7 @@ function saveRecord(){var e=epn(),now=new Date(),rows='',who='',tech='',S=B.S;
   +'<h2>The 8 steps</h2><table><tr><th>Step</th><th>What was asked</th><th>Answer, date and time</th></tr>'+rows+'</table>'
   +'<h2>Who may hear it</h2>'+(who?'<ul class="who">'+who+'</ul>':'<p>No one is listed yet.</p>')
   +'<h2>Technical record</h2><pre>Recording fingerprint (SHA-256): '+esc(S.fp||'no recording on this device')+'\n'+(S.editedFp?'Edited interview fingerprint (SHA-256): '+esc(S.editedFp)+'\n':'')+tech+esc(st)+'</pre>'
-  +'<p class="k stamp">BOOTH LIGHT BUILD 235 \u00b7 Process Consent record</p></body></html>';
+  +'<p class="k stamp">BOOTH LIGHT BUILD 236 \u00b7 Process Consent record</p></body></html>';
  if(window.__bl233only){window.__bl233html=h;return;}
  var name='process-consent-record-'+(e?'episode-'+e.replace(/[^0-9A-Za-z-]/g,'')+'-':'')+today()+'.html';
  var a=document.createElement('a'),u=URL.createObjectURL(new Blob([h],{type:'text/html'}));a.href=u;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(function(){URL.revokeObjectURL(u);},4000);
@@ -18286,5 +18286,35 @@ fix();
 /* Listening notes: a "Back to step 7" button at the top as well as the bottom. */
 setInterval(function(){var bx=document.querySelector('#bl-path .pt-lnbox');if(!bx||bx.hidden||bx.querySelector('.w235-topback'))return;var bk=bx.querySelector('.ln-back');if(!bk)return;var t=bk.cloneNode(true);t.classList.add('w235-topback');var h=bx.querySelector('.bls-h');if(h)h.parentNode.insertBefore(t,h);else bx.insertBefore(t,bx.firstChild);},400);
 })();
-</script></body>
+</script><script id="bl-236">/* BUILD 236: the Process Consent record inside each hand-in (Hand in my work) uses the Booth Light look:
+   a navy band, coloured cards with questions as labels, coloured step numbers, choice pills, local time,
+   and the code fingerprints folded into "Technical record". Same facts as BUILD 233-235. */
+(function(){
+function esc(t){return String(t==null?'':t).replace(/[&\x3c>"']/g,function(c){return '&#'+c.charCodeAt(0)+';';});}
+var LVN={1:'Nobody: stays on the device',2:'Instructor only',3:'Class',4:'Listening Party',5:'Public'};
+var COL=['#FFD60A','#FF7A59','#5CE8F5','#B56CFF','#B6F23C','#3392FF','#FFBE5C','#FF4DDB'];
+var PCOL=['#FF7A59','#3392FF','#B56CFF','#1F8A4C','#FFD60A','#FF4DDB'];
+function when(iso){try{var d=new Date(iso);if(isNaN(d))return String(iso||'');return d.toLocaleString([],{dateStyle:'medium',timeStyle:'short'});}catch(e){return String(iso||'');}}
+function day(t){try{var d=new Date(String(t)+'T12:00:00');if(isNaN(d))return String(t);return d.toLocaleDateString([],{dateStyle:'medium'});}catch(e){return String(t);}}
+var CSS="*{box-sizing:border-box;-webkit-print-color-adjust:exact;print-color-adjust:exact}body{font:19px/1.5 Helvetica,Arial,sans-serif;color:#14183A;background:#FBF4E4;max-width:940px;margin:0 auto;padding:22px 16px}.band{background:#14183A;color:#FFF6E4;border-radius:28px;padding:24px 26px;margin:0 0 16px;border-bottom:10px solid #FFD60A}.band h1{font:700 2.2em/1.1 Georgia,serif;margin:0 0 10px;color:#FFD60A}.band p{margin:0;font-size:1.05em;display:flex;flex-wrap:wrap;gap:8px}.chip{display:inline-block;background:#FFF6E4;color:#14183A;border-radius:999px;padding:4px 14px;font-weight:800;font-size:.9em}.two{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:0 0 6px}.two>div{border-radius:22px;padding:16px 18px;border:4px solid}.two b{display:block;font-size:1.08em;margin-bottom:4px}.two p{margin:0}.hold{background:#E3F6EA;border-color:#1F8A4C}.not{background:#FDE3E1;border-color:#C8321F}h2{font:900 1.3em Helvetica,Arial,sans-serif;margin:30px 0 12px;padding:10px 16px;border-left:12px solid #7B61FF;background:#fff;border-radius:14px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px}.card{background:#fff;border-radius:22px;padding:16px 18px;border-top:12px solid var(--c)}.card .q{font-size:.85em;font-weight:800;opacity:.75;margin:0 0 4px}.card .a{font:700 1.35em/1.3 Georgia,serif;margin:0;overflow-wrap:anywhere}.card.wide{grid-column:1/-1}.card .a.none{font:400 1em Helvetica,Arial,sans-serif;opacity:.6}.steps{list-style:none;margin:0;padding:0;display:grid;gap:10px}.steps li{background:#fff;border-radius:20px;padding:12px 16px;display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px}.dot{display:inline-grid;place-items:center;width:38px;height:38px;border-radius:50%;font-weight:900;border:3px solid #14183A;flex:none}.steps .nm{font-weight:900;font-size:1.1em;min-width:120px}.pill{display:inline-block;border-radius:999px;padding:6px 16px;font-weight:800}.in{background:#5BC37F;color:#fff}.out{background:#3392FF;color:#fff}.ng{background:#E9E2D2;color:#6B6252}.how{flex-basis:100%;margin:0 0 0 52px;font-size:.95em}.who{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}.person{background:#fff;border-radius:22px;padding:16px 18px;border-left:12px solid #FF7A59}.person .cn{font:700 1.45em/1.2 Georgia,serif;margin:0}.person .rl{margin:2px 0 10px;opacity:.75}.person .till{margin:8px 0 0}.l1{background:#E9E2D2;color:#14183A}.l2{background:#14183A;color:#fff}.l3{background:#1F8A4C;color:#fff}.l4{background:#B56CFF;color:#fff}.l5{background:#FF7A59;color:#14183A}details{margin:26px 0 0;background:#fff;border:3px dashed #14183A;border-radius:18px;padding:12px 16px}summary{cursor:pointer;font-weight:900}details p{font-size:.92em}pre{white-space:pre-wrap;overflow-wrap:anywhere;font:13px/1.5 Menlo,Consolas,monospace;margin:8px 0 0}.stamp{font:12px Menlo,monospace;opacity:.7;margin-top:22px}@media (max-width:620px){.two{grid-template-columns:1fr}.how{margin-left:0}}@media print{details{border-style:solid}details>*{display:block}}";
+var old=window.bl233Wiz;
+window.bl233Wiz=function(h){try{
+ var d=h.details||null,mode={file:'A recording',played:'Played to the instructor (no file)',files:'Written work or other files, no recording'}[h.mode]||h.mode||'';
+ var r='\x3c!doctype html>\x3chtml lang="en">\x3chead>\x3cmeta charset="utf-8">\x3cmeta name="viewport" content="width=device-width, initial-scale=1">\x3ctitle>Process Consent record · '+esc(h.codename)+' · interview '+esc(h.interview)+'\x3c/title>\x3cstyle>'+CSS+'\x3c/style>\x3c/head>\x3cbody>'
+ +'\x3cheader class="band">\x3ch1>Process Consent record\x3c/h1>\x3cp>\x3cspan>The Listening Room\x3c/span>\x3cspan class="chip">handed in by '+esc(h.codename)+'\x3c/span>\x3cspan class="chip">interview '+esc(h.interview)+'\x3c/span>\x3cspan class="chip">'+esc(when(h.made))+'\x3c/span>'+(mode?'\x3cspan class="chip">'+esc(mode)+'\x3c/span>':'')+'\x3c/p>\x3c/header>'
+ +'\x3cdiv class="two">\x3cdiv class="hold">\x3cb>What this page holds\x3c/b>\x3cp>codenames, the answers, dates, and fingerprints of the erase codes (a fingerprint identifies a code without containing it).\x3c/p>\x3c/div>\x3cdiv class="not">\x3cb>What it does not hold\x3c/b>\x3cp>no audio, no erase codes, and no real names unless someone typed a real name.\x3c/p>\x3c/div>\x3c/div>';
+ if(d){var it=[['What is the episode called?',d.title],['How long is it?',d.length],['Who produced it? (pseudonym)',d.producer],['Who tells the story? (pseudonyms)',d.storytellers]];
+  r+='\x3ch2>What is the episode?\x3c/h2>\x3cdiv class="grid">'+it.map(function(x,i){return '\x3cdiv class="card" style="--c:'+COL[i]+'">\x3cp class="q">'+x[0]+'\x3c/p>\x3cp class="a'+(x[1]?'':' none')+'">'+(x[1]?esc(x[1]):'left empty')+'\x3c/p>\x3c/div>';}).join('')
+  +'\x3cdiv class="card wide" style="--c:'+COL[4]+'">\x3cp class="q">What is it about? (logline)\x3c/p>\x3cp class="a'+(d.logline?'':' none')+'">'+(d.logline?esc(d.logline):'left empty')+'\x3c/p>\x3c/div>\x3c/div>';}
+ r+='\x3ch2>How were the 8 steps done?\x3c/h2>\x3cul class="steps">'+(h.steps||[]).map(function(x,i){var w=x.where==='booth'?'\x3cspan class="pill in">In Booth Light\x3c/span>':x.where==='outside'?'\x3cspan class="pill out">Outside Booth Light\x3c/span>':'\x3cspan class="pill ng">Not given\x3c/span>';
+  return '\x3cli>\x3cspan class="dot" style="background:'+(COL[(Number(x.n)||i+1)-1]||'#E4DCC8')+'">'+esc(x.n)+'\x3c/span>\x3cspan class="nm">'+esc(x.name)+'\x3c/span>'+w+(x.how?'\x3cp class="how">How: '+esc(x.how)+'\x3c/p>':'')+'\x3c/li>';}).join('')+'\x3c/ul>';
+ r+='\x3ch2>Who may hear or read it?\x3c/h2>\x3cdiv class="who">'+(h.voices||[]).map(function(v,i){var lv=Number(v.level)||0;
+  return '\x3cdiv class="person" style="border-left-color:'+PCOL[i%PCOL.length]+'">\x3cp class="cn">'+esc(v.code||'no codename')+'\x3c/p>\x3cp class="rl">'+esc(v.role||'')+'\x3c/p>'
+  +(lv?'\x3cspan class="pill l'+lv+'">Level '+lv+' · '+esc(LVN[lv]||'')+'\x3c/span>':'\x3cspan class="pill ng">No level chosen\x3c/span>')
+  +(v.until?'\x3cp class="till">Can be heard until \x3cb>'+esc(day(v.until))+'\x3c/b>\x3c/p>':'')+'\x3c/div>';}).join('')+'\x3c/div>';
+ var fp=(h.voices||[]).map(function(v){return (v.code||v.role||'')+'\n  '+(v.codeHash||'no erase code fingerprint')+(v.backupHash?'\n  '+v.backupHash:'');}).join('\n');
+ r+='\x3cdetails>\x3csummary>Technical record: erase-code fingerprints\x3c/summary>\x3cp>Each storyteller has two erase codes (a main one and a backup). These SHA-256 fingerprints let the class archive check a code when someone uses it. The codes themselves are not on this page.\x3c/p>\x3cpre>'+esc(fp)+(h.audio&&h.audio.sha256?'\n\nRecording fingerprint (SHA-256)\n  '+esc(h.audio.sha256):'')+'\x3c/pre>\x3c/details>';
+ r+='\x3cp class="stamp">'+esc((/BUILD \d+/.exec(document.title)||['BOOTH LIGHT'])[0])+' · Process Consent record\x3c/p>\x3c/body>\x3c/html>';
+ return r;}catch(e){return old?old(h):'';}};
+})();</script></body>
 </html>
