@@ -6,7 +6,7 @@
 <meta name="referrer" content="no-referrer">
 <meta name="sovereign-tools-signature" content="v1; signer=ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAILiYKUU4iJibHxck0hW2UvgIlGBuVbew6boumX7DGiW3 sovereign-tools; namespace=sovereign-tools; sig=U1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAguJgpRTiImJsfFyTSFbZS+AiUYG5Vt7Dpui6ZfsMaJbcAAAAPc292ZXJlaWduLXRvb2xzAAAAAAAAAAZzaGE1MTIAAABTAAAAC3NzaC1lZDI1NTE5AAAAQCMmieQpLPCbizvN/4t919Lv9S/Hq1ZV40sWPySFnai/z0BdWiF0yI7D1oqYurwGA2befxaGyT7okIUulaI/QQE=">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' data: blob:; font-src 'self' data:; connect-src 'self' data: blob: https://academicfreedom.github.io http://127.0.0.1:* http://localhost:* http://*:8971 http://*:8972; worker-src 'self'; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
-<title>Booth Light · BUILD 239</title>
+<title>Booth Light · BUILD 240</title>
 <script id="bl133-tabs">(function(){
  /* BUILD 135: one working tab per device, and the person chooses which. A second tab pauses itself; "Use this tab instead"
     hands Booth Light to that tab, and the tab that had it pauses itself (it first stops and saves a recording in progress).
@@ -41,7 +41,7 @@
 })();
 </script>
 <script id="bl-phone">window.BL_PHONE_URL="https://academicfreedom.github.io/booth-light/";</script>
-<!-- BOOTH LIGHT BUILD 239 · 2026-12-05 · one file · network: asks GitHub for the withdrawn list only when this device holds a class episode; the New Season archive buttons contact the archive address typed there · sound is written to this browser's storage on disk as it arrives · nonce: booth-light-02-2026-10-22-a -->
+<!-- BOOTH LIGHT BUILD 240 · 2026-12-05 · one file · network: asks GitHub for the withdrawn list only when this device holds a class episode; the New Season archive buttons contact the archive address typed there · sound is written to this browser's storage on disk as it arrives · nonce: booth-light-02-2026-10-22-a -->
 <style>
 :root{--cream:#F6F0E2;--paper:#FFFFFF;--ink:#14110E;--grey:#5E5951;--rule:#CFC6B2;--verm:#C4402E;--verm2:#F7DED8;--amber:#E8A33D;--amber2:#FBEBCE;--teal:#1F6F63;--teal2:#D6EAE6;--violet:#6A4C93;--violet2:#E7DFF1;--green:#3B7A4B;--green2:#DDEBDF;--blue:#2B4A7A;--blue2:#DEE5F0;--yellow:#F6C76A}
 *{box-sizing:border-box}
@@ -1745,7 +1745,7 @@ html.night:not(.ez) body .bl128-ttl .bl128-tag .bl154-c{color:#FF4DDB}
 <text x="568.0" y="387.6" textLength="430" lengthAdjust="spacing" style="font-family: Helvetica, Arial, sans-serif; font-size: 24px; fill: #E8362A">RECORDER · ROOM · ARCHIVE</text>
 </svg><div class="f75"><!-- FACTS v75 --><span class="f75-i"><b class="f75-r">Records</b> up to 2 hours, saved to this device every 5 seconds</span><span class="f75-i"><b class="f75-c">Cuts</b> you edit a copy; your original file never changes</span><span class="f75-i"><b class="f75-k">Keeps</b> on this device, only if Keep my work is ON</span><span class="f75-i"><b class="f75-s">Sends</b> nothing over the internet</span></div></div><div class="bl-facts"><!-- FACTS v34 -->
 
-<div class="mono topline tl-chips"><!-- TOPLINE CHIPS v41 --><span class="tl-c c1">BOOTH LIGHT</span><span class="tl-c c2">BUILD 239</span><span class="tl-c c3">FOR THE LISTENING ROOM</span><span id="hostline"></span></div>
+<div class="mono topline tl-chips"><!-- TOPLINE CHIPS v41 --><span class="tl-c c1">BOOTH LIGHT</span><span class="tl-c c2">BUILD 240</span><span class="tl-c c3">FOR THE LISTENING ROOM</span><span id="hostline"></span></div>
 </div><!-- EYES v6 -->
   <div class="perf"></div>
   <div class="band" style="padding-top:14px;padding-bottom:22px">
@@ -2957,7 +2957,7 @@ VM.prototype.run=function(d,mode){var R={deeper:0.78,higher:1.26,synthetic:0.7};
   this.ph+=(1-r)/W;if(this.ph>=1)this.ph-=1;if(this.ph<0)this.ph+=1;
   if(mode==='synthetic'){this.rp+=2*Math.PI*50/this.sr;if(this.rp>2*Math.PI)this.rp-=2*Math.PI;y=y*Math.sin(this.rp)*2;y=Math.round(y*128)/128;y=y<-1?-1:y>1?1:y;}
   out[i]=y;this.w=(this.w+1)%N;}return out;};
-/* nonce: bl102-ui-2026-11-02-v3t8 · BOOTH LIGHT BUILD 239 voices UI */
+/* nonce: bl102-ui-2026-11-02-v3t8 · BOOTH LIGHT BUILD 240 voices UI */
 (function(){
 var vmLive=null;
 window.blMaskReset=function(){vmLive=null;};
@@ -14889,7 +14889,7 @@ function saveRecord(){var e=epn(),now=new Date(),rows='',who='',tech='',S=B.S;
   +'<h2>The 8 steps</h2><table><tr><th>Step</th><th>What was asked</th><th>Answer, date and time</th></tr>'+rows+'</table>'
   +'<h2>Who may hear it</h2>'+(who?'<ul class="who">'+who+'</ul>':'<p>No one is listed yet.</p>')
   +'<h2>Technical record</h2><pre>Recording fingerprint (SHA-256): '+esc(S.fp||'no recording on this device')+'\n'+(S.editedFp?'Edited interview fingerprint (SHA-256): '+esc(S.editedFp)+'\n':'')+tech+esc(st)+'</pre>'
-  +'<p class="k stamp">BOOTH LIGHT BUILD 239 \u00b7 Process Consent record</p></body></html>';
+  +'<p class="k stamp">BOOTH LIGHT BUILD 240 \u00b7 Process Consent record</p></body></html>';
  if(window.__bl233only){window.__bl233html=h;return;}
  var name='process-consent-record-'+(e?'episode-'+e.replace(/[^0-9A-Za-z-]/g,'')+'-':'')+today()+'.html';
  var a=document.createElement('a'),u=URL.createObjectURL(new Blob([h],{type:'text/html'}));a.href=u;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(function(){URL.revokeObjectURL(u);},4000);
@@ -18403,6 +18403,7 @@ html body #bl237-map .w-stamp{font:12px Menlo,monospace;color:#FFF6E4;opacity:.7
    1 Where did you record?  2 Make your hand-in file (a button goes straight to step 6 Audience, or to Hand in my work)
    3 Find it in your Downloads  4 Send it (upload link when its switch is on, or AirDrop or USB in class), then Done.
    "Show it all on one page" shows the BUILD 237 map. Address: #how-to-hand-in. No upload address is written here. */
+/* BUILD 240: a mix. A fourth box, "A mix of both" (for example recorded in Booth Light and edited in another app), goes the Hand in my work way and picks Some of each. Step 6 tells students they can mark steps done outside Booth Light. */
 (function(){
 var SW={};try{SW=JSON.parse((document.getElementById('bl-switches')||{}).textContent||'{}');}catch(e){}
 function mine(){return document.documentElement.classList.contains('bl-mine');}
@@ -18413,9 +18414,9 @@ function r(k,c,h){return '\x3cdiv class="w-r">\x3cspan class="w-n" style="backgr
 function ch(on,key,val,label,sub,red){return '\x3cbutton type="button" class="w-ch'+(red?' red':'')+(on?' on':'')+'" data-w="'+key+'" data-v="'+val+'" aria-pressed="'+on+'">'+label+(sub?'\x3csmall>'+sub+'\x3c/small>':'')+'\x3c/button>';}
 var T={1:['Where did you record?','Pick the box that fits you',Y],2:['Make your hand-in file','Booth Light makes one sealed file',S.where==='booth'?Y:C],3:['Find it in your Downloads','Check it is the right file',B],4:['Send it','Pick one way',P]};
 function scr(){var n=S.scr,h='';
- if(n===1)h=ch(S.where==='booth','where','booth','In Booth Light','I recorded the interview in Booth Light')+ch(S.where==='other','where','other','With another app','Phone voice memos, a recorder, Audacity…')+ch(S.where==='played','where','played','I played it to my instructor','No file to send');
- if(n===2){if(S.where==='booth')h='\x3cdiv class="w-card">'+r('a',Y,'Press the button below. It opens \x3cb>step 6: Audience\x3c/b>.')+r('b',Y,'Go through its screens. Your storyteller approves the final cut and chooses who may hear it.')+r('c',Y,'On the last screen, press \x3cb>Make the hand-in file\x3c/b>.')+'\x3c/div>\x3cbutton type="button" class="w-act" data-a="step6">→ Go to step 6: Audience\x3c/button>';
-  else h='\x3cdiv class="w-card">'+r('a',C,'Press the button below. It opens \x3cb>Hand in my work\x3c/b>.')+r('b',C,'Answer its short screens.')+r('c',C,'Press \x3cb>Make my hand-in file\x3c/b>.')+'\x3c/div>\x3cbutton type="button" class="w-act" data-a="handin">→ Open Hand in my work\x3c/button>';
+ if(n===1)h=ch(S.where==='booth','where','booth','In Booth Light','I recorded the interview in Booth Light')+ch(S.where==='other','where','other','With another app','Phone voice memos, a recorder, Audacity…')+ch(S.where==='mix','where','mix','A mix of both','For example recorded in Booth Light, edited in another app')+ch(S.where==='played','where','played','I played it to my instructor','No file to send');
+ if(n===2){if(S.where==='booth')h='\x3cdiv class="w-card">'+r('a',Y,'Press the button below. It opens \x3cb>step 6: Audience\x3c/b>.')+r('b',Y,'Go through its screens. Your storyteller approves the final cut and chooses who may hear it.')+r('c',Y,'On the last screen, press \x3cb>Make the hand-in file\x3c/b>.')+'\x3c/div>\x3cbutton type="button" class="w-act" data-a="step6">→ Go to step 6: Audience\x3c/button>\x3cp class="w-note">Did some consent steps outside Booth Light? On those screens, press \x3cb>I did this step outside Booth Light\x3c/b>. That counts fully.\x3c/p>';
+  else h='\x3cdiv class="w-card">'+r('a',C,'Press the button below. It opens \x3cb>Hand in my work\x3c/b>.')+r('b',C,S.where==='mix'?'Answer its short screens. On “Where did you do the 8 consent steps?”, pick \x3cb>Some of each\x3c/b> and mark each step.':'Answer its short screens.')+r('c',C,'Press \x3cb>Make my hand-in file\x3c/b>.')+'\x3c/div>\x3cbutton type="button" class="w-act" data-a="handin">→ Open Hand in my work\x3c/button>';
   h+='\x3cp class="w-note">Made it already? Press \x3cb>Next\x3c/b>.\x3c/p>';}
  if(n===3)h=ch(S.found==='yes','found','yes','Yes, I see it','A file that ends in .blsealed, like hand-in-2026-12-08-4f1a.blsealed (the date, then 4 random letters and numbers). An older Booth Light made .boothin: that works too.')+ch(S.found==='no','found','no','No, I don’t see it','',true)
   +(S.found==='no'?'\x3cdiv class="w-not">\x3cb>Go back one screen\x3c/b> and press the button again. Check your browser’s Downloads list too.\x3c/div>':'')
@@ -18439,7 +18440,7 @@ function allPage(){var HI='\x3ca href="#hand-in" data-a="handin">Hand in my work
  +'\x3cheader class="m-hd">\x3ch2>Hand in your work\x3c/h2>\x3cp>\x3cb>MAKE\x3c/b> one sealed file in Booth Light → \x3cb>FIND\x3c/b> it in Downloads → \x3cb>SEND\x3c/b> it to your instructor.\x3c/p>\x3c/header>'
  +st('1 · MAKE',Y,'your hand-in file in Booth Light. Which card fits you?')
  +'\x3cdiv class="m-two">'+lane(Y,'Did you record in Booth Light?',[mr('a',Y,'Open \x3ca href="#" data-a="step6">step 6: Audience\x3c/a>.'),mr('b',Y,'Go through its screens. Your storyteller approves the final cut.'),mr('c',Y,'On the last screen, press \x3cb>Make the hand-in file\x3c/b>.')])
- +lane(C,'Recorded with another app, or played it to your instructor?',[mr('a',C,'Open '+HI+'.'),mr('b',C,'Answer the short screens.'),mr('c',C,'Press \x3cb>Make my hand-in file\x3c/b>.')])+'\x3c/div>'
+ +lane(C,'Recorded or edited with another app, a mix, or played it to your instructor?',[mr('a',C,'Open '+HI+'.'),mr('b',C,'Answer the short screens.'),mr('c',C,'Press \x3cb>Make my hand-in file\x3c/b>.')])+'\x3c/div>'
  +st('2 · FIND',B,'it in your Downloads')
  +'\x3cdiv class="m-two">\x3cdiv class="m-is">\x3cb class="h">This is it\x3c/b>\x3cp>\x3cb>hand-in-2026-12-08-4f1a.blsealed\x3c/b> (the date, then 4 random letters and numbers). Your audio, Podcast Details and consent record are inside. An older Booth Light made \x3cb>.boothin\x3c/b>: that works too.\x3c/p>\x3c/div>'
  +'\x3cdiv class="m-not">\x3cb class="h">This is not it\x3c/b>\x3cp>\x3cb>listening-room-storyteller-page-….html\x3c/b> is your storyteller’s: give it to them. No audio files, no Google Drive links.\x3c/p>\x3c/div>\x3c/div>'
@@ -18479,5 +18480,7 @@ function link(){var o=document.getElementById('bl199-out');if(!o||o.hidden||o.qu
  var b=document.createElement('button');b.type='button';b.className='b237-maplink';b.textContent='See the whole map: how to hand in →';b.addEventListener('click',open);
  l.parentNode.insertBefore(b,l.nextSibling);}
 setInterval(link,700);
-})();</script></body>
+})();</script><style id="bl-240-css">/* BUILD 240: Next stays visible on the yellow panel */
+html body #bl237-map .w-panel[style*="#FFD60A"] .w-nx{background:#14183A;color:#FFD60A}
+</style></body>
 </html>
