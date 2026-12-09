@@ -1,7 +1,7 @@
-BOOTH LIGHT BUILD 255 · GitHub site files · SHA-256
+BOOTH LIGHT BUILD 256 · GitHub site files · SHA-256
 ebe603890575fdd4329d8624d56532486b9dcd0453206f076f1bb7e43ffa8020  booth-light.html
 ba0374cf6b382e1422e9d2195708a118effd37a353b029b4bb4a09d7cb19eab6  icon-180.png
 313e9d0ebd72563711ea2c36814e62b5275964b04def3ab5c837f2f916ee9b64  icon.svg
-0ce512616bc19d0f1b9fd84a90f2838bab80c2c6e337345f19cdcb8b1b3ad0c4  index.html
+2700939f257ba9370a5e3afd9e27f65828094771cd3225cbee1707e5f6ba0e2d  index.html
 8b6098bec68b00bd4cfb7148a9c7e59d8282b9697e58f0f2c64a52f8fd6b3cfe  manifest.webmanifest
-d6e9fc0dbf0d345931eb8d7addbd496baa7593131313ae4cb7897ac5eb2b3e87  sw.js
+6d99eeda0c8bb1f7a893c3afb3c5ab3d505a470f8e10832aa0702d1cdb342bfd  sw.js
