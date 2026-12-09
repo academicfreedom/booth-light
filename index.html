@@ -6,7 +6,7 @@
 <meta name="referrer" content="no-referrer">
 <meta name="sovereign-tools-signature" content="v1; signer=ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAILiYKUU4iJibHxck0hW2UvgIlGBuVbew6boumX7DGiW3 sovereign-tools; namespace=sovereign-tools; sig=U1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAguJgpRTiImJsfFyTSFbZS+AiUYG5Vt7Dpui6ZfsMaJbcAAAAPc292ZXJlaWduLXRvb2xzAAAAAAAAAAZzaGE1MTIAAABTAAAAC3NzaC1lZDI1NTE5AAAAQCMmieQpLPCbizvN/4t919Lv9S/Hq1ZV40sWPySFnai/z0BdWiF0yI7D1oqYurwGA2befxaGyT7okIUulaI/QQE=">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' data: blob:; font-src 'self' data:; connect-src 'self' data: blob: https://academicfreedom.github.io http://127.0.0.1:* http://localhost:* http://*:8971 http://*:8972; worker-src 'self'; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
-<title>Booth Light · BUILD 254</title>
+<title>Booth Light · BUILD 255</title>
 <script id="bl133-tabs">(function(){
  /* BUILD 135: one working tab per device, and the person chooses which. A second tab pauses itself; "Use this tab instead"
     hands Booth Light to that tab, and the tab that had it pauses itself (it first stops and saves a recording in progress).
@@ -41,7 +41,7 @@
 })();
 </script>
 <script id="bl-phone">window.BL_PHONE_URL="https://academicfreedom.github.io/booth-light/";</script>
-<!-- BOOTH LIGHT BUILD 254 · 2026-12-08 · Upload link is listed first among the ways to send a hand-in · one file · network: asks GitHub for the withdrawn list only when this device holds a class episode; the New Season archive buttons contact the archive address typed there · sound is written to this browser's storage on disk as it arrives · nonce: booth-light-02-2026-10-22-a -->
+<!-- BOOTH LIGHT BUILD 255 · 2026-12-08 · Start here: course details starts open; the Shelf has three pages (Class materials, the Feminist homework and sound work workshop, Mixtapes) and opens without the password until Dec 13; larger Hand in my work · one file · network: asks GitHub for the withdrawn list only when this device holds a class episode; the New Season archive buttons contact the archive address typed there · sound is written to this browser's storage on disk as it arrives · nonce: booth-light-02-2026-10-22-a -->
 <style>
 :root{--cream:#F6F0E2;--paper:#FFFFFF;--ink:#14110E;--grey:#5E5951;--rule:#CFC6B2;--verm:#C4402E;--verm2:#F7DED8;--amber:#E8A33D;--amber2:#FBEBCE;--teal:#1F6F63;--teal2:#D6EAE6;--violet:#6A4C93;--violet2:#E7DFF1;--green:#3B7A4B;--green2:#DDEBDF;--blue:#2B4A7A;--blue2:#DEE5F0;--yellow:#F6C76A}
 *{box-sizing:border-box}
@@ -1745,7 +1745,7 @@ html.night:not(.ez) body .bl128-ttl .bl128-tag .bl154-c{color:#FF4DDB}
 <text x="568.0" y="387.6" textLength="430" lengthAdjust="spacing" style="font-family: Helvetica, Arial, sans-serif; font-size: 24px; fill: #E8362A">RECORDER · ROOM · ARCHIVE</text>
 </svg><div class="f75"><!-- FACTS v75 --><span class="f75-i"><b class="f75-r">Records</b> up to 2 hours, saved to this device every 5 seconds</span><span class="f75-i"><b class="f75-c">Cuts</b> you edit a copy; your original file never changes</span><span class="f75-i"><b class="f75-k">Keeps</b> on this device, only if Keep my work is ON</span><span class="f75-i"><b class="f75-s">Sends</b> nothing over the internet</span></div></div><div class="bl-facts"><!-- FACTS v34 -->
 
-<div class="mono topline tl-chips"><!-- TOPLINE CHIPS v41 --><span class="tl-c c1">BOOTH LIGHT</span><span class="tl-c c2">BUILD 254</span><span class="tl-c c3">FOR THE LISTENING ROOM</span><span id="hostline"></span></div>
+<div class="mono topline tl-chips"><!-- TOPLINE CHIPS v41 --><span class="tl-c c1">BOOTH LIGHT</span><span class="tl-c c2">BUILD 255</span><span class="tl-c c3">FOR THE LISTENING ROOM</span><span id="hostline"></span></div>
 </div><!-- EYES v6 -->
   <div class="perf"></div>
   <div class="band" style="padding-top:14px;padding-bottom:22px">
@@ -14579,8 +14579,8 @@ function sunlock(pw){if(SBUSY||!pw)return;if(!(window.crypto&&crypto.subtle)){SM
  sget('shelf.json').then(function(b){var d=JSON.parse(new TextDecoder().decode(b));
   return crypto.subtle.importKey('raw',new TextEncoder().encode(pw),'PBKDF2',false,['deriveBits']).then(function(km){return crypto.subtle.deriveBits({name:'PBKDF2',hash:'SHA-256',salt:shx(d.salt),iterations:d.iter},km,512);})
    .then(function(bits){var k=new Uint8Array(bits);return Promise.all([crypto.subtle.importKey('raw',k.slice(0,32),{name:'AES-CBC'},false,['decrypt']),crypto.subtle.importKey('raw',k.slice(32),{name:'HMAC',hash:'SHA-256'},false,['verify'])]);})
-   .then(function(ks){SK={enc:ks[0],mac:ks[1]};return sget(SMODE==='docs'?'docs.bin':(d.index||'index.bin'));}).then(sopen).then(function(p){SIDX=JSON.parse(new TextDecoder().decode(p));SMSG='';});})
-  .catch(function(e){SK=null;SIDX=null;SMSG=e.message==='missing'?(SMODE==='docs'?'Nothing is on the Shelf yet.':'No earlier seasons are on the shelf yet.'):e.message==='password'?'That password does not open the shelf.':'Booth Light could not reach the shelf on GitHub. Check the connection and try again.';})
+   .then(function(ks){SK={enc:ks[0],mac:ks[1]};return sget(SMODE==='docs'?'docs.bin':SMODE==='mix'?'mixtapes.bin':(d.index||'index.bin'));}).then(sopen).then(function(p){SIDX=JSON.parse(new TextDecoder().decode(p));SMSG='';});})
+  .catch(function(e){SK=null;SIDX=null;SMSG=e.message==='missing'?(SMODE==='mix'?'No mixtapes are on the Shelf yet.':SMODE==='docs'?'Nothing is on the Shelf yet.':'No earlier seasons are on the shelf yet.'):e.message==='password'?'That password does not open the shelf.':'Booth Light could not reach the shelf on GitHub. Check the connection and try again.';})
   .then(function(){SBUSY=false;sdraw();var f=shelf.querySelector('.bls-h');if(f)f.focus();});}
 function slock(){Object.keys(SURL).forEach(function(i){try{URL.revokeObjectURL(SURL[i]);}catch(e){}});SURL={};SDOC={};SK=null;SIDX=null;SMSG='';sreadx();sdraw();}
 /* BUILD 144: a second shelf, the Shelf, for class materials (its list is docs.bin; Earlier seasons keeps index.bin). The same class password opens both. A shelf item can be a document (type text/html). It is unscrambled on this device like an episode, then shown inside Booth Light as plain text, headings, lists, tables and links. Scripts, styles, images and forms in it are dropped, and outside links open in a new tab. Locking the shelf removes it from the page. */
@@ -14599,7 +14599,7 @@ function sfancy(src){
  var kids=[].slice.call(src.childNodes),intro=[],secs=[],cur=null;
  kids.forEach(function(n){if(n.nodeType===1&&n.tagName==='H2'){cur={h:n,b:[]};secs.push(cur);}else if(cur)cur.b.push(n);else intro.push(n);});
  var w=document.createElement('div');w.className='blf';
- if(intro.length){var cv=document.createElement('details');cv.className='blf-dd blf-cover';cv.style.setProperty('--k','#FFD60A');var cs=document.createElement('summary');var cn=document.createElement('span');cn.className='blf-dn';cn.textContent='\u2605';var ct=document.createElement('span');ct.className='blf-dt';ct.textContent='Start here: course details';cs.appendChild(cn);cs.appendChild(ct);cv.appendChild(cs);var cb=document.createElement('div');cb.className='blf-ddb';intro.forEach(function(n){cb.appendChild(n);});cv.appendChild(cb);w.appendChild(cv);}
+ if(intro.length){var cv=document.createElement('details');cv.className='blf-dd blf-cover';cv.open=true;/* BUILD 255: Start here opens by default; its title bar still closes and opens it */cv.style.setProperty('--k','#FFD60A');var cs=document.createElement('summary');var cn=document.createElement('span');cn.className='blf-dn';cn.textContent='\u2605';var ct=document.createElement('span');ct.className='blf-dt';ct.textContent='Start here: course details';cs.appendChild(cn);cs.appendChild(ct);cv.appendChild(cs);var cb=document.createElement('div');cb.className='blf-ddb';intro.forEach(function(n){cb.appendChild(n);});cv.appendChild(cb);w.appendChild(cv);}
  if(!secs.length)return w;
  var hd=document.createElement('div');hd.className='blf-ask';hd.textContent='Which part do you want to read?';w.appendChild(hd);
  var grid=document.createElement('div');grid.className='blf-grid';w.appendChild(grid);
@@ -14706,13 +14706,13 @@ function splay(i,b){var ep=SIDX&&SIDX.episodes[i],rw=b.closest('.bls-row');if(!e
  sget(ep.f,ep.z,function(g,t){st.textContent='Downloading\u2026 '+Math.min(99,Math.round(100*g/(t||g)))+'%';}).then(function(buf){st.textContent='Unscrambling\u2026';return sopen(buf);})
   .then(function(p){SURL[i]=URL.createObjectURL(new Blob([p],{type:ep.type||'audio/mpeg'}));st.textContent=smb(ep.n)+' \u00b7 held on your device until you lock the shelf or close Booth Light';var a=document.createElement('audio');a.controls=true;a.src=SURL[i];rw.querySelector('.bls-f').appendChild(a);b.remove();a.focus();a.play().catch(function(){});})
   .catch(function(e){delete b.dataset.busy;st.textContent=e.message==='missing'?'This episode is no longer on the shelf.':e.message==='password'?'This file does not open with the password.':'The download did not finish. Check the connection and press Play again.';});}
-function sdraw(){var h='<h1 class="bls-h" tabindex="-1">'+(SMODE==='docs'?'Shelf':'Earlier seasons')+'</h1>';
- if(!SIDX)h+='<div class="bls-note">'+(SMODE==='docs'?'Class materials. They open with the class password.':'Episodes from earlier seasons of The Listening Room. They open with the class password.')+'</div><div class="bls-aud"><div class="bls-audh">What opening the shelf does</div><div class="bls-audt">It connects to GitHub. GitHub sees your IP address, the time, and which scrambled file you download. It does not get the password or the sound.</div><div class="bls-audt">Booth Light unscrambles an episode on your device and holds it only while this page is open. It saves no episode and no password in the browser. Your browser history still shows that you opened Booth Light, and the sound can stay in your device\u2019s memory until you close the page.</div><div class="bls-audt">Nothing is sent until you press Unlock. *BoothLight is in construction and has not been independently audited yet.</div></div><input type="password" class="bls-pw" autocomplete="off" placeholder="Class password" aria-label="Class password"><button type="button" class="bls-go bls-unlock" style="--k:#FFD60A"'+(SBUSY?' disabled':'')+'>Unlock the shelf</button>'+(SMSG?'<div class="bls-note" role="status">'+esc(SMSG)+'</div>':'');
+function sdraw(){var B5=window.BL255,wb=B5&&B5.box();if(wb)wb.hidden=SMODE!=='ws';var nav=SMODE==='seasons'||!B5?'':B5.nav(SMODE);if(SMODE==='ws'){shelf.firstChild.innerHTML=nav+'<h1 class="bls-h" tabindex="-1">Feminist homework and sound work workshop</h1>'+(wb&&wb.querySelector('#bl192-fsw')?'':'<div class="bls-note">The workshop page is still loading. Close the Shelf and open it again.</div>');return;}var h=nav+'<h1 class="bls-h" tabindex="-1">'+(SMODE==='docs'?'Shelf':SMODE==='mix'?'Mixtapes':'Earlier seasons')+'</h1>';
+ if(!SIDX)h+='<div class="bls-note">'+(SMODE==='mix'?'Mixtapes made by the class. They open with the class password.':SMODE==='docs'?'Class materials. They open with the class password.':'Episodes from earlier seasons of The Listening Room. They open with the class password.')+'</div><div class="bls-aud"><div class="bls-audh">What opening the shelf does</div><div class="bls-audt">It connects to GitHub. GitHub sees your IP address, the time, and which scrambled file you download. It does not get the password or the sound.</div><div class="bls-audt">Booth Light unscrambles an episode on your device and holds it only while this page is open. It saves no episode and no password in the browser. Your browser history still shows that you opened Booth Light, and the sound can stay in your device\u2019s memory until you close the page.</div><div class="bls-audt">Nothing is sent until you press Unlock. *BoothLight is in construction and has not been independently audited yet.</div></div><input type="password" class="bls-pw" autocomplete="off" placeholder="Class password" aria-label="Class password"><button type="button" class="bls-go bls-unlock" style="--k:#FFD60A"'+(SBUSY?' disabled':'')+'>Unlock the shelf</button>'+(SMSG?'<div class="bls-note" role="status">'+esc(SMSG)+'</div>':'');
  else{var nau=SIDX.episodes.filter(function(x){return !sisdoc(x);}).length,ndo=SIDX.episodes.length-nau;h+='<div class="bls-sub">'+(nau||!ndo?nau+' episode'+(nau===1?'':'s'):'')+(nau&&ndo?' \u00b7 ':'')+(ndo?ndo+' document'+(ndo===1?'':'s'):'')+'</div><div class="bls-rows">';SIDX.episodes.forEach(function(ep,i){h+='<div class="bls-row fill todo" style="--k:'+COL[i%8]+'"><div class="bls-top"><span class="bls-n">'+(i+1)+'</span><span class="bls-w"><span class="bls-nm">'+esc(ep.t)+'</span><span class="bls-s">'+smb(ep.n)+(ep.day?' \u00b7 '+esc(ep.day):'')+(ep.len?' \u00b7 '+esc(slen(ep.len)):'')+'</span></span></div>'+(ep.d?'<div class="bls-desc">'+esc(ep.d)+'</div>':'')+'<div class="bls-f">'+(sisdoc(ep)?'<button type="button" class="bls-a bls-play" data-i="'+i+'">'+(SDOC[i]?'Read again':'Open')+'</button>':(SURL[i]?'<audio controls src="'+SURL[i]+'"></audio>':'<button type="button" class="bls-a bls-play" data-i="'+i+'">\u25b6 Play</button>'))+'</div></div>';});
-  h+='</div><div class="bls-acts"><button type="button" class="bls-out bls-lock">Lock the shelf</button><div class="bls-note">'+(SMODE==='docs'?'Each Open downloads that item from GitHub. On a shared computer, lock the Shelf when you finish.':'Each Play downloads that episode from GitHub. On a shared computer, lock the shelf when you finish.')+'</div></div>';}
+  h+='</div><div class="bls-acts"><button type="button" class="bls-out bls-lock">Lock the shelf</button><div class="bls-note">'+(SMODE==='mix'?'Each Play downloads that mixtape from GitHub. On a shared computer, lock the Shelf when you finish.':SMODE==='docs'?'Each Open downloads that item from GitHub. On a shared computer, lock the Shelf when you finish.':'Each Play downloads that episode from GitHub. On a shared computer, lock the shelf when you finish.')+'</div></div>';}
  shelf.firstChild.innerHTML=h+'<button type="button" class="bls-back bls-shelfback">\u2190 Back to step '+cur+', '+ST[cur-1].name+'</button>';shelf.querySelectorAll('.bls-doc').forEach(function(x){var n=SDOC[x.dataset.d];if(n)x.appendChild(n);});}
 shelf.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[data-jump]');if(!a)return;e.preventDefault();var t=document.getElementById(a.getAttribute('data-jump'));if(t)t.scrollIntoView();});
-function shelfOpen(m){m=m==='docs'?'docs':'seasons';if(m!==SMODE){slock();SMODE=m;}shelf.setAttribute('aria-label',m==='docs'?'Shelf':'Earlier seasons');shelf.hidden=false;sdraw();shelf.scrollTop=0;var f=shelf.querySelector('.bls-h');if(f)f.focus();}
+function shelfOpen(m){m=(m==='docs'||m==='mix'||m==='ws')?m:'seasons';if(m!==SMODE){if(SK&&m!=='seasons'&&SMODE!=='seasons'){Object.keys(SURL).forEach(function(i){try{URL.revokeObjectURL(SURL[i]);}catch(e){}});SURL={};SDOC={};SIDX=null;SMSG='';sreadx();SMODE=m;if(m!=='ws'){SBUSY=true;SMSG='Opening\u2026';sget(m==='docs'?'docs.bin':'mixtapes.bin').then(sopen).then(function(p){SIDX=JSON.parse(new TextDecoder().decode(p));SMSG='';}).catch(function(e){SMSG=e.message==='missing'?(m==='mix'?'No mixtapes are on the Shelf yet.':'Nothing is on the Shelf yet.'):'Booth Light could not reach the shelf on GitHub. Check the connection and try again.';}).then(function(){SBUSY=false;sdraw();});}}else{slock();SMODE=m;}}shelf.setAttribute('aria-label',{docs:'Shelf',mix:'Mixtapes',ws:'Feminist homework and sound work workshop'}[m]||'Earlier seasons');shelf.hidden=false;sdraw();var OW=window.BL_OPEN_SHELF;if(m!=='seasons'&&m!=='ws'&&!SK&&!SBUSY&&OW&&OW.pw&&Date.now()<Date.parse(OW.until))sunlock(OW.pw);shelf.scrollTop=0;var f=shelf.querySelector('.bls-h');if(f)f.focus();}
 function shelfClose(){shelf.querySelectorAll('audio').forEach(function(a){try{a.pause();}catch(e){}});shelf.hidden=true;var a=q('.pt-shelf');if(a)a.focus();}
 document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!shelf.hidden&&!el.contains(e.target))shelfClose();});
 /* BUILD 116: the sheet. One piece of code draws it in both places. It reads the same record the steps write. */
@@ -14889,7 +14889,7 @@ function saveRecord(){var e=epn(),now=new Date(),rows='',who='',tech='',S=B.S;
   +'<h2>The 8 steps</h2><table><tr><th>Step</th><th>What was asked</th><th>Answer, date and time</th></tr>'+rows+'</table>'
   +'<h2>Who may hear it</h2>'+(who?'<ul class="who">'+who+'</ul>':'<p>No one is listed yet.</p>')
   +'<h2>Technical record</h2><pre>Recording fingerprint (SHA-256): '+esc(S.fp||'no recording on this device')+'\n'+(S.editedFp?'Edited interview fingerprint (SHA-256): '+esc(S.editedFp)+'\n':'')+tech+esc(st)+'</pre>'
-  +'<p class="k stamp">BOOTH LIGHT BUILD 254 \u00b7 Process Consent record</p></body></html>';
+  +'<p class="k stamp">BOOTH LIGHT BUILD 255 \u00b7 Process Consent record</p></body></html>';
  if(window.__bl233only){window.__bl233html=h;return;}
  var name='process-consent-record-'+(e?'episode-'+e.replace(/[^0-9A-Za-z-]/g,'')+'-':'')+today()+'.html';
  var a=document.createElement('a'),u=URL.createObjectURL(new Blob([h],{type:'text/html'}));a.href=u;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(function(){URL.revokeObjectURL(u);},4000);
@@ -18675,14 +18675,14 @@ function bar(){var f=F();if(!f)return;var top=f.querySelector('.b196-top');
   f.insertBefore(k,f.firstChild);}}
 function on(){root().classList.add('b246-solo');}
 function off(){root().classList.remove('b246-solo');}
-function go(){if(!RE.test(location.hash)){off();return;}clicked=0;var n=0;
+function go(){if(!RE.test(location.hash)){off();return;}if(window.blPath&&window.blPath.shelfOpen){off();window.blPath.shelfOpen('ws');return;}/* BUILD 255: the workshop is a page of the Shelf */clicked=0;var n=0;
  (function w(){var s=S(),f=F();if(!s||!f||s.hidden||!s.offsetParent){if(!clicked){var p=document.querySelector('#bl126-nav [data-pill="seasons"]');if(p){p.click();clicked=1;}}if(60>++n)setTimeout(w,200);return;}
   bar();on();try{history.replaceState(null,'',location.pathname+location.search+'#'+A);}catch(x){}
   setTimeout(function(){window.scrollTo(0,Math.max(0,s.getBoundingClientRect().top+window.pageYOffset-90));},60);})();}
 setInterval(function(){bar();if(root().classList.contains('b246-solo')){var s=S();if(!s||s.hidden){off();if(RE.test(location.hash)){try{history.replaceState(null,'',location.pathname+location.search);}catch(x){}}}else if(!RE.test(location.hash))off();}},400);
 addEventListener('hashchange',go);setTimeout(go,700);
 })();</script><style id="bl-246-css">/* BUILD 246: the workshop as its own page */
-html:not(.b246-solo) #bl192-fsw > :not(.b196-top){display:none !important}
+html:not(.b246-solo) #bl126-seasons #bl192-fsw > :not(.b196-top){display:none !important}
 html.b246-solo #bl126-seasons > :not(#bl192-fsw):not(.bl126-h){display:none !important}
 html.b246-solo #bl192-fsw .b246-open{display:none !important}
 #bl192-fsw .b246-open{display:inline-flex;align-items:center;margin:18px 0 0;padding:14px 28px;border-radius:999px;background:#F5C451;color:#070C22 !important;text-decoration:none !important;font:800 clamp(18px,1.4vw,22px)/1.2 Helvetica,Arial,sans-serif}
@@ -18800,5 +18800,30 @@ function paint(){put(document.querySelector('.b248-band .b248-tx'),'b252-band',f
 function load(){if(!/^https?:$/.test(location.protocol))return;
  fetch('./upload-status.json?t='+Date.now(),{cache:'no-store'}).then(function(r){return r.ok?r.json():null;}).then(function(j){ST=(j&&typeof j.msg==='string')?j:null;paint();}).catch(function(){});}
 load();setInterval(load,60000);setInterval(paint,700);
-})();</script></body>
+})();</script><script id="bl-255">/* BUILD 255: the Shelf has three pages: Class materials, the Feminist homework and sound work workshop (moved here from The Listening Room), and Mixtapes.
+   The three pages share one unlock. Until the date in BL_OPEN_SHELF the Shelf opens without typing the password: the page carries the class password until then.
+   Earlier seasons keeps asking for the password. */
+window.BL_OPEN_SHELF=null;/*BL255-OPEN*/
+(function(){
+var PAGES=[['docs','Class materials','#FFD60A'],['ws','Feminist homework and sound work workshop','#FF8FD8'],['mix','Mixtapes','#5CE8F5']];
+function shelfEl(){return document.querySelector('.pt-shelfbox');}
+function box(){var sh=shelfEl();if(!sh)return null;var b=sh.querySelector(':scope > .bl255-ws');
+ if(!b){b=document.createElement('div');b.className='bl255-ws';b.hidden=true;var bk=document.createElement('button');bk.type='button';bk.className='bls-back bls-shelfback';bk.textContent='← Close the Shelf';b.appendChild(bk);sh.appendChild(b);}
+ var f=document.getElementById('bl192-fsw');if(f&&f.parentNode!==b)b.insertBefore(f,b.firstChild);return b;}
+function nav(m){return '<div class="bl255-nav" role="group" aria-label="Shelf pages">'+PAGES.map(function(p){return '<button type="button" class="bl255-p" data-m="'+p[0]+'" style="--k:'+p[2]+'" aria-pressed="'+(p[0]===m?'true':'false')+'">'+p[1]+'</button>';}).join('')+'</div>';}
+window.BL255={box:box,nav:nav};
+document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('.bl255-nav [data-m]');if(!b)return;e.preventDefault();e.stopPropagation();if(window.blPath)window.blPath.shelfOpen(b.dataset.m);var h=document.querySelector('.pt-shelfbox .bls-h');if(h)h.focus();},true);
+var had=false;setInterval(function(){var f=document.getElementById('bl192-fsw'),b=box();if(f&&b&&!had){had=true;var sh=shelfEl();if(sh&&!sh.hidden&&b.hidden===false&&window.blPath)window.blPath.shelfOpen('ws');}},500);
+})();</script><style id="bl-255-css">/* BUILD 255 */
+.pt-shelfbox .bl255-nav{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 18px}
+.pt-shelfbox .bl255-p{all:unset;box-sizing:border-box;cursor:pointer;display:inline-flex;align-items:center;min-height:48px;padding:10px 22px;border-radius:999px;border:3px solid var(--k);color:#FFFFFF;font:800 clamp(16px,1.3vw,19px)/1.2 Helvetica,Arial,sans-serif}
+.pt-shelfbox .bl255-p[aria-pressed="true"]{background:var(--k);color:#16123A}
+.pt-shelfbox .bl255-p:focus-visible{outline:4px solid #FFFFFF;outline-offset:3px}
+.pt-shelfbox .bl255-ws[hidden]{display:none}
+.pt-shelfbox .bl255-ws #bl192-fsw .b246-open,.pt-shelfbox .bl255-ws #bl192-fsw .b246-back{display:none !important}
+/* Hand in my work: larger words */
+#bl126-nav#bl126-nav#bl126-nav#bl126-nav .b248-band .b248-h{font-size:clamp(30px,2.6vw,40px)}
+#bl126-nav#bl126-nav#bl126-nav#bl126-nav .b248-band .b248-l{font-size:clamp(18px,1.5vw,22px)}
+#bl126-nav#bl126-nav#bl126-nav#bl126-nav .b248-band .b252{font-size:clamp(16px,1.3vw,20px)}
+@media (max-width:520px){#bl126-nav#bl126-nav#bl126-nav#bl126-nav .b248-band .b248-h{font-size:28px}#bl126-nav#bl126-nav#bl126-nav#bl126-nav .b248-band .b248-l{font-size:min(16px,4.2vw)}#bl126-nav#bl126-nav#bl126-nav#bl126-nav .b248-band .b252{font-size:15px}}</style></body>
 </html>
